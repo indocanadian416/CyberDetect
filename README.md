@@ -6,6 +6,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Saturday, Nov 28, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-068](hunts/CD-068-cve-exposure-2026-11-28.md) | CVE Exposure Check: Nov 28 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-067](hunts/CD-067-bravox-ransomware-tor-rdp-onion-ssh-socks-edr-killer.md) | BravoX Ransomware: Tor Onion-Service RDP, dmw.exe SSH/SOCKS Tunnel, Warsaw_PM EDR Killer, Rclone and .bx-0000 Encryption | Impact / Command and Control | Defender + Sentinel + CrowdStrike |
+| [CD-066](hunts/CD-066-utility-gis-arcgis-bulk-data-theft-whitearmor.md) | Utility GIS Data Theft: Bulk ArcGIS / GeoServer Extraction from Internet-Facing Web Servers (WhiteArmor Eversource Claim) | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-065](hunts/CD-065-cacti-4http2shell-guest-sqli-poller-command-execution.md) | Cacti 4HTTP2SHELL Zero-Day: Guest-Session Second-Order SQL Injection to Poller Command Execution | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-060](hunts/CD-060-geoserver-wfs-stored-query-rce-chain-cve-2026-120705-129243.md) | GeoServer WFS Stored-Query RCE Chain *(reused; now KEV, due Nov 30)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-061](hunts/CD-061-drupal-installer-takeover-cve-2026-136716-132165.md) | Drupal Installer Takeover *(reused; CVE-2026-136716 now KEV, due Nov 30)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-055](hunts/CD-055-danfoss-ak-sm-800a-xml-cgi-abuse-kev-cve-2025-41450.md) | Danfoss AK-SM 800A Supervisory Controllers *(reused; KEV due today)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-056](hunts/CD-056-xen-orchestra-auth-bypass-cve-2026-133469-ustar-persistence.md) | Xen Orchestra Authentication Bypass *(reused; KEV due today)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-057](hunts/CD-057-juniper-ssc-salt-and-mitel-micollab-awv-appliance-rce.md) | Juniper SSC and Mitel MiCollab *(reused; KEV due today)* | Initial Access / Network Infrastructure | Sentinel + CrowdStrike NG-SIEM |
+| [CD-058](hunts/CD-058-vpn-intrusion-to-cloud-exfil-smart-meter-utility-vendors.md) | VPN Intrusion to Cloud-Storage Exfiltration *(reused: Eversource, Elektro-Ruppen, Uplight)* | Initial Access / Exfiltration | Defender + Sentinel + CrowdStrike |
+| [CD-052](hunts/CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: Lance still suspended)* | OT / ICS | Defender + CrowdStrike |
+
 ### Friday, Nov 27, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -168,6 +184,18 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-11-28
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-120705, CVE-2026-129243 | GeoServer WFS chain (**KEV Nov 27**, due Nov 30; fixed 3.0.2 / 2.28.6 / 2.27.7) | CD-060, CD-066, CD-068 |
+| CVE-2026-136716 | Drupal core installer, second fix (**KEV Nov 27**, due Nov 30) | CD-061, CD-068 |
+| No CVE | Cacti 1.2.31 4HTTP2SHELL guest-session SQLi to command execution (public PoC Nov 26; no patch; SQLi probes seen Nov 27) | CD-065, CD-068 |
+| No CVE | WhiteArmor claim on Eversource grid GIS and customer data (unverified; deadline Dec 16) | CD-066, CD-058 |
+| No CVE | BravoX ransomware (Elektro-Ruppen, CH, listed Nov 27): Tor RDP onion service, SSH/SOCKS tunnel, wsftprm.sys EDR killer | CD-067 |
+| CVE-2025-41450, CVE-2026-133469, CVE-2026-103406, Mitel MiCollab set | KEV entries due Nov 28 | CD-055, CD-056, CD-057, CD-068 |
+| CVE-2026-129713, CVE-2026-123633 | Danfoss AK-SM 8xxA (unpatched; EPSS doubled), NGINX HTTP/2 (EPSS 0.22) | CD-055, CD-068 |
 
 ### 2026-11-27
 
@@ -336,17 +364,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
-2. Hunts for confirmed-exploited threats: CD-060, CD-061, CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
+1. The newest **CVE exposure check** (CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+2. Hunts for confirmed-exploited threats: CD-060, CD-061, CD-067, CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
 3. Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
-4. Standing hunts: CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
+4. Standing hunts: CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
 
 ## Repository layout
 
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-064), with its own newest-first README index
+├── hunts/      one file per hunt (CD-001 … CD-068), with its own newest-first README index
 └── sigma/      vendor-agnostic Sigma rules
 ```
 

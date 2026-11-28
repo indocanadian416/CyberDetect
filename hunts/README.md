@@ -7,6 +7,22 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Saturday, Nov 28, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-068](CD-068-cve-exposure-2026-11-28.md) | CVE Exposure Check: Nov 28 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-067](CD-067-bravox-ransomware-tor-rdp-onion-ssh-socks-edr-killer.md) | BravoX Ransomware: Tor Onion-Service RDP, dmw.exe SSH/SOCKS Tunnel, Warsaw_PM EDR Killer, Rclone and .bx-0000 Encryption | Impact / Command and Control | Defender + Sentinel + CrowdStrike |
+| [CD-066](CD-066-utility-gis-arcgis-bulk-data-theft-whitearmor.md) | Utility GIS Data Theft: Bulk ArcGIS / GeoServer Extraction from Internet-Facing Web Servers (WhiteArmor Eversource Claim) | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-065](CD-065-cacti-4http2shell-guest-sqli-poller-command-execution.md) | Cacti 4HTTP2SHELL Zero-Day: Guest-Session Second-Order SQL Injection to Poller Command Execution | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-060](CD-060-geoserver-wfs-stored-query-rce-chain-cve-2026-120705-129243.md) | GeoServer WFS Stored-Query RCE Chain *(reused; now KEV, due Nov 30)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-061](CD-061-drupal-installer-takeover-cve-2026-136716-132165.md) | Drupal Installer Takeover *(reused; CVE-2026-136716 now KEV, due Nov 30)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-055](CD-055-danfoss-ak-sm-800a-xml-cgi-abuse-kev-cve-2025-41450.md) | Danfoss AK-SM 800A Supervisory Controllers *(reused; KEV due today)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-056](CD-056-xen-orchestra-auth-bypass-cve-2026-133469-ustar-persistence.md) | Xen Orchestra Authentication Bypass *(reused; KEV due today)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-057](CD-057-juniper-ssc-salt-and-mitel-micollab-awv-appliance-rce.md) | Juniper SSC and Mitel MiCollab *(reused; KEV due today)* | Initial Access / Network Infrastructure | Sentinel + CrowdStrike NG-SIEM |
+| [CD-058](CD-058-vpn-intrusion-to-cloud-exfil-smart-meter-utility-vendors.md) | VPN Intrusion to Cloud-Storage Exfiltration *(reused: Eversource, Elektro-Ruppen, Uplight)* | Initial Access / Exfiltration | Defender + Sentinel + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: Lance still suspended)* | OT / ICS | Defender + CrowdStrike |
+
 ### Friday, Nov 27, 2026
 
 | ID | Hunt | Category | Platforms |
