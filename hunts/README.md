@@ -7,6 +7,20 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Sunday, Nov 29, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-072](CD-072-cve-exposure-2026-11-29.md) | CVE Exposure Check: Nov 29 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-071](CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse ("FortiBleed"): Spray-then-Success on Admin and SSL VPN, New Admin Accounts and Config Pulls | Initial Access / Network Infrastructure | Sentinel + CrowdStrike NG-SIEM |
+| [CD-070](CD-070-rhysida-ransomware-mining-supplier-precursors-multotec.md) | Rhysida Ransomware Precursors at Mining Suppliers and Sites: PsExec, AnyDesk, NTDS Dump, Log Clearing, Shadow-Copy Deletion and .rhysida Impact | Impact / Lateral Movement | Defender + CrowdStrike |
+| [CD-069](CD-069-losttrust-eclipse-streamer-mpcmdrun-mpclient-sideload.md) | LostTrust / Eclipse "Streamer": MpCmdRun.exe Side-Loading MpClient.dll, TmAsEngine.exe Masquerade, HTSOCKS Tunnel and OneDrive C2 | Defense Evasion / Command and Control | Defender + CrowdStrike |
+| [CD-060](CD-060-geoserver-wfs-stored-query-rce-chain-cve-2026-120705-129243.md) | GeoServer WFS Stored-Query RCE Chain *(reused; KEV due Nov 30)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-061](CD-061-drupal-installer-takeover-cve-2026-136716-132165.md) | Drupal Installer Takeover *(reused; KEV due Nov 30, EPSS now 0.055)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-065](CD-065-cacti-4http2shell-guest-sqli-poller-command-execution.md) | Cacti 4HTTP2SHELL Zero-Day *(reused; still no CVE or patch)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-066](CD-066-utility-gis-arcgis-bulk-data-theft-whitearmor.md) | Utility GIS Data Theft *(reused; WhiteArmor Eversource deadline Dec 16)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: Lance still suspended)* | OT / ICS | Defender + CrowdStrike |
+
 ### Saturday, Nov 28, 2026
 
 | ID | Hunt | Category | Platforms |
