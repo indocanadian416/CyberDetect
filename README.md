@@ -6,6 +6,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Sunday, Nov 29, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-072](hunts/CD-072-cve-exposure-2026-11-29.md) | CVE Exposure Check: Nov 29 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-071](hunts/CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse ("FortiBleed"): Spray-then-Success on Admin and SSL VPN, New Admin Accounts and Config Pulls | Initial Access / Network Infrastructure | Sentinel + CrowdStrike NG-SIEM |
+| [CD-070](hunts/CD-070-rhysida-ransomware-mining-supplier-precursors-multotec.md) | Rhysida Ransomware Precursors at Mining Suppliers and Sites: PsExec, AnyDesk, NTDS Dump, Log Clearing, Shadow-Copy Deletion and .rhysida Impact | Impact / Lateral Movement | Defender + CrowdStrike |
+| [CD-069](hunts/CD-069-losttrust-eclipse-streamer-mpcmdrun-mpclient-sideload.md) | LostTrust / Eclipse "Streamer": MpCmdRun.exe Side-Loading MpClient.dll, TmAsEngine.exe Masquerade, HTSOCKS Tunnel and OneDrive C2 | Defense Evasion / Command and Control | Defender + CrowdStrike |
+| [CD-060](hunts/CD-060-geoserver-wfs-stored-query-rce-chain-cve-2026-120705-129243.md) | GeoServer WFS Stored-Query RCE Chain *(reused; KEV due Nov 30)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-061](hunts/CD-061-drupal-installer-takeover-cve-2026-136716-132165.md) | Drupal Installer Takeover *(reused; KEV due Nov 30, EPSS now 0.055)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-065](hunts/CD-065-cacti-4http2shell-guest-sqli-poller-command-execution.md) | Cacti 4HTTP2SHELL Zero-Day *(reused; still no CVE or patch)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-066](hunts/CD-066-utility-gis-arcgis-bulk-data-theft-whitearmor.md) | Utility GIS Data Theft *(reused; WhiteArmor Eversource deadline Dec 16)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-052](hunts/CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: Lance still suspended)* | OT / ICS | Defender + CrowdStrike |
+
 ### Saturday, Nov 28, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -184,6 +198,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-11-29
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-120705, CVE-2026-129243 | GeoServer WFS chain (**KEV**, due Nov 30; NVD records published Nov 28, no score yet) | CD-060, CD-072 |
+| CVE-2026-136716 | Drupal core installer (**KEV**, due Nov 30; EPSS 0.012 to 0.055) | CD-061, CD-072 |
+| CVE-2020-1472, CVE-2024-47769 | ZeroLogon (**KEV**) and IDURAR ERP/CRM, cited for the LostTrust / Eclipse crew (three US energy co-ops in operator records) | CD-069, CD-072 |
+| No CVE | LostTrust / Eclipse Streamer implant: MpCmdRun.exe / MpClient.dll side-loading, TmAsEngine.exe, HTSOCKS, OneDrive C2 (SOCRadar Nov 26) | CD-069 |
+| No CVE | Rhysida ransomware (Multotec, ZA mining-equipment supplier, listed Nov 28) | CD-070 |
+| CVE-2026-24858, CVE-2025-59718 | FortiCloud SSO bypasses behind FortiBleed credential exposure; suspected Iranian tanker hacks (WSJ, Nov 24) | CD-071, CD-072 |
+| CVE-2026-76466 | Cisco Expressway database service root RCE (**KEV** Nov 20) | CD-072 |
+| No CVE | Cacti 1.2.31 4HTTP2SHELL (still no patch or vendor statement, Nov 28) | CD-065, CD-072 |
+| CVE-2026-129713, CVE-2026-123633 | Danfoss AK-SM 8xxA (unpatched), NGINX HTTP/2 (EPSS 0.22) | CD-055, CD-072 |
 
 ### 2026-11-28
 
@@ -364,17 +392,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
-2. Hunts for confirmed-exploited threats: CD-060, CD-061, CD-067, CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
+1. The newest **CVE exposure check** (CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+2. Hunts for confirmed-exploited threats: CD-060, CD-061, CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
 3. Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
-4. Standing hunts: CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
+4. Standing hunts: CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
 
 ## Repository layout
 
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-068), with its own newest-first README index
+├── hunts/      one file per hunt (CD-001 … CD-072), with its own newest-first README index
 └── sigma/      vendor-agnostic Sigma rules
 ```
 
