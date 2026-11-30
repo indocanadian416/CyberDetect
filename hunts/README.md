@@ -7,6 +7,21 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Monday, Nov 30, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-076](CD-076-cve-exposure-2026-11-30.md) | CVE Exposure Check: Nov 30 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-075](CD-075-abb-relion-relay-engineering-access-cve-2026-4641.md) | ABB Relion Protection Relays and SMU615: Engineering Access From Unexpected Hosts (CVE-2026-4641) | OT / ICS | Defender + CrowdStrike |
+| [CD-074](CD-074-booba-ransomware-ot-to-it-spread-remote-encryption.md) | Booba Ransomware: Spread From a Utility Plant Network Into IT, .booba Files and Remote Encryption From Unmanaged Hosts | Impact / Lateral Movement | Defender + Sentinel + CrowdStrike |
+| [CD-073](CD-073-plant-wellfield-control-host-os-integrity-recommissioning-lance.md) | Plant and Wellfield Control-System Hosts: Windows OS Integrity Before Re-Commissioning (Peninsula Energy Lance) | OT / ICS | Defender + CrowdStrike |
+| [CD-060](CD-060-geoserver-wfs-stored-query-rce-chain-cve-2026-120705-129243.md) | GeoServer WFS Stored-Query RCE Chain *(reused; KEV due today)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-061](CD-061-drupal-installer-takeover-cve-2026-136716-132165.md) | Drupal Installer Takeover *(reused; KEV due today)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-071](CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse ("FortiBleed") *(reused; tanker reporting continues, Telegraph Nov 29)* | Initial Access / Network Infrastructure | Sentinel + CrowdStrike NG-SIEM |
+| [CD-069](CD-069-losttrust-eclipse-streamer-mpcmdrun-mpclient-sideload.md) | LostTrust / Eclipse "Streamer" *(reused; C2 domains still resolve)* | Defense Evasion / Command and Control | Defender + CrowdStrike |
+| [CD-065](CD-065-cacti-4http2shell-guest-sqli-poller-command-execution.md) | Cacti 4HTTP2SHELL Zero-Day *(reused; still no CVE or patch)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: Lance restart under way)* | OT / ICS | Defender + CrowdStrike |
+
 ### Sunday, Nov 29, 2026
 
 | ID | Hunt | Category | Platforms |
