@@ -6,6 +6,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Tuesday, Dec 1, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-080](hunts/CD-080-cve-exposure-2026-12-01.md) | CVE Exposure Check: Dec 1 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-079](hunts/CD-079-automated-ai-assisted-exploitation-public-portals-canada-gc.md) | Automated (AI-Assisted) Exploitation of Public Portals: Multi-Exploit Bursts From One Source, Then Web-Server Child Processes and New Files (Government of Canada Incident) | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft: Infostealer-Exposed Sign-Ins and Bulk Export (LockBit5 Direct Energy Claim, JERA) | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-077](hunts/CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE (CVE-2026-61500, KEV due Dec 3) | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-050](hunts/CD-050-checkpoint-management-gt13-cve-2026-16232.md) | Check Point Security Management Server Intrusions by GT13 *(reused; HFS relay flaw now KEV)* | Initial Access / Defense Impairment | Sentinel + Defender + CrowdStrike |
+| [CD-060](hunts/CD-060-geoserver-wfs-stored-query-rce-chain-cve-2026-120705-129243.md) | GeoServer WFS Stored-Query RCE Chain *(reused; KEV deadline passed Nov 30)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-061](hunts/CD-061-drupal-installer-takeover-cve-2026-136716-132165.md) | Drupal Installer Takeover *(reused; KEV deadline passed Nov 30)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-075](hunts/CD-075-abb-relion-relay-engineering-access-cve-2026-4641.md) | ABB Relion Relays and SMU615 Engineering Access *(reused; still no fix)* | OT / ICS | Defender + CrowdStrike |
+| [CD-073](hunts/CD-073-plant-wellfield-control-host-os-integrity-recommissioning-lance.md) | Control-System Host OS Integrity Before Re-Commissioning *(reused; Lance restart under way)* | OT / ICS | Defender + CrowdStrike |
+| [CD-074](hunts/CD-074-booba-ransomware-ot-to-it-spread-remote-encryption.md) | Booba Ransomware Plant-to-IT Spread *(reused)* | Impact / Lateral Movement | Defender + Sentinel + CrowdStrike |
+
 ### Monday, Nov 30, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -214,6 +229,19 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-01
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-61500 | Rejetto HFS 3.0.0-3.2.0 session forgery to RCE (**KEV** added Nov 30, due **Dec 3**; used by GT13 as relay) | CD-077, CD-050, CD-080 |
+| CVE-2026-125160 | TYPO3 CMS form upload path disclosure (**KEV** added Nov 30, due Dec 14) | CD-080 |
+| CVE-2026-16232 | Check Point Security Management SmartConsole auth bypass (**KEV**; EPSS 0.80) | CD-050, CD-080 |
+| CVE-2026-124286 | Erlang/OTP ssl TLS 1.2/DTLS client server impersonation (CVSS 4.0 9.1) | CD-080 |
+| CVE-2026-120705, CVE-2026-129243, CVE-2026-136716 | GeoServer chain and Drupal installer (**KEV**, deadline passed Nov 30) | CD-060, CD-061, CD-080 |
+| CVE-2026-4641, CVE-2026-138109 | ABB Relion relays / SMU615 (no fix) and snap7 S7 server | CD-075, CD-080 |
+| No CVE | LockBit5 Direct Energy leak-site claim (Nov 30); JERA partner-data breach (detected Nov 28) | CD-078 |
+| No CVE | Government of Canada suspected AI-assisted intrusion; Global Affairs export-permit portal breach | CD-079 |
+
 ### 2026-11-30
 
 | CVE | Product / issue | Hunts |
@@ -421,17 +449,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
-2. Hunts for confirmed-exploited threats: CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
+1. The newest **CVE exposure check** (CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+2. Hunts for confirmed-exploited threats: CD-077 (HFS, KEV due Dec 3), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
 3. Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
-4. Standing hunts: CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
+4. Standing hunts: CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
 
 ## Repository layout
 
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-076), with its own newest-first README index
+├── hunts/      one file per hunt (CD-001 … CD-080), with its own newest-first README index
 └── sigma/      vendor-agnostic Sigma rules
 ```
 

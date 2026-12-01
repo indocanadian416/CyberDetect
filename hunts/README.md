@@ -7,6 +7,21 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Tuesday, Dec 1, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-080](CD-080-cve-exposure-2026-12-01.md) | CVE Exposure Check: Dec 1 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-079](CD-079-automated-ai-assisted-exploitation-public-portals-canada-gc.md) | Automated (AI-Assisted) Exploitation of Public Portals: Multi-Exploit Bursts From One Source, Then Web-Server Child Processes and New Files (Government of Canada Incident) | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-078](CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft: Infostealer-Exposed Sign-Ins and Bulk Export (LockBit5 Direct Energy Claim, JERA) | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-077](CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE (CVE-2026-61500, KEV due Dec 3) | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-050](CD-050-checkpoint-management-gt13-cve-2026-16232.md) | Check Point Security Management Server Intrusions by GT13 *(reused; HFS relay flaw now KEV)* | Initial Access / Defense Impairment | Sentinel + Defender + CrowdStrike |
+| [CD-060](CD-060-geoserver-wfs-stored-query-rce-chain-cve-2026-120705-129243.md) | GeoServer WFS Stored-Query RCE Chain *(reused; KEV deadline passed Nov 30)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-061](CD-061-drupal-installer-takeover-cve-2026-136716-132165.md) | Drupal Installer Takeover *(reused; KEV deadline passed Nov 30)* | Initial Access / Persistence | Sentinel + Defender + CrowdStrike |
+| [CD-075](CD-075-abb-relion-relay-engineering-access-cve-2026-4641.md) | ABB Relion Relays and SMU615 Engineering Access *(reused; still no fix)* | OT / ICS | Defender + CrowdStrike |
+| [CD-073](CD-073-plant-wellfield-control-host-os-integrity-recommissioning-lance.md) | Control-System Host OS Integrity Before Re-Commissioning *(reused; Lance restart under way)* | OT / ICS | Defender + CrowdStrike |
+| [CD-074](CD-074-booba-ransomware-ot-to-it-spread-remote-encryption.md) | Booba Ransomware Plant-to-IT Spread *(reused)* | Impact / Lateral Movement | Defender + Sentinel + CrowdStrike |
+
 ### Monday, Nov 30, 2026
 
 | ID | Hunt | Category | Platforms |
