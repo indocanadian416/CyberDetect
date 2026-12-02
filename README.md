@@ -6,6 +6,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Wednesday, Dec 2, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-085](hunts/CD-085-cve-exposure-2026-12-02.md) | CVE Exposure Check: Dec 2 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-084](hunts/CD-084-wp-rocket-path-traversal-rce-cve-2026-125812.md) | WP Rocket Path Traversal to Unauthenticated PHP Code Execution (CVE-2026-125812): Traversal Requests, New PHP in wp-content and PHP Spawning Shells | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-083](hunts/CD-083-agentic-offensive-framework-machine-speed-spray-to-privilege-cisa-aof.md) | Agentic Offensive Frameworks at Machine Speed: Spray Burst, First Success, Then App Credentials or Privileged Role Within Hours (CISA AOF Alert) | Initial Access / Credential Access | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-082](hunts/CD-082-developer-token-theft-source-repo-tampering-sap-github-incident.md) | Developer Token Theft and Source-Repository Tampering: Unusual GitHub Token Use, Bulk Clones, Force-Pushes and Signing-Key Access (SAP GitHub Incident) | Supply Chain / Credential Access | Sentinel + Defender + CrowdStrike |
+| [CD-081](hunts/CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers (TGR-STA-1128 / Storm-0784): Internet-Exposed PLC Access Over EtherNet/IP-CIP and OPC-UA, Project-File Pulls and Logic Changes, Published Infrastructure | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-077](hunts/CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE *(reused; KEV due Dec 3)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-007](hunts/CD-007-ot-industrial-protocols-to-public-ip.md) | OT: Industrial Protocols Going to Public IPs *(reused: CyberAv3ngers)* | OT / ICS | Defender + CrowdStrike |
+| [CD-052](hunts/CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: CyberAv3ngers)* | OT / ICS | Defender + CrowdStrike |
+| [CD-045](hunts/CD-045-artex-agentic-framework-user-agents.md) | ARTEX and Agentic Offensive Framework User Agents *(reused: CISA AOF alert)* | Reconnaissance / Initial Access | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-079](hunts/CD-079-automated-ai-assisted-exploitation-public-portals-canada-gc.md) | Automated (AI-Assisted) Exploitation of Public Portals *(reused: CISA AOF alert, Canada update)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-065](hunts/CD-065-cacti-4http2shell-guest-sqli-poller-command-execution.md) | Cacti 4HTTP2SHELL Zero-Day *(reused; still no CVE or patch)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+
 ### Tuesday, Dec 1, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -229,6 +245,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-02
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-125812 | WP Rocket < 3.24.2 path traversal to unauthenticated PHP execution (exploited; EPSS 0.073; not KEV) | CD-084, CD-085 |
+| CVE-2026-124010, CVE-2026-124014 | Copeland / Dixell XWEB EVO root command injection and config write (end of support; probing seen) | CD-085 |
+| CVE-2026-61500 | Rejetto HFS (**KEV**, due **Dec 3**) | CD-077, CD-085 |
+| CVE-2026-125160 | TYPO3 CMS (**KEV**, due Dec 14) | CD-080, CD-085 |
+| CVE-2026-99362 | Linux nfsd NFS2ROOT (EPSS 0.011 to 0.048) | CD-062, CD-085 |
+| CVE-2026-97631, CVE-2025-55182 | EDK II UEFI network boot overflow; React2Shell (**KEV**, React2Keys reporting) | CD-085 |
+| No CVE | CyberAv3ngers / TGR-STA-1128 PLC logic and safety-alarm tampering (US water, UK energy; Unit 42, Nov 30) | CD-081, CD-007, CD-052 |
+| No CVE | SAP GitHub token theft and source-code tampering report | CD-082 |
+| No CVE | CISA alert on agentic offensive frameworks (ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI) | CD-083, CD-045, CD-079 |
+
 ### 2026-12-01
 
 | CVE | Product / issue | Hunts |
@@ -449,17 +479,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
-2. Hunts for confirmed-exploited threats: CD-077 (HFS, KEV due Dec 3), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
+1. The newest **CVE exposure check** (CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+2. Hunts for confirmed-exploited threats: CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due Dec 3), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
 3. Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
-4. Standing hunts: CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
+4. Standing hunts: CD-082 (developer token theft and repo tampering), CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
 
 ## Repository layout
 
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-080), with its own newest-first README index
+├── hunts/      one file per hunt (CD-001 … CD-085), with its own newest-first README index
 └── sigma/      vendor-agnostic Sigma rules
 ```
 

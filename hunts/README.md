@@ -7,6 +7,22 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Wednesday, Dec 2, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-085](CD-085-cve-exposure-2026-12-02.md) | CVE Exposure Check: Dec 2 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-084](CD-084-wp-rocket-path-traversal-rce-cve-2026-125812.md) | WP Rocket Path Traversal to Unauthenticated PHP Code Execution (CVE-2026-125812): Traversal Requests, New PHP in wp-content and PHP Spawning Shells | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-083](CD-083-agentic-offensive-framework-machine-speed-spray-to-privilege-cisa-aof.md) | Agentic Offensive Frameworks at Machine Speed: Spray Burst, First Success, Then App Credentials or Privileged Role Within Hours (CISA AOF Alert) | Initial Access / Credential Access | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-082](CD-082-developer-token-theft-source-repo-tampering-sap-github-incident.md) | Developer Token Theft and Source-Repository Tampering: Unusual GitHub Token Use, Bulk Clones, Force-Pushes and Signing-Key Access (SAP GitHub Incident) | Supply Chain / Credential Access | Sentinel + Defender + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers (TGR-STA-1128 / Storm-0784): Internet-Exposed PLC Access Over EtherNet/IP-CIP and OPC-UA, Project-File Pulls and Logic Changes, Published Infrastructure | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-077](CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE *(reused; KEV due Dec 3)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-007](CD-007-ot-industrial-protocols-to-public-ip.md) | OT: Industrial Protocols Going to Public IPs *(reused: CyberAv3ngers)* | OT / ICS | Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: CyberAv3ngers)* | OT / ICS | Defender + CrowdStrike |
+| [CD-045](CD-045-artex-agentic-framework-user-agents.md) | ARTEX and Agentic Offensive Framework User Agents *(reused: CISA AOF alert)* | Reconnaissance / Initial Access | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-079](CD-079-automated-ai-assisted-exploitation-public-portals-canada-gc.md) | Automated (AI-Assisted) Exploitation of Public Portals *(reused: CISA AOF alert, Canada update)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-065](CD-065-cacti-4http2shell-guest-sqli-poller-command-execution.md) | Cacti 4HTTP2SHELL Zero-Day *(reused; still no CVE or patch)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+
 ### Tuesday, Dec 1, 2026
 
 | ID | Hunt | Category | Platforms |
