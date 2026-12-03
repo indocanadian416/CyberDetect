@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-119958 (Windows LDAP RCE, CVSS 9.8) |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application; T1059 |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-11 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 |
 
 ## Microsoft Defender XDR (KQL)
 

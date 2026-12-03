@@ -5,7 +5,7 @@
 | **Threat / CVE** | Volant Manticore (Check Point Research, 2026-11-24; The Hacker News, Industrial Cyber 2026-11-26): Iran-nexus espionage, assessed as former MuddyWater operators, active since at least September 2025. Targets: telecoms, airlines and critical infrastructure in Cyprus, and Saudi healthcare from September 2026. No energy victim is named, but the tradecraft (phishing to RMM, likely Fortinet SSL VPN access) matches what Iranian groups use against Gulf and Mediterranean energy firms. No CVE. |
 | **MITRE ATT&CK** | T1566.001 Spearphishing Attachment, T1204.002 Malicious File, T1219 Remote Access Software, T1102 Web Service (IPFS/Pinata C2), T1059.001 PowerShell, T1548.002 Bypass UAC (elevation prompt), T1033 System Owner/User Discovery, T1069.002 Domain Groups |
 | **Category** | Initial Access / Command and Control |
-| **First published** | 2026-11-27 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-27 |
 
 ## Microsoft Defender XDR (KQL)
 

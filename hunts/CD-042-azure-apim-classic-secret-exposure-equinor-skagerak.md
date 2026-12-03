@@ -5,7 +5,7 @@
 | **Threat / CVE** | Azure APIM Classic flaw (no CVE; Microsoft advisory MZK9-GH0). Unauthorised access to management functions let attackers run admin operations and read Named Values, IdP and OIDC client secrets, subscription keys and direct management API tokens. Microsoft identified it Nov 18 and closed the access path Nov 19, 2026; **the fix does not invalidate secrets taken before it**. Norway's NSM linked it to the Equinor (detected Nov 17) and Skagerak Energi (Nov 18) incidents and says other sectors in Norway and abroad were hit. Affected: Classic Developer, Basic, Standard, Premium. Not affected: Classic Consumption, all v2 tiers. |
 | **MITRE ATT&CK** | T1552 Unsecured Credentials, T1528 Steal Application Access Token, T1078.004 Valid Accounts: Cloud Accounts, T1098.001 Account Manipulation: Additional Cloud Credentials |
 | **Category** | Cloud / Credential Access |
-| **First published** | 2026-11-24 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-24 |
 
 ## Microsoft Sentinel (KQL)
 

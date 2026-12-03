@@ -5,7 +5,7 @@
 | **Threat / CVE** | ClickFix / Romulus platform (Siemens installer lure) |
 | **MITRE ATT&CK** | T1204.004 Malicious Copy and Paste |
 | **Category** | Execution |
-| **First published** | 2026-11-11 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 |
 
 ## Microsoft Defender XDR (KQL)
 

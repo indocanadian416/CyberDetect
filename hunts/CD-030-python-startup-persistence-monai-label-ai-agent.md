@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-133968 (GHSA-qc22-rmgc-vg94): MONAI Label up to 0.8.5, path traversal in `PUT /datastore/image` leading to RCE. Auth is off by default. Fix merged, no patched release yet. Exploited from Sept 2026 by a China-nexus actor (Amazon, moderate confidence) using autonomous Cairn agents. Not in KEV. |
 | **MITRE ATT&CK** | T1190, T1546.018 Python Startup Hooks, T1059.006 Python, T1090 Proxy |
 | **Category** | Persistence / Execution |
-| **First published** | 2026-11-21 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-21 |
 
 ## Microsoft Defender XDR (KQL)
 

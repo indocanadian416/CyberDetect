@@ -5,7 +5,7 @@
 | **Threat / CVE** | No CVE: access relies on controllers being reachable from the internet (Unit 42: "multi-vendor"; Siemens found no unknown flaw in its products). Targets: U.S. water and wastewater and the UK energy sector; scanning also hit North America, Europe and Asia-Pacific. Prior CISA advisory AA26-097A described logic changes that kept downstream code but overrode safe operating limits. Unit 42 says activity went quiet around Jul 24, 2026, but 185.225.17.225 was live at publication. |
 | **MITRE ATT&CK** | ICS: T0883 Internet Accessible Device, T0886 Remote Services, T0845 Program Upload, T0889 Modify Program, T0836 Modify Parameter, T0878 Alarm Suppression, T0832 Manipulation of View, T0831 Manipulation of Control. Enterprise: T1021.001 Remote Desktop Protocol, T1571 Non-Standard Port |
 | **Category** | OT / ICS |
-| **First published** | 2026-12-02 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-12-02 |
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 

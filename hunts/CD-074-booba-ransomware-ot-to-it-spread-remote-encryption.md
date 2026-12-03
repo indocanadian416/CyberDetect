@@ -5,7 +5,7 @@
 | **Threat / CVE** | Booba ("Booba Project") ransomware, first seen June 2026. ThreatDown (via Security Affairs and DataBreaches.net, Nov 28): an East Coast water plant and its local government; 48 machines locked down, 45 saved, 3 encrypted with the `.booba` extension; no evidence water operations were disrupted; initial access not stated; no state link found. ThreatDown says Booba was 44% of the ransomware cases its analysts handled over 90 days; SOCRadar counted 81 claimed attacks by Nov 17. Leak site per WatchGuard Ransomware Tracker. No CVE. |
 | **MITRE ATT&CK** | T1021.002 SMB/Windows Admin Shares, T1021.001 RDP, T1570 Lateral Tool Transfer, T1486 Data Encrypted for Impact, T1490 Inhibit System Recovery; ICS T0866 Exploitation of Remote Services, T0826 Loss of Availability (risk only; not reported) |
 | **Category** | Impact / Lateral Movement |
-| **First published** | 2026-11-30 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-30 |
 
 ## Microsoft Defender XDR (KQL)
 

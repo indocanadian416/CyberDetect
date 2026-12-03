@@ -5,7 +5,7 @@
 | **Threat / CVE** | No single CVE. CISA alert of Nov 30, 2026 (reported by Cybersecurity Dive, The Register and CyberScoop on Dec 1): the frameworks do not create new techniques but raise "speed and scale"; mitigations are reduced internet exposure, fast patching, phishing-resistant MFA, segmentation and least privilege. Builds on CD-040, CD-045 to CD-049 (ARTEX set). |
 | **MITRE ATT&CK** | T1110.003 Brute Force: Password Spraying, T1078.004 Valid Accounts: Cloud Accounts, T1098.001 Account Manipulation: Additional Cloud Credentials, T1098.003 Additional Cloud Roles, T1087.004 Account Discovery: Cloud Account |
 | **Category** | Initial Access / Credential Access |
-| **First published** | 2026-12-02 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-12-02 |
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 

@@ -5,7 +5,7 @@
 | **Threat / CVE** | N-able N-central "Able2Shell"; ScreenConnect SCKit; Barracuda ESG |
 | **MITRE ATT&CK** | T1136.001 Local Account |
 | **Category** | Persistence |
-| **First published** | 2026-11-11 (reused 11-12) (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 (reused 11-12) |
 
 ## Microsoft Defender XDR (KQL)
 

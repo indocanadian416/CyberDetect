@@ -5,7 +5,7 @@
 | **Threat / CVE** | PHP2Shell CVE-2026-109618 / CVE-2026-109619 (KEV); Check Point Gaia DynamicCLI CVE-2026-123039 (KEV Nov 13) |
 | **MITRE ATT&CK** | T1190, T1068 Exploitation for Privilege Escalation, T1505.003 Web Shell, T1046 Network Service Discovery, T1021.004 SSH, T1485 Data Destruction |
 | **Category** | Initial Access / Impact |
-| **First published** | 2026-11-20 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-20 |
 
 ## Microsoft Defender XDR (KQL)
 

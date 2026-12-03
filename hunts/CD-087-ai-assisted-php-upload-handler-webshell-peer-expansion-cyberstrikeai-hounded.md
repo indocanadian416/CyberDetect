@@ -5,7 +5,7 @@
 | **Threat / CVE** | No CVE (application logic and credential reuse). Published infrastructure: 2.26.80.51 and internet-money.xyz. |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application, T1552.001 Unsecured Credentials: Credentials In Files, T1505.003 Server Software Component: Web Shell, T1570 Lateral Tool Transfer, T1090.001 Proxy: Internal Proxy, T1213 Data from Information Repositories |
 | **Category** | Initial Access / Lateral Movement |
-| **First published** | 2026-12-03 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-12-03 |
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 
