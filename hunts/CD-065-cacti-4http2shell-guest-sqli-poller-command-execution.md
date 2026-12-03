@@ -5,7 +5,7 @@
 | **Threat / CVE** | No CVE assigned; no vendor patch as of 2026-11-28 (Cyber Kendra, InfoSec Monkey). Public PoC on GitHub (2026-11-26) plus a Python reproduction (2026-11-27). Previdian logged 22 time-based SQL injection attempts from one IP on 2026-11-27, no confirmed command execution. Requires the built-in guest account to be enabled. Energy relevance: Cacti graphs SNMP data from substation routers, RTU gateways, firewalls and plant networks, and stores SNMP community strings and device credentials. |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application, T1078.001 Default Accounts (guest), T1059.004 Unix Shell, T1505.003 Web Shell, T1552.001 Credentials in Files (stored SNMP credentials) |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-28 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-28 |
 
 ## Microsoft Sentinel (KQL)
 

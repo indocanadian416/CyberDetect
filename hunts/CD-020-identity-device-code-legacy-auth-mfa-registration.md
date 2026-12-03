@@ -5,7 +5,7 @@
 | **Threat / CVE** | Cold Relic (COLDRIVER) M365/Workspace intrusions; OAuth token phishing; Confluence intrusion ending in legacy-auth M365 sign-in |
 | **MITRE ATT&CK** | T1528; T1078.004; T1098.005 Device Registration |
 | **Category** | Cloud Identity |
-| **First published** | 2026-11-19 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-19 |
 
 ## Microsoft Sentinel (KQL, Entra ID sign-in and audit logs)
 

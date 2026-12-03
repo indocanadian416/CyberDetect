@@ -5,7 +5,7 @@
 | **Threat / CVE** | All six added to CISA KEV 2026-11-25, due 2026-11-28. Juniper Session Smart Conductor CVE-2026-103406 (9.8): the AutomatedProvisioner runs OS commands as root from a crafted salt minion ID, so no login is needed. Fixed in 7.0.5 / 7.1.7 / 7.2.3. The conductor pushes configuration to every SD-WAN router, including routers at remote substations, wellsites and mine sites. Mitel MiCollab AWV (MISA-2026-0012): command injection (10.0), XML injection (9.0), file upload, information exposure and authentication bypass, which chain to unauthenticated command execution. Fixed in 10.3.0.18. |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application, T1059.004 Unix Shell, T1133 External Remote Services, T1105 Ingress Tool Transfer |
 | **Category** | Initial Access / Network Infrastructure |
-| **First published** | 2026-11-26 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-26 |
 
 ## Microsoft Sentinel (KQL)
 

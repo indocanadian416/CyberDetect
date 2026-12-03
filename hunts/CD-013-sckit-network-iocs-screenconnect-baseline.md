@@ -5,7 +5,7 @@
 | **Threat / CVE** | ScreenConnect / SCKit worm (Huntress) |
 | **MITRE ATT&CK** | T1219; T1071 Application Layer Protocol |
 | **Category** | Command and Control |
-| **First published** | 2026-11-12 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-12 |
 
 ## Microsoft Defender XDR (KQL)
 

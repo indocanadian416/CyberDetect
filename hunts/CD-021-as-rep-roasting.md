@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-90436 Confluence intrusion (Rapid7) |
 | **MITRE ATT&CK** | T1558.004 AS-REP Roasting |
 | **Category** | Credential Access |
-| **First published** | 2026-11-19 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-19 |
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 

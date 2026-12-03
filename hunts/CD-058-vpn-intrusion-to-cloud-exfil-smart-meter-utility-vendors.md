@@ -5,7 +5,7 @@
 | **Threat / CVE** | Osaki Electric (Japanese smart-meter maker) said on 2026-11-25 that data left for an external cloud storage service before servers were encrypted on Nov 17. Meter production and shipments stopped; a staged restart is planned from Nov 27 and shipments from Dec 1. Industrial Cyber names Qilin (unverified). N0n listed Uplight (utility customer-program software) on 2026-11-25, claiming enrolment and home-energy data tied to at least 16 utility programs (unverified). No CVE or IOCs are published. |
 | **MITRE ATT&CK** | T1133 External Remote Services, T1078 Valid Accounts, T1021 Remote Services, T1567.002 Exfiltration to Cloud Storage, T1486 Data Encrypted for Impact |
 | **Category** | Initial Access / Exfiltration (supply chain) |
-| **First published** | 2026-11-26 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-26 |
 
 ## Microsoft Defender XDR (KQL)
 

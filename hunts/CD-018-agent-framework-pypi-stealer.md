@@ -5,7 +5,7 @@
 | **Threat / CVE** | Microsoft agent-framework PyPI compromise (Nov 17, 2026) |
 | **MITRE ATT&CK** | T1195.002; T1552.001 Credentials In Files |
 | **Category** | Supply Chain |
-| **First published** | 2026-11-19 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-19 |
 
 ## Microsoft Defender XDR (KQL)
 

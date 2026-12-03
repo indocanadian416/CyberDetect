@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-123158 OpenSSH "SSHole" (musl + PAM disabled, e.g. Alpine) |
 | **MITRE ATT&CK** | T1190; T1059.004 |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-11 (reused 11-12) (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 (reused 11-12) |
 
 ## Microsoft Defender XDR (KQL)
 

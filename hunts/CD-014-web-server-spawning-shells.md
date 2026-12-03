@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-119618 (Apache HTTP/2 RCE), PHP2Shell, NGINX CVE-2026-123007 |
 | **MITRE ATT&CK** | T1190; T1059.004; T1505.003 Web Shell |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-12 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-12 |
 
 ## Microsoft Defender XDR (KQL)
 

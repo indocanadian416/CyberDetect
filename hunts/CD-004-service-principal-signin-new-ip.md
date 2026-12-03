@@ -5,7 +5,7 @@
 | **Threat / CVE** | ARTEX AI-driven cloud intrusions (Chainalysis, Chainstack) |
 | **MITRE ATT&CK** | T1078.004 Cloud Accounts; T1528 Steal Application Access Token |
 | **Category** | Cloud Identity |
-| **First published** | 2026-11-11 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 |
 
 ## Microsoft Defender XDR (KQL)
 
