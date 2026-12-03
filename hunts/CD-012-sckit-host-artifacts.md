@@ -5,7 +5,7 @@
 | **Threat / CVE** | ScreenConnect / SCKit worm (Huntress, Nov 11-13) |
 | **MITRE ATT&CK** | T1219 Remote Access Tools; T1053.005 Scheduled Task; T1547.001 Run Keys |
 | **Category** | Persistence |
-| **First published** | 2026-11-12 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-12 |
 
 ## Microsoft Defender XDR (KQL)
 

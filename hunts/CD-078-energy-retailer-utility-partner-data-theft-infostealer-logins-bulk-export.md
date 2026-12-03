@@ -5,7 +5,7 @@
 | **Threat / CVE** | No CVE. **LockBit5** listed Direct Energy (US/Canada retail electricity and natural-gas provider, NRG Energy subsidiary) on its leak site on 2026-11-30 (ransomware.live, discovered 13:15 UTC; no data size or deadline shown; claim unverified). Hudson Rock data on the same page shows 17 employees and 1,542 users with infostealer-exposed credentials. **JERA** (Japan's largest power producer) detected unauthorised access to a system on 2026-11-28 and says 400+ records, possibly including e-mail addresses and business-partner data, were taken; generation and supply unaffected; no claimant (SecurityWeek, Dec 1). |
 | **MITRE ATT&CK** | T1078 Valid Accounts, T1078.004 Cloud Accounts, T1539 Steal Web Session Cookie, T1213.002 Data from Information Repositories: SharePoint, T1530 Data from Cloud Storage, T1560 Archive Collected Data, T1567 Exfiltration Over Web Service, T1657 Financial Theft (extortion) |
 | **Category** | Collection / Exfiltration |
-| **First published** | 2026-12-01 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-12-01 |
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 

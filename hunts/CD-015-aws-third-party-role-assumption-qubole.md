@@ -5,7 +5,7 @@
 | **Threat / CVE** | Qubole AWS credential abuse (Oct 14-26, 2026) |
 | **MITRE ATT&CK** | T1199 Trusted Relationship; T1078.004 |
 | **Category** | Cloud / Supply Chain |
-| **First published** | 2026-11-12 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-12 |
 
 ## Microsoft Sentinel (KQL, AWS CloudTrail connector)
 

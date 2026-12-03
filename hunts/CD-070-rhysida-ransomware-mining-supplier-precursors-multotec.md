@@ -5,7 +5,7 @@
 | **Threat / CVE** | Rhysida ransomware. New leak-site listing 2026-11-28: Multotec (South Africa; mineral-processing equipment and services supplier to mines), per ransomware.live. The listing is a criminal claim; no company statement found. No CVE. |
 | **MITRE ATT&CK** | T1133 External Remote Services, T1566 Phishing, T1021.002 SMB/Windows Admin Shares (PsExec), T1219 Remote Access Software, T1059.001 PowerShell, T1003.003 NTDS, T1070.001 Clear Windows Event Logs, T1490 Inhibit System Recovery, T1491.001 Internal Defacement, T1486 Data Encrypted for Impact |
 | **Category** | Impact / Lateral Movement |
-| **First published** | 2026-11-29 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-29 |
 
 ## Microsoft Defender XDR (KQL)
 

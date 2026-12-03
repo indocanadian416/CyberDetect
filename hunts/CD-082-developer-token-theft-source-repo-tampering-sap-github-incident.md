@@ -5,7 +5,7 @@
 | **Threat / CVE** | No CVE. SAP confirmed suspicious activity and says it found no evidence of unauthorised access to customer business data; reports say tampered code has not been shown to reach customer deliveries. Actor not named; AI assistance alleged but unconfirmed. Unrelated: The Gentlemen listed SAP's Latin American operations in October. |
 | **MITRE ATT&CK** | T1528 Steal Application Access Token, T1550.001 Use Alternate Authentication Material: Application Access Token, T1213.003 Data from Information Repositories: Code Repositories, T1195.002 Compromise Software Supply Chain, T1098.001 Additional Cloud Credentials, T1552.004 Unsecured Credentials: Private Keys |
 | **Category** | Supply Chain / Credential Access |
-| **First published** | 2026-12-02 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-12-02 |
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 

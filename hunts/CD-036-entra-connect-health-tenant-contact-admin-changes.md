@@ -5,7 +5,7 @@
 | **Threat / CVE** | Microsoft Entra Connect Health cloud monitoring API flaw (no CVE). Introduced Jul 23, detected Nov 9, fixed server-side Nov 19, 2026. Attackers read tenant ID, display name, initial domain, sync status, licence tier and admin / technical contact emails (read-only). Microsoft found no changes to monitoring settings. Reported Nov 22 via a customer notice (Cyber Security News). |
 | **MITRE ATT&CK** | T1589.002 Gather Victim Identity Information: Email Addresses, T1566 Phishing, T1098.003 Account Manipulation: Additional Cloud Roles |
 | **Category** | Cloud Identity |
-| **First published** | 2026-11-22 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-22 |
 
 ## Microsoft Sentinel (Entra ID AuditLogs)
 

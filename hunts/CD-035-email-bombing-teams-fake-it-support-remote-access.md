@@ -5,7 +5,7 @@
 | **Threat / CVE** | Ongoing campaign reported again on Nov 22, 2026 (Hackread) and earlier by Fortra, Arctic Wolf, Unit 42, eSentire and Sophos. Used by ransomware affiliates (Black Basta lineage, STAC5777) to get hands-on access. No CVE. |
 | **MITRE ATT&CK** | T1566.004 Spearphishing Voice, T1534 Internal Spearphishing, T1219 Remote Access Software, T1499 (email flooding as a pretext) |
 | **Category** | Initial Access / Social Engineering |
-| **First published** | 2026-11-22 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-22 |
 
 ## Microsoft Defender XDR (KQL)
 

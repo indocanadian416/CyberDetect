@@ -5,7 +5,7 @@
 | **Threat / CVE** | N-central 4EverAble2Shell / Agent2Shell (fixed in 2026.4 HF3, build 2026.4.1.39); public PoC for all 17 HF3 CVEs |
 | **MITRE ATT&CK** | T1190, T1496 Resource Hijacking |
 | **Category** | Impact / Post-Exploitation |
-| **First published** | 2026-11-20 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-20 |
 
 ## Microsoft Defender XDR (KQL)
 

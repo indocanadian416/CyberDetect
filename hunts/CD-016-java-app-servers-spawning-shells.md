@@ -5,7 +5,7 @@
 | **Threat / CVE** | Apache Axis CVE-2026-90436 (Confluence, N-central), Puppet CVE-2026-115731, Apache Roller CVE-2026-129448, Java4Shell CVE-2026-114938 |
 | **MITRE ATT&CK** | T1190; T1059.004 |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-19 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-19 |
 
 ## Microsoft Defender XDR (KQL)
 

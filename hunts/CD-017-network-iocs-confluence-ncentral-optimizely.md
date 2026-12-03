@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-90436; N-central exploitation; Optimizely Web injection; CVE-2026-84869 |
 | **MITRE ATT&CK** | T1071; T1572 Protocol Tunneling |
 | **Category** | Command and Control |
-| **First published** | 2026-11-19 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-19 |
 
 ## Microsoft Defender XDR (KQL)
 

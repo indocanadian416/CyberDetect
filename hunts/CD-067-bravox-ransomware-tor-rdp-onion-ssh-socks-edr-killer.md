@@ -5,7 +5,7 @@
 | **Threat / CVE** | BravoX ransomware (double extortion, active since January 2026). New leak-site victim 2026-11-27: Elektro-Ruppen (Switzerland; electrical installation and renewables contractor, per ransomware.live). The victim is a claim, not confirmed. TTPs and IOCs from InfoGuard Labs (2026-04-17); infrastructure may have changed. No CVE. |
 | **MITRE ATT&CK** | T1133 External Remote Services, T1078 Valid Accounts, T1046 Network Service Discovery, T1003.001 LSASS Memory, T1021.001 Remote Desktop Protocol, T1053.005 Scheduled Task, T1090.003 Multi-hop Proxy (Tor), T1572 Protocol Tunneling, T1068 / T1562.001 BYOVD to impair defenses, T1567.002 Exfiltration to Cloud Storage, T1486 Data Encrypted for Impact |
 | **Category** | Impact / Command and Control |
-| **First published** | 2026-11-28 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-28 |
 
 ## Microsoft Defender XDR (KQL)
 

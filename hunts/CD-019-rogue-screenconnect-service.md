@@ -5,7 +5,7 @@
 | **Threat / CVE** | ScreenConnect / SCKit wave 2 (Nov 13); CVE-2026-84869 |
 | **MITRE ATT&CK** | T1543.003 Windows Service; T1219 |
 | **Category** | Persistence |
-| **First published** | 2026-11-19 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-19 |
 
 ## Microsoft Defender XDR (KQL)
 

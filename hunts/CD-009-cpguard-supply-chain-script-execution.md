@@ -5,7 +5,7 @@
 | **Threat / CVE** | cPGuard update channel hijack (Nov 2, 2026) |
 | **MITRE ATT&CK** | T1195.002 Compromise Software Supply Chain |
 | **Category** | Supply Chain |
-| **First published** | 2026-11-11 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 |
 
 ## Microsoft Defender XDR (KQL)
 

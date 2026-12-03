@@ -5,7 +5,7 @@
 | **Threat / CVE** | "FortiBleed" (June 2026 reporting cluster; not a CVE): credential reuse plus brute force against FortiGate. Qualys names CVE-2026-24858 and CVE-2025-59718 (FortiCloud SSO bypasses) as likely credential sources. WSJ via TechCrunch (2026-11-24): US officials suspect Iran in as many as 50 hacks of oil, LNG and chemical tankers, possibly using FortiBleed access; the count is unconfirmed. Relevant to utilities and pipeline operators that run FortiGate at the IT/OT edge. |
 | **MITRE ATT&CK** | T1110.003 Password Spraying, T1110.004 Credential Stuffing, T1078 Valid Accounts, T1133 External Remote Services, T1098 Account Manipulation, T1602 Data from Configuration Repository |
 | **Category** | Initial Access / Network Infrastructure |
-| **First published** | 2026-11-29 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-29 |
 
 ## Microsoft Sentinel (KQL)
 

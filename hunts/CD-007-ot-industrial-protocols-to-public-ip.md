@@ -5,7 +5,7 @@
 | **Threat / CVE** | Iranian PLC targeting (AA26-097A); PHP2Shell in OT products |
 | **MITRE ATT&CK** | T1190; T0883 Internet Accessible Device (ICS) |
 | **Category** | OT / ICS |
-| **First published** | 2026-11-11 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 |
 
 ## Microsoft Defender XDR (KQL)
 

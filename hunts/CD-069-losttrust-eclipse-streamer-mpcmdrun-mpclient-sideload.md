@@ -5,7 +5,7 @@
 | **Threat / CVE** | LostTrust / Eclipse (Russian-speaking crew). SOCRadar (2026-11-26), relayed by GBHackers, Threadlinqs and Mallory (2026-11-27). Operator records list 17 organizations in four countries, including three US energy cooperatives (root and database access, customer records), an electrical contractor, a federal agency and healthcare. Records are not confirmed breaches. CVEs cited: CVE-2020-1472 (ZeroLogon, KEV), CVE-2024-47769 (IDURAR), ProxyLogon / ProxyShell. |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application, T1110.003 Password Spraying, T1574.002 DLL Side-Loading, T1036.005 Match Legitimate Name or Location, T1562.001 Disable or Modify Tools (ETW/AMSI), T1102.002 Bidirectional Communication (OneDrive), T1572 Protocol Tunneling, T1219 Remote Access Software, T1552.004 Private Keys, T1213.003 Code Repositories, T1486 Data Encrypted for Impact |
 | **Category** | Defense Evasion / Command and Control |
-| **First published** | 2026-11-29 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-29 |
 
 ## Microsoft Defender XDR (KQL)
 

@@ -5,7 +5,7 @@
 | **Threat / CVE** | Akira, Qilin, INC Ransom, Shadowbyt3$ and other active groups |
 | **MITRE ATT&CK** | T1490 Inhibit System Recovery; T1685.005 Clear Windows Event Logs; T1486 |
 | **Category** | Impact |
-| **First published** | 2026-11-11 (reused 11-12, 11-19) (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 (reused 11-12, 11-19) |
 
 ## Microsoft Defender XDR (KQL)
 

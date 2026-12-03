@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-110936 (Siemens Software Center, CISA KEV) |
 | **MITRE ATT&CK** | T1574.001 DLL Search Order Hijacking |
 | **Category** | Execution / Defense Evasion |
-| **First published** | 2026-11-11 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 |
 
 ## Microsoft Defender XDR (KQL)
 

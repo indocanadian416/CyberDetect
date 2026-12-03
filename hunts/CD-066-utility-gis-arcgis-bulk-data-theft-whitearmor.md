@@ -5,7 +5,7 @@
 | **Threat / CVE** | WhiteArmor extortion group (leak-site post 2026-11-26, $10M demand, countdown to 2026-12-16; BreachNews, ransomware.live). Claim unverified; Eversource has not commented. NMFTA (2026-11-12) says WhiteArmor targets vulnerable internet-facing web servers, uses AI tooling to find weaknesses and focuses on data theft rather than encryption. Related exposure: GeoServer CVE-2026-120705 / CVE-2026-129243 (KEV 2026-11-27, due 2026-11-30). |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application, T1213 Data from Information Repositories, T1530 Data from Cloud Storage, T1078 Valid Accounts, T1041 Exfiltration Over C2 Channel, T1567.002 Exfiltration to Cloud Storage |
 | **Category** | Collection / Exfiltration |
-| **First published** | 2026-11-28 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-28 |
 
 ## Microsoft Sentinel (KQL)
 

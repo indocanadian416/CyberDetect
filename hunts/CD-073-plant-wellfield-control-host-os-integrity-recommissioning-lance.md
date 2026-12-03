@@ -5,7 +5,7 @@
 | **Threat / CVE** | Peninsula Energy (ASX: PEN) Lance uranium ISR project, Wyoming. Its Nov 29 ASX release ("Peninsula to Commence Re-Commissioning of Lance Operations", relayed by Discovery Alert Nov 30) says the incident was **confined to the operating system software of the plant and wellfield control systems**; local logic controllers were not compromised and their programming is unchanged; corporate systems unaffected; no data theft found; reported to US federal law enforcement. Wellfield and ion-exchange restart expected in 3 to 5 days, full operations in 4 to 6 weeks. No attacker named. No CVE. |
 | **MITRE ATT&CK** | ICS: T0886 Remote Services, T0859 Valid Accounts, T0853 Scripting, T0872 Indicator Removal on Host, T0881 Service Stop, T0826 Loss of Availability. Enterprise: T1543.003 Windows Service, T1053.005 Scheduled Task, T1547.001 Run Keys, T1136.001 Local Account, T1070.001 Clear Windows Event Logs, T1021.001 RDP |
 | **Category** | OT / ICS |
-| **First published** | 2026-11-30 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-30 |
 
 ## Microsoft Defender XDR (KQL)
 

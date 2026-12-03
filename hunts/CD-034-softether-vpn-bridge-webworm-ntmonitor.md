@@ -5,7 +5,7 @@
 | **Threat / CVE** | Webworm (China-aligned espionage, Rapid7 moderate confidence), reported by Rapid7 on Nov 19, 2026. Misuse of a legitimate SoftEther feature, not a vulnerability. Targets: government organisations, mainly in Europe. Non-test configurations pointed to AS20473 (Vultr / The Constant Company). No IPs or domains published. |
 | **MITRE ATT&CK** | T1572 Protocol Tunneling, T1133 External Remote Services, T1543.003 Windows Service, T1036.005 Masquerading: Match Legitimate Name, T1071.001 Web Protocols |
 | **Category** | Command and Control / Persistence |
-| **First published** | 2026-11-22 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-22 |
 
 ## Microsoft Defender XDR (KQL)
 

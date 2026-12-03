@@ -5,7 +5,7 @@
 | **Threat / CVE** | SAP Nov 2026 CVSS 10 flaws: ICM2SHELL (CVE-2026-76964, CVE-2026-89126), PROXYGATE (CVE-2026-89103), SAML2 bypass (CVE-2026-120017) |
 | **MITRE ATT&CK** | T1190; T1059.004 Unix Shell |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-11 (reused 11-12) (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 (reused 11-12) |
 
 ## Microsoft Defender XDR (KQL)
 

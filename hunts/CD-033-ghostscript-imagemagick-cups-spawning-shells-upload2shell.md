@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-125396 "Upload2Shell": use-after-free via `.putgstringcopy` / `.forceput` in the Type 1 font loader, bypasses `-dSAFER`. Ghostscript before 10.08.0. Demonstrated by Paulos Yibelo (pwn.ai) through WordPress/Imagick, Roundcube 1.7.2 and unauthenticated CUPS queues on Debian 13. CVSS 4.0 8.5. Research demos only; no exploitation reported; not in KEV. EPSS doubled on Nov 22 (0.0016 to 0.0035). |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application, T1203 Exploitation for Client Execution, T1059.004 Unix Shell |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-22 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-22 |
 
 ## Microsoft Defender XDR (KQL)
 

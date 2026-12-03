@@ -1,6 +1,6 @@
 # CyberDetect
 
-Threat hunting queries for **Microsoft Defender XDR / Sentinel (KQL)** and **CrowdStrike Falcon (CQL / LogScale)**, written alongside a daily threat-intelligence briefing focused on the **energy and mining** sectors.
+Threat hunting queries for **Microsoft Defender XDR / Sentinel (KQL)** and **CrowdStrike Falcon (CQL / LogScale)**, written alongside a daily threat-intelligence briefing.
 
 Each hunt is one Markdown file with the query name, what it hunts for, the threat or CVE behind it, the MITRE ATT&CK mapping, and copy-ready queries for each platform. **Newest briefing first.**
 
@@ -372,7 +372,7 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | CVE | Product / issue | Hunts |
 |---|---|---|
 | CVE-2026-90817, CVE-2026-133968 + 13 more | Healthcare set: REDCap and MONAI Label (KEV, exploited), hospital VPNs (Ivanti, SonicWall, Cisco ASA), Cisco FMC (Interlock), PHP2Shell, Confluence/Axis, AntiCsrf, vCenter, Synology, Outlook, WordPress, Drupal | CD-054 |
-| CVE-2026-16232, CVE-2026-61500 | Check Point SmartConsole auth bypass (KEV) and Rejetto HFS session forgery; GT13 campaign against 24 management servers incl. energy and mining (**exploited**, GreyNoise) | CD-050, CD-053 |
+| CVE-2026-16232, CVE-2026-61500 | Check Point SmartConsole auth bypass (KEV) and Rejetto HFS session forgery; GT13 campaign against 24 management servers (**exploited**, GreyNoise) | CD-050, CD-053 |
 | CVE-2026-109618, CVE-2026-109619, CVE-2026-46300 | PAN-OS PHP2Shell + Fragnesia root chain (KEV; **exploited**, PAN-SA-2026-0015) | CD-051, CD-026, CD-053 |
 | CVE-2026-131914, CVE-2026-132165, CVE-2026-132224 | Idunno.AntiCsrf, Drupal Core installer, Optimizely Web Experimentation (**KEV Nov 24**, due Nov 27) | CD-039, CD-053 |
 | CVE-2026-20131, CVE-2026-20963, CVE-2025-68461, CVE-2026-20045 | Cisco FMC, SharePoint, Roundcube, Cisco Unified CM (KEV; EPSS jumped Nov 24) | CD-053 |

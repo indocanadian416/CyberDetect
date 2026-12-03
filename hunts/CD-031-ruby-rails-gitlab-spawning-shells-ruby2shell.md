@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-132825 "Ruby2Shell" (GHSA-34m4-m9fh-gqp5): one-byte heap overflow in String case conversion, reachable without login in default Rails and classic Sinatra per Veria Labs. Fixed in Ruby 3.3.14, 3.4.13, 4.0.10; GitLab 19.6.1. Public PoC referenced in the CVE record; EPSS rose about tenfold on Nov 21. No exploitation reported; not in KEV. |
 | **MITRE ATT&CK** | T1190, T1059.004 Unix Shell, T1505.003 Web Shell |
 | **Category** | Initial Access / Exploitation |
-| **First published** | 2026-11-21 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-21 |
 
 ## Microsoft Defender XDR (KQL)
 

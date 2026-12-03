@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-124194 (Outlook, CISA KEV) |
 | **MITRE ATT&CK** | T1187 Forced Authentication |
 | **Category** | Credential Access |
-| **First published** | 2026-11-11 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-11 |
 
 ## Microsoft Defender XDR (KQL)
 

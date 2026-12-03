@@ -5,7 +5,7 @@
 | **Threat / CVE** | CVE-2026-123890 (VMware vCenter, CVSS 9.8, exploited as a zero-day since early Sept 2026); initial access via BeyondTrust Remote Support CVE-2026-102764 (KEV) |
 | **MITRE ATT&CK** | T1190 Exploit Public-Facing Application, T1136.003 Create Cloud Account, T1606.002 Forge Web Credentials: SAML Tokens, T1021.004 SSH, T1505.003 Web Shell |
 | **Category** | Initial Access / Credential Access (virtualization) |
-| **First published** | 2026-11-20 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-20 |
 
 ## Microsoft Defender XDR (KQL)
 

@@ -5,7 +5,7 @@
 | **Threat / CVE** | Peninsula Energy (ASX: PEN) cyber incident. On Nov 20, 2026 it hit the plant and wellfield operating and control systems at the Lance in-situ recovery uranium project, Crook County, Wyoming. Operations are suspended until recovery and verification are complete. Corporate and admin systems were not affected. Shares were halted from Nov 23. No CVE, actor or IOCs published. Context: Dragos counted 19 ransomware attacks on mining organisations in Q3 2026, and the Canadian Cyber Centre warns of AI-assisted attacks on internet-exposed PLCs (energy, water). |
 | **MITRE ATT&CK** | ICS: T0822 External Remote Services, T0886 Remote Services, T0883 Internet Accessible Device, T0826 Loss of Availability. Enterprise: T1219 Remote Access Software, T1133 External Remote Services |
 | **Category** | OT / ICS |
-| **First published** | 2026-11-25 (Daily Threat Review: Energy and Mining) |
+| **First published** | 2026-11-25 |
 
 ## Microsoft Defender XDR (KQL)
 
