@@ -6,6 +6,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Thursday, Dec 3, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-090](hunts/CD-090-cve-exposure-2026-12-03.md) | CVE Exposure Check: Dec 3 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-089](hunts/CD-089-wago-wbm-routing-command-injection-profibus-config-cve-2026-80466.md) | WAGO Controllers and Panels: WBM Routing Command Injection and Unauthorized PROFIBUS Changes (CVE-2026-80466 / CVE-2026-88850, ICSA-26-335-01) | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-088](hunts/CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | JetBrains TeamCity Build-Agent Impersonation (CVE-2026-136858): Agent Registrations From Unknown IPs, New Agent Names and Secret Access by Unexpected Agents | Supply Chain / Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-087](hunts/CD-087-ai-assisted-php-upload-handler-webshell-peer-expansion-cyberstrikeai-hounded.md) | AI-Assisted Intrusion at Machine Speed: App-Config Credential Recovery, PHP Upload-Handler Web Shells on Peer Servers Within Minutes and Internal Relays (Microsoft ISP Case, CyberStrikeAI / Hounded) | Initial Access / Lateral Movement | Sentinel + Defender + CrowdStrike |
+| [CD-086](hunts/CD-086-hpe-networking-central-on-prem-hardcoded-ssh-api-auth-bypass-cve-2026-137285.md) | HPE Networking Central On-Premises Hard-Coded Credentials and API Auth Bypass (CVE-2026-137285 / -137286 / -137289): SSH Logins, Unexpected API Callers and Config Pushes | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-081](hunts/CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused: IRGC attribution and AI-use reporting, Dec 3)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-007](hunts/CD-007-ot-industrial-protocols-to-public-ip.md) | OT: Industrial Protocols Going to Public IPs *(reused: CyberAv3ngers, WAGO)* | OT / ICS | Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: N0n claims Eviny and GulfMark Energy)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-083](hunts/CD-083-agentic-offensive-framework-machine-speed-spray-to-privilege-cisa-aof.md) | Agentic Offensive Frameworks at Machine Speed *(reused: Microsoft ISP case)* | Initial Access / Credential Access | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-084](hunts/CD-084-wp-rocket-path-traversal-rce-cve-2026-125812.md) | WP Rocket Path Traversal to PHP RCE *(reused; still exploited, utility web defacement context)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-077](hunts/CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE *(reused; KEV due today)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+
 ### Wednesday, Dec 2, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -245,6 +261,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-03
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-137285, CVE-2026-137286, CVE-2026-137289 | HPE Networking Central On-Premises <= 2.5.8.12 hard-coded credentials (CVSS 10.0) and unauthenticated deserialization (9.8); fixed 2.5.8.13; not exploited, not KEV | CD-086, CD-090 |
+| CVE-2026-136858 | JetBrains TeamCity On-Premises build-agent impersonation (CVSS 9.1); not exploited | CD-088, CD-090 |
+| CVE-2026-80466, CVE-2026-88850 | WAGO OS Linux < 4.10.0 WBM routing command injection and PROFIBUS authorization (ICSA-26-335-01) | CD-089, CD-090 |
+| CVE-2026-124827 | Django4Shell GeoDjango RasterField file write (8.8; needs staff login) | CD-090 |
+| CVE-2026-98232 | Linux kernel USB2Shell SCSI CDL stack flaw (physical USB; EPSS 0.002 to 0.005) | CD-090 |
+| CVE-2026-125812, CVE-2026-61500, CVE-2026-124010 | Carry-overs: WP Rocket (exploited), Rejetto HFS (**KEV**, due **Dec 3**), XWEB EVO (EoS) | CD-084, CD-077, CD-090 |
+| No CVE | AI-assisted ISP intrusion (Microsoft, CyberStrikeAI / Hounded): web shells on three peers in 13 minutes | CD-087, CD-083 |
+| No CVE | CyberAv3ngers / TGR-STA-1128 update: IRGC attribution (DomainTools), AI use (Recorded Future) | CD-081, CD-007, CD-052 |
+| No CVE | N0n data-extortion claims against Eviny (NO) and GulfMark Energy (US) | CD-078 |
+
 ### 2026-12-02
 
 | CVE | Product / issue | Hunts |
@@ -479,9 +509,9 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
-2. Hunts for confirmed-exploited threats: CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due Dec 3), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
-3. Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
+1. The newest **CVE exposure check** (CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+2. Hunts for confirmed-exploited threats: CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
+3. Critical but not yet exploited: CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
 4. Standing hunts: CD-082 (developer token theft and repo tampering), CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
 
 ## Repository layout
@@ -489,7 +519,7 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-085), with its own newest-first README index
+├── hunts/      one file per hunt (CD-001 … CD-090), with its own newest-first README index
 └── sigma/      vendor-agnostic Sigma rules
 ```
 
