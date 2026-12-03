@@ -7,6 +7,22 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Thursday, Dec 3, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-090](CD-090-cve-exposure-2026-12-03.md) | CVE Exposure Check: Dec 3 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-089](CD-089-wago-wbm-routing-command-injection-profibus-config-cve-2026-80466.md) | WAGO Controllers and Panels: WBM Routing Command Injection and Unauthorized PROFIBUS Changes (CVE-2026-80466 / CVE-2026-88850, ICSA-26-335-01) | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-088](CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | JetBrains TeamCity Build-Agent Impersonation (CVE-2026-136858): Agent Registrations From Unknown IPs, New Agent Names and Secret Access by Unexpected Agents | Supply Chain / Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-087](CD-087-ai-assisted-php-upload-handler-webshell-peer-expansion-cyberstrikeai-hounded.md) | AI-Assisted Intrusion at Machine Speed: App-Config Credential Recovery, PHP Upload-Handler Web Shells on Peer Servers Within Minutes and Internal Relays (Microsoft ISP Case, CyberStrikeAI / Hounded) | Initial Access / Lateral Movement | Sentinel + Defender + CrowdStrike |
+| [CD-086](CD-086-hpe-networking-central-on-prem-hardcoded-ssh-api-auth-bypass-cve-2026-137285.md) | HPE Networking Central On-Premises Hard-Coded Credentials and API Auth Bypass (CVE-2026-137285 / -137286 / -137289): SSH Logins, Unexpected API Callers and Config Pushes | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused: IRGC attribution and AI-use reporting, Dec 3)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-007](CD-007-ot-industrial-protocols-to-public-ip.md) | OT: Industrial Protocols Going to Public IPs *(reused: CyberAv3ngers, WAGO)* | OT / ICS | Defender + CrowdStrike |
+| [CD-078](CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: N0n claims Eviny and GulfMark Energy)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-083](CD-083-agentic-offensive-framework-machine-speed-spray-to-privilege-cisa-aof.md) | Agentic Offensive Frameworks at Machine Speed *(reused: Microsoft ISP case)* | Initial Access / Credential Access | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-084](CD-084-wp-rocket-path-traversal-rce-cve-2026-125812.md) | WP Rocket Path Traversal to PHP RCE *(reused; still exploited, utility web defacement context)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-077](CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE *(reused; KEV due today)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+
 ### Wednesday, Dec 2, 2026
 
 | ID | Hunt | Category | Platforms |
