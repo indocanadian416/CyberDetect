@@ -6,6 +6,24 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Friday, Dec 4, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-095](hunts/CD-095-cve-exposure-2026-12-04.md) | CVE Exposure Check: Dec 4 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-094](hunts/CD-094-acronis-backup-cpanel-plesk-plugin-incorrect-authorization-kev-cve-2026-87887.md) | Acronis Backup Plugin for cPanel/WHM and Plesk Incorrect Authorization (CVE-2026-87887, KEV): Plugin Spawning Shells, Plugin Configuration Changes, Suspicious Plugin Endpoint Requests and Version Inventory | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-093](hunts/CD-093-codesys-online-services-rce-mbnet-static-mqtt-credentials-cve-2026-127148.md) | CODESYS Control Online Services RCE (PLC2SHELL, CVE-2026-127148) and mbNET / Helmholz REX Static MQTT Credentials (CVE-2026-60051): Controller and Router Access From Unexpected Hosts, Runtime Inventory | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-092](hunts/CD-092-device-code-phishing-rogue-entra-device-registration-mh-roadtools.md) | Device-Code Phishing to Rogue Entra Device Registration (Huntress "MH-" Campaign): MH- Device Names, ROADtools Builds, Device-Code Sign-In Then Registration Within 30 Minutes and Scripted Sign-In IPs | Identity / Credential Access | Sentinel + CrowdStrike NG-SIEM |
+| [CD-091](hunts/CD-091-veeam-service-provider-console-agent-impersonation-file-write-cve-2026-58073.md) | Veeam Service Provider Console Agent Impersonation and File Write to RCE (CVE-2026-58073 / CVE-2026-58072): Unknown Agent Sources, Non-Veeam Child Processes, New Web/Script Files and Backup Tampering | Initial Access / Impact (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-088](hunts/CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | JetBrains TeamCity Build-Agent Impersonation *(reused; watchTowr sees exploitation attempts)* | Supply Chain / Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-077](hunts/CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE *(reused; KEV deadline passed, EPSS 0.553)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-071](hunts/CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse ("FortiBleed") *(reused; up to 50 tankers hit, Fortinet edge suspected)* | Initial Access / Network Infrastructure | Sentinel + CrowdStrike NG-SIEM |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Veeam exploitation, Qilin)* | Impact | Defender + CrowdStrike |
+| [CD-007](hunts/CD-007-ot-industrial-protocols-to-public-ip.md) | OT: Industrial Protocols Going to Public IPs *(reused: CODESYS, mbNET/REX)* | OT / ICS | Defender + CrowdStrike |
+| [CD-052](hunts/CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: CODESYS, mbNET/REX)* | OT / ICS | Defender + CrowdStrike |
+| [CD-073](hunts/CD-073-plant-wellfield-control-host-os-integrity-recommissioning-lance.md) | Control-System Host OS Integrity Before Re-Commissioning *(reused; Lance restored from backups)* | OT / ICS | Defender + CrowdStrike |
+| [CD-086](hunts/CD-086-hpe-networking-central-on-prem-hardcoded-ssh-api-auth-bypass-cve-2026-137285.md) | HPE Networking Central On-Premises Hard-Coded Credentials and API Auth Bypass *(reused)* | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+
 ### Thursday, Dec 3, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -261,6 +279,19 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-04
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-58073, CVE-2026-58072 | Veeam Service Provider Console < 9.3.0.35057 agent impersonation / credential theft (v4 9.5) and file write to RCE (v4 9.0); **exploited** per Canadian Centre for Cyber Security AV26-777; not KEV | CD-091, CD-095, CD-008 |
+| CVE-2026-87887 | Acronis Backup plugin for cPanel/WHM < 1.9.3.1031 and Plesk < 1.8.12.659 incorrect authorization (7.5); **KEV** Dec 3, due **Dec 17** | CD-094, CD-095 |
+| CVE-2026-127148 | CODESYS Control online services OOB write, PLC2SHELL (9.8); Linux runtimes wait for 4.24.0.0; not exploited | CD-093, CD-095, CD-007 |
+| CVE-2026-60051 | mbNET / mbNET.mini / Helmholz REX static MQTT credentials (9.8); not exploited | CD-093, CD-095 |
+| CVE-2026-139281 | Linux netfilter IPv6 conntrack reassembly firewall bypass (9.1); Debian/Ubuntu fixes pending | CD-095 |
+| CVE-2026-136858, CVE-2026-137285, CVE-2026-61500 | Carry-overs: TeamCity (**exploitation attempts**), HPE COP, Rejetto HFS (KEV deadline passed, EPSS 0.553) | CD-088, CD-086, CD-077, CD-095 |
+| No CVE | Device-code phishing to rogue Entra devices (Huntress "MH-" campaign): 468 devices, 305 orgs | CD-092 |
+| No CVE | Tanker cyberattacks and threats, Fortinet edge suspected | CD-071 |
+
 ### 2026-12-03
 
 | CVE | Product / issue | Hunts |
@@ -509,9 +540,9 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
-2. Hunts for confirmed-exploited threats: CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
-3. Critical but not yet exploited: CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
+1. The newest **CVE exposure check** (CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+2. Hunts for confirmed-exploited threats: CD-091 (Veeam SPC, exploited per Cyber Centre), CD-092 (device-code phishing rogue devices), CD-094 (Acronis plugin, KEV), CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
+3. Critical but not yet exploited: CD-093 (CODESYS PLC2SHELL, mbNET/REX MQTT), CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
 4. Standing hunts: CD-082 (developer token theft and repo tampering), CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
 
 ## Repository layout
@@ -519,7 +550,7 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-090), with its own newest-first README index
+├── hunts/      one file per hunt (CD-001 … CD-095), with its own newest-first README index
 └── sigma/      vendor-agnostic Sigma rules
 ```
 
