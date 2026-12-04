@@ -7,6 +7,24 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Friday, Dec 4, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-095](CD-095-cve-exposure-2026-12-04.md) | CVE Exposure Check: Dec 4 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-094](CD-094-acronis-backup-cpanel-plesk-plugin-incorrect-authorization-kev-cve-2026-87887.md) | Acronis Backup Plugin for cPanel/WHM and Plesk Incorrect Authorization (CVE-2026-87887, KEV): Plugin Spawning Shells, Plugin Configuration Changes, Suspicious Plugin Endpoint Requests and Version Inventory | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-093](CD-093-codesys-online-services-rce-mbnet-static-mqtt-credentials-cve-2026-127148.md) | CODESYS Control Online Services RCE (PLC2SHELL, CVE-2026-127148) and mbNET / Helmholz REX Static MQTT Credentials (CVE-2026-60051): Controller and Router Access From Unexpected Hosts, Runtime Inventory | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-092](CD-092-device-code-phishing-rogue-entra-device-registration-mh-roadtools.md) | Device-Code Phishing to Rogue Entra Device Registration (Huntress "MH-" Campaign): MH- Device Names, ROADtools Builds, Device-Code Sign-In Then Registration Within 30 Minutes and Scripted Sign-In IPs | Identity / Credential Access | Sentinel + CrowdStrike NG-SIEM |
+| [CD-091](CD-091-veeam-service-provider-console-agent-impersonation-file-write-cve-2026-58073.md) | Veeam Service Provider Console Agent Impersonation and File Write to RCE (CVE-2026-58073 / CVE-2026-58072): Unknown Agent Sources, Non-Veeam Child Processes, New Web/Script Files and Backup Tampering | Initial Access / Impact (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-088](CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | JetBrains TeamCity Build-Agent Impersonation *(reused; watchTowr sees exploitation attempts)* | Supply Chain / Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-077](CD-077-rejetto-hfs-session-forgery-server-code-rce-cve-2026-61500.md) | Rejetto HFS Session Forgery to server_code RCE *(reused; KEV deadline passed, EPSS 0.553)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-071](CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse ("FortiBleed") *(reused; up to 50 tankers hit, Fortinet edge suspected)* | Initial Access / Network Infrastructure | Sentinel + CrowdStrike NG-SIEM |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Veeam exploitation, Qilin)* | Impact | Defender + CrowdStrike |
+| [CD-007](CD-007-ot-industrial-protocols-to-public-ip.md) | OT: Industrial Protocols Going to Public IPs *(reused: CODESYS, mbNET/REX)* | OT / ICS | Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: CODESYS, mbNET/REX)* | OT / ICS | Defender + CrowdStrike |
+| [CD-073](CD-073-plant-wellfield-control-host-os-integrity-recommissioning-lance.md) | Control-System Host OS Integrity Before Re-Commissioning *(reused; Lance restored from backups)* | OT / ICS | Defender + CrowdStrike |
+| [CD-086](CD-086-hpe-networking-central-on-prem-hardcoded-ssh-api-auth-bypass-cve-2026-137285.md) | HPE Networking Central On-Premises Hard-Coded Credentials and API Auth Bypass *(reused)* | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+
 ### Thursday, Dec 3, 2026
 
 | ID | Hunt | Category | Platforms |
