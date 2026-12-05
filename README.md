@@ -6,6 +6,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Saturday, Dec 5, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-100](hunts/CD-100-cve-exposure-2026-12-05.md) | CVE Exposure Check: Dec 5 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-099](hunts/CD-099-veeam-backup-replication-role-abuse-prejob-script-ssh-connector-em-cert-cve-2026-108145.md) | Veeam Backup & Replication Role Abuse (KB4948: CVE-2026-108145 / -87904 / -93027 / -108144): Pre-Job Script Injection, SSH Connector Misuse, Enterprise Manager Certificate Registration and Credential Disclosure | Privilege Escalation / Impact (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-098](hunts/CD-098-elinktek-uz801-4g-dongle-backdoor-c2-hardcoded-credentials-cve-2026-105103.md) | Elinktek UZ801 4G LTE USB Dongle Backdoor and Hard-Coded Credentials (CVE-2026-105103 / -105104): Manufacturer C2 Beacons, MQTT to the Vendor Broker, Unmanaged Cellular Modems on OT and Engineering Hosts | Supply Chain / OT Remote Access | Sentinel + Defender + CrowdStrike |
+| [CD-097](hunts/CD-097-n-able-n-central-4everable2shell-axis-soap-root-escalation-cve-2026-90436.md) | N-able N-central "4EverAble2Shell" (CVE-2026-90436, KEV): ServerUI SOAP Fault Exploitation, nable_wrapper.pl Root Escalation, java_update / xvd.service Persistence, Monero Miners and Huntback IOCs | Initial Access / Supply Chain (RMM) | Sentinel + Defender + CrowdStrike |
+| [CD-096](hunts/CD-096-azure-apim-classic-secret-theft-kev-cve-2026-139934-equinor.md) | Azure API Management Classic Secret Theft (CVE-2026-139934, KEV): Secret-Listing Operations, Direct Management API Use, Downstream Key Vault Reads and New-Source Service Principal Sign-Ins | Credential Access / Cloud | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-088](hunts/CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | JetBrains TeamCity Build-Agent Impersonation *(reused; exploitation attempts now reported by BleepingComputer and SecurityWeek)* | Supply Chain / Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-091](hunts/CD-091-veeam-service-provider-console-agent-impersonation-file-write-cve-2026-58073.md) | Veeam Service Provider Console Agent Impersonation *(reused; exploited, pair with CD-099)* | Initial Access / Impact (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: NRG Energy customer-data theft 8-K, Dec 4)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-094](hunts/CD-094-acronis-backup-cpanel-plesk-plugin-incorrect-authorization-kev-cve-2026-87887.md) | Acronis Backup Plugin for cPanel/WHM and Plesk *(reused; KEV due Dec 17)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-052](hunts/CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: cellular dongles, CD-098)* | OT / ICS | Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Veeam B&R and VSPC, N-central)* | Impact | Defender + CrowdStrike |
+
 ### Friday, Dec 4, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -279,6 +295,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-05
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-139934 | Azure API Management Classic incorrect authorization, secret theft (9.8); **KEV** Dec 4, due **Dec 7**; exploited against Equinor and Skagerak Energi; fixed service-side Nov 19, rotate secrets (MZK9-GH0) | CD-096, CD-100 |
+| CVE-2026-80325, CVE-2026-80326 | Ping Identity PingIDM script execution (9.9) and field-level access bypass (8.8); **KEV** Dec 4 | CD-100 |
+| CVE-2026-90436 | N-able N-central / Apache Axis 1.x SOAP fault RCE "4EverAble2Shell" (9.8, EPSS 0.666); KEV Nov 18; Huntback: HF2 not enough, use HF4 | CD-097, CD-100 |
+| CVE-2026-108144, CVE-2026-108145, CVE-2026-87904, CVE-2026-93027, CVE-2026-93025, CVE-2026-105479 | Veeam Backup & Replication KB4948 role abuse to SYSTEM/root, EM certificate takeover (v4 9.3–9.5); fixed 13.1.2.57 / 12.3.2.4934; not exploited | CD-099, CD-100, CD-008 |
+| CVE-2026-105103, CVE-2026-105104 | Elinktek UZ801 4G LTE dongle manufacturer backdoor C2 and hard-coded credentials (9.8); no fix | CD-098 |
+| CVE-2026-93646 | Zimbra OnlyOffice DocBuilder token authorization, unauthenticated command execution (9.8); 10.1.21 partial | CD-100 |
+| CVE-2026-125688, CVE-2026-125689 | TeamViewer Full Client screen decoder OOB write (8.8); fixed 15.84 | CD-100 |
+| CVE-2026-133300 | Azure Center for SAP Solutions incorrect authorization RCE (10.0); cloud-side fix, no customer action | CD-100 |
+| CVE-2026-136858, CVE-2026-58073, CVE-2026-58072, CVE-2026-87887 | Carry-overs: TeamCity (**exploitation attempts**), Veeam SPC (exploited), Acronis plugin (KEV due Dec 17) | CD-088, CD-091, CD-094, CD-100 |
+| No CVE | NRG Energy customer-data theft (8-K, Dec 4); generation not affected | CD-078 |
+
 ### 2026-12-04
 
 | CVE | Product / issue | Hunts |
@@ -540,9 +571,9 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
-2. Hunts for confirmed-exploited threats: CD-091 (Veeam SPC, exploited per Cyber Centre), CD-092 (device-code phishing rogue devices), CD-094 (Acronis plugin, KEV), CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
-3. Critical but not yet exploited: CD-093 (CODESYS PLC2SHELL, mbNET/REX MQTT), CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
+1. The newest **CVE exposure check** (CD-100, CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+2. Hunts for confirmed-exploited threats: CD-096 (Azure APIM secret theft, KEV due Dec 7), CD-097 (N-central 4EverAble2Shell, KEV), CD-091 (Veeam SPC, exploited per Cyber Centre), CD-092 (device-code phishing rogue devices), CD-094 (Acronis plugin, KEV), CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
+3. Critical but not yet exploited: CD-099 (Veeam B&R role abuse), CD-098 (Elinktek 4G dongle backdoor), CD-093 (CODESYS PLC2SHELL, mbNET/REX MQTT), CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
 4. Standing hunts: CD-082 (developer token theft and repo tampering), CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
 
 ## Repository layout
@@ -550,7 +581,7 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-095), with its own newest-first README index
+├── hunts/      one file per hunt (CD-001 … CD-100), with its own newest-first README index
 └── sigma/      vendor-agnostic Sigma rules
 ```
 

@@ -7,6 +7,22 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Saturday, Dec 5, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-100](CD-100-cve-exposure-2026-12-05.md) | CVE Exposure Check: Dec 5 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-099](CD-099-veeam-backup-replication-role-abuse-prejob-script-ssh-connector-em-cert-cve-2026-108145.md) | Veeam Backup & Replication Role Abuse (KB4948: CVE-2026-108145 / -87904 / -93027 / -108144): Pre-Job Script Injection, SSH Connector Misuse, Enterprise Manager Certificate Registration and Credential Disclosure | Privilege Escalation / Impact (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-098](CD-098-elinktek-uz801-4g-dongle-backdoor-c2-hardcoded-credentials-cve-2026-105103.md) | Elinktek UZ801 4G LTE USB Dongle Backdoor and Hard-Coded Credentials (CVE-2026-105103 / -105104): Manufacturer C2 Beacons, MQTT to the Vendor Broker, Unmanaged Cellular Modems on OT and Engineering Hosts | Supply Chain / OT Remote Access | Sentinel + Defender + CrowdStrike |
+| [CD-097](CD-097-n-able-n-central-4everable2shell-axis-soap-root-escalation-cve-2026-90436.md) | N-able N-central "4EverAble2Shell" (CVE-2026-90436, KEV): ServerUI SOAP Fault Exploitation, nable_wrapper.pl Root Escalation, java_update / xvd.service Persistence, Monero Miners and Huntback IOCs | Initial Access / Supply Chain (RMM) | Sentinel + Defender + CrowdStrike |
+| [CD-096](CD-096-azure-apim-classic-secret-theft-kev-cve-2026-139934-equinor.md) | Azure API Management Classic Secret Theft (CVE-2026-139934, KEV): Secret-Listing Operations, Direct Management API Use, Downstream Key Vault Reads and New-Source Service Principal Sign-Ins | Credential Access / Cloud | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-088](CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | JetBrains TeamCity Build-Agent Impersonation *(reused; exploitation attempts now reported by BleepingComputer and SecurityWeek)* | Supply Chain / Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-091](CD-091-veeam-service-provider-console-agent-impersonation-file-write-cve-2026-58073.md) | Veeam Service Provider Console Agent Impersonation *(reused; exploited, pair with CD-099)* | Initial Access / Impact (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-078](CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: NRG Energy customer-data theft 8-K, Dec 4)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-094](CD-094-acronis-backup-cpanel-plesk-plugin-incorrect-authorization-kev-cve-2026-87887.md) | Acronis Backup Plugin for cPanel/WHM and Plesk *(reused; KEV due Dec 17)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Mining / ISR Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: cellular dongles, CD-098)* | OT / ICS | Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Veeam B&R and VSPC, N-central)* | Impact | Defender + CrowdStrike |
+
 ### Friday, Dec 4, 2026
 
 | ID | Hunt | Category | Platforms |
