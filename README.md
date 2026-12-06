@@ -6,6 +6,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Sunday, Dec 6, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-105](hunts/CD-105-cve-exposure-2026-12-06.md) | CVE Exposure Check: Dec 6 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-104](hunts/CD-104-grafana-zabbix-datasource-viewer-script-execute-calico-flexvolume-escape-cve-2026-110338.md) | Monitoring and Container Platform Abuse: Grafana Zabbix Data Source Viewer Script Execution (CVE-2026-110338) and Calico FlexVolume Path Traversal to Node Root (CVE-2026-129109) | Privilege Escalation / Monitoring and Container Platforms | Sentinel + Defender + CrowdStrike |
+| [CD-103](hunts/CD-103-manageengine-applications-manager-management-socket-unauth-rce-cve-2026-121827.md) | ManageEngine Applications Manager Management Socket Unauthenticated RCE (CVE-2026-121827): JVM-Spawned Shells, Non-Admin Inbound Connections, Web-Root Writes and Version Inventory | Initial Access / Exploitation (Monitoring Platform) | Sentinel + Defender + CrowdStrike |
+| [CD-102](hunts/CD-102-play-ransomware-electric-cooperative-grixba-adfind-winrar-exfil-playcrypt.md) | Play Ransomware Against Electric Utilities (Jasper County REMC Leak-Site Claim): Grixba and AdFind Discovery, AV Tampering, WinRAR + WinSCP Exfiltration and PlayCrypt Notes | Ransomware / Utilities | Sentinel + Defender + CrowdStrike |
+| [CD-101](hunts/CD-101-battery-supply-chain-peer-ransomware-pre-encryption-staging-gpo-mass-deploy.md) | Supply-Chain Peer Ransomware (LG Energy Solution Global IT Shutdown): Pre-Encryption Staging, GPO / PsExec Mass Deployment, Recovery Destruction and Partner Traffic | Impact / Supply Chain (Ransomware) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: LG Energy Solution, Play / Jasper County REMC)* | Impact | Defender + CrowdStrike |
+| [CD-083](hunts/CD-083-agentic-offensive-framework-machine-speed-spray-to-privilege-cisa-aof.md) | Agentic Offensive Framework Machine-Speed Spray to Privilege *(reused: FBI PSA Dec 5 on autonomous AI frameworks)* | Identity / Credential Access | Sentinel + CrowdStrike |
+| [CD-045](hunts/CD-045-artex-agentic-framework-user-agents.md) | ARTEX Agentic Framework User Agents *(reused: FBI PSA Dec 5, "artex" in user agents and account names)* | Initial Access / Recon | Sentinel + CrowdStrike |
+| [CD-081](hunts/CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused: Unit 42 escalation coverage Dec 3–5)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-096](hunts/CD-096-azure-apim-classic-secret-theft-kev-cve-2026-139934-equinor.md) | Azure API Management Classic Secret Theft *(reused; KEV due Dec 7)* | Credential Access / Cloud | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-100](hunts/CD-100-cve-exposure-2026-12-05.md) | CVE Exposure Check: Dec 5 *(reused: PingIDM KEV due Dec 7)* | Exposure / Vulnerability | Defender + CrowdStrike |
+
 ### Saturday, Dec 5, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -294,6 +310,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-06
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-121827, CVE-2026-125736, CVE-2026-123027 | ManageEngine Applications Manager management socket unauthenticated RCE (9.8, EPSS 0.094) and shutdown-socket default password (7.5); fixed build 182900; not KEV | CD-103, CD-105 |
+| CVE-2026-137330 | vBulletin2Shell PHP object injection, unauthenticated RCE (9.8); public PoC; fixed 6.2.2/6.2.3/6.2.4 PL1 | CD-105 |
+| CVE-2026-129109 | Tigera Calico FlexVolume path traversal, container escape to node root (v4 9.4); fixed 3.32.4 / 3.33.1 | CD-104, CD-105 |
+| CVE-2026-110338 | Grafana Zabbix data source: Viewer can run Zabbix scripts with stored credentials (8.2); fixed 6.10.3 | CD-104, CD-105 |
+| CVE-2026-93023 | Veeam Backup & Replication SSRF, NTLM capture of stored credentials (v4 8.2, Backup Operator) | CD-105, CD-099 |
+| CVE-2026-80466, CVE-2026-88850 | WAGO OS Linux WBM routing command injection (8.8) and PROFIBUS config change (8.1); fixed 4.10.0 (FW32) | CD-105 |
+| CVE-2026-145055 | PraisonAI insecure defaults, unauthenticated agent tool execution (9.8); fixed 4.8.0 | CD-105 |
+| CVE-2026-139934, CVE-2026-80325, CVE-2026-80326 | Carry-over KEV entries due **Dec 7**: Azure APIM Classic, PingIDM | CD-096, CD-100, CD-105 |
+| No CVE | LG Energy Solution global IT shutdown after external cyberattack, suspected ransomware (Dec 6) | CD-101, CD-008 |
+| No CVE | Play leak-site claim: Jasper County REMC, US electric co-op (Dec 4, unverified) | CD-102 |
 
 ### 2026-12-05
 
