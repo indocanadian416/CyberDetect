@@ -7,6 +7,22 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Sunday, Dec 6, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-105](CD-105-cve-exposure-2026-12-06.md) | CVE Exposure Check: Dec 6 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-104](CD-104-grafana-zabbix-datasource-viewer-script-execute-calico-flexvolume-escape-cve-2026-110338.md) | Monitoring and Container Platform Abuse: Grafana Zabbix Data Source Viewer Script Execution (CVE-2026-110338) and Calico FlexVolume Path Traversal to Node Root (CVE-2026-129109) | Privilege Escalation / Monitoring and Container Platforms | Sentinel + Defender + CrowdStrike |
+| [CD-103](CD-103-manageengine-applications-manager-management-socket-unauth-rce-cve-2026-121827.md) | ManageEngine Applications Manager Management Socket Unauthenticated RCE (CVE-2026-121827): JVM-Spawned Shells, Non-Admin Inbound Connections, Web-Root Writes and Version Inventory | Initial Access / Exploitation (Monitoring Platform) | Sentinel + Defender + CrowdStrike |
+| [CD-102](CD-102-play-ransomware-electric-cooperative-grixba-adfind-winrar-exfil-playcrypt.md) | Play Ransomware Against Electric Utilities (Jasper County REMC Leak-Site Claim): Grixba and AdFind Discovery, AV Tampering, WinRAR + WinSCP Exfiltration and PlayCrypt Notes | Ransomware / Utilities | Sentinel + Defender + CrowdStrike |
+| [CD-101](CD-101-battery-supply-chain-peer-ransomware-pre-encryption-staging-gpo-mass-deploy.md) | Supply-Chain Peer Ransomware (LG Energy Solution Global IT Shutdown): Pre-Encryption Staging, GPO / PsExec Mass Deployment, Recovery Destruction and Partner Traffic | Impact / Supply Chain (Ransomware) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: LG Energy Solution, Play / Jasper County REMC)* | Impact | Defender + CrowdStrike |
+| [CD-083](CD-083-agentic-offensive-framework-machine-speed-spray-to-privilege-cisa-aof.md) | Agentic Offensive Framework Machine-Speed Spray to Privilege *(reused: FBI PSA Dec 5 on autonomous AI frameworks)* | Identity / Credential Access | Sentinel + CrowdStrike |
+| [CD-045](CD-045-artex-agentic-framework-user-agents.md) | ARTEX Agentic Framework User Agents *(reused: FBI PSA Dec 5, "artex" in user agents and account names)* | Initial Access / Recon | Sentinel + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused: Unit 42 escalation coverage Dec 3–5)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-096](CD-096-azure-apim-classic-secret-theft-kev-cve-2026-139934-equinor.md) | Azure API Management Classic Secret Theft *(reused; KEV due Dec 7)* | Credential Access / Cloud | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-100](CD-100-cve-exposure-2026-12-05.md) | CVE Exposure Check: Dec 5 *(reused: PingIDM KEV due Dec 7)* | Exposure / Vulnerability | Defender + CrowdStrike |
+
 ### Saturday, Dec 5, 2026
 
 | ID | Hunt | Category | Platforms |
