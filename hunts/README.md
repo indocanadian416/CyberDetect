@@ -7,6 +7,37 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Tuesday, Dec 8, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-112](CD-112-cve-exposure-2026-12-08.md) | CVE Exposure Check: Dec 8 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-111](CD-111-the-cabal-data-theft-extortion-oem-telco-bulk-export-komatsu-bell.md) | "The Cabal" Data-Theft Extortion (Komatsu, Bell Canada / Bell Media Claims): Bulk SharePoint / OneDrive Downloads, Secret-File Staging, Cloud-Storage Uploads, Agent-Speed Graph Activity and Archive Staging | Collection / Exfiltration (Data-Theft Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-110](CD-110-teamviewer-unauth-rce-chain-vendor-remote-access-ot-cve-2026-125690.md) | TeamViewer Unauthenticated RCE Chain on Vendor and OT Remote-Access Hosts (CVE-2026-125690): TeamViewer Spawning Shells, Unpatched Builds, OT / Engineering Installs, Executable Writes and First-Time Peers | Initial Access / Remote Access | Sentinel + Defender + CrowdStrike |
+| [CD-107](CD-107-exchange-owa-zero-day-xss-crafted-email-session-abuse-cve-2026-145693.md) | Exchange Server OWA Zero-Day XSS *(reused; now CISA KEV, due Dec 10)* | Initial Access / Collection (Email Server) | Sentinel + Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: pair with CD-110, TeamViewer)* | OT / ICS | Defender + CrowdStrike |
+| [CD-083](CD-083-agentic-offensive-framework-machine-speed-spray-to-privilege-cisa-aof.md) | Agentic Offensive Framework Machine-Speed Spray to Privilege *(reused: pair with CD-111)* | Identity / Credential Access | Sentinel + CrowdStrike |
+| [CD-078](CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: NRG / Direct Energy, LockBit deadline Dec 15)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-106](CD-106-managed-vdi-cloud-pc-provider-compromise-pivot-to-production-lg-cns.md) | Managed VDI / Cloud PC Provider Pivot to Production *(reused: LG Energy Solution, 13 of 15 plants back)* | Initial Access / Lateral Movement | Sentinel + Defender + CrowdStrike |
+| [CD-101](CD-101-battery-supply-chain-peer-ransomware-pre-encryption-staging-gpo-mass-deploy.md) | Supply-Chain Peer Ransomware *(reused: LG Energy Solution)* | Impact / Supply Chain (Ransomware) | Sentinel + Defender + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+
+### Monday, Dec 7, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-109](CD-109-cve-exposure-2026-12-07.md) | CVE Exposure Check: Dec 7 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-108](CD-108-litellm-proxy-unauth-file-read-master-key-theft-pnpm-store-traversal-cve-2026-145672.md) | AI Gateway and Developer Tooling: LiteLLM Proxy Unauthenticated File Read and Master-Key Theft (CVE-2026-145672) and pnpm Global Virtual Store Traversal Overwriting Git Hooks (CVE-2026-145650) | Credential Access / Supply Chain (AI and Developer Tooling) | Sentinel + Defender + CrowdStrike |
+| [CD-107](CD-107-exchange-owa-zero-day-xss-crafted-email-session-abuse-cve-2026-145693.md) | Exchange Server OWA Zero-Day XSS via Crafted Email (CVE-2026-145693): OWA-Created Inbox and Forwarding Rules, Script-Laden Inbound Mail, Suspicious OWA Requests, w3wp Children and OWA Web-Folder Writes | Initial Access / Collection (Email Server) | Sentinel + Defender + CrowdStrike |
+| [CD-106](CD-106-managed-vdi-cloud-pc-provider-compromise-pivot-to-production-lg-cns.md) | Managed VDI / Cloud PC Provider Compromise Pivoting to Production (LG CNS → LG Energy Solution): VDI Fan-Out to Servers, Admin Tools on VDI Hosts, Provider-Account Sign-In Anomalies and Staging From VDI | Initial Access / Lateral Movement (Trusted Relationship, MSP) | Sentinel + Defender + CrowdStrike |
+| [CD-101](CD-101-battery-supply-chain-peer-ransomware-pre-encryption-staging-gpo-mass-deploy.md) | Supply-Chain Peer Ransomware *(reused: LG Energy Solution 15-plant halt)* | Impact / Supply Chain (Ransomware) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: LG Energy Solution / LG CNS)* | Impact | Defender + CrowdStrike |
+| [CD-096](CD-096-azure-apim-classic-secret-theft-kev-cve-2026-139934-equinor.md) | Azure API Management Classic Secret Theft *(reused; KEV due Dec 7)* | Credential Access / Cloud | Sentinel + Defender + CrowdStrike NG-SIEM |
+| [CD-100](CD-100-cve-exposure-2026-12-05.md) | CVE Exposure Check: Dec 5 *(reused: PingIDM KEV due Dec 7)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-103](CD-103-manageengine-applications-manager-management-socket-unauth-rce-cve-2026-121827.md) | ManageEngine Applications Manager Management Socket Unauthenticated RCE *(reused)* | Initial Access / Exploitation | Sentinel + Defender + CrowdStrike |
+| [CD-049](CD-049-artex-console-on-your-hosts-ai-key-session-harvesting.md) | ARTEX Console on Your Hosts: AI Key and Session Harvesting *(reused: pair with CD-108)* | Credential Access | Sentinel + Defender + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+
 ### Sunday, Dec 6, 2026
 
 | ID | Hunt | Category | Platforms |
