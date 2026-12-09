@@ -6,6 +6,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Wednesday, Dec 9, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-116](hunts/CD-116-cve-exposure-2026-12-09.md) | CVE Exposure Check: Dec 9 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-115](hunts/CD-115-watchguard-fireware-ikev2-preauth-rce-ivanti-vtm-auth-bypass-cve-2026-93887.md) | Remote-Site Edge Devices: WatchGuard Fireware IKEv2 Pre-Auth RCE (CVE-2026-93887), WatchGuard System Manager Unauthenticated Access and Ivanti vTM Admin Auth Bypass (CVE-2026-141275): iked Crashes, IKEv2 Floods, New Admin Sessions and Config Changes | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-114](hunts/CD-114-hashicorp-ci-bot-compromise-terraform-vault-packer-release-tampering.md) | HashiCorp CI Bot-Account Compromise (HCSEC-2026-64): Unexpected Terraform Provider, Vault and Packer Binaries, Unpinned Upgrades, Off-Site Downloads and Secrets Access From IaC Runners | Supply Chain (IaC and Secrets Management) | Sentinel + Defender + CrowdStrike |
+| [CD-113](hunts/CD-113-nemesiis-iis-aspnet-runtime-compilation-rce-cve-2026-142748.md) | NemesIIS: IIS / Classic ASP.NET Runtime-Compilation Unauthenticated RCE (CVE-2026-142748): w3wp Shells, Unexpected Compiles, New Web Files, Crafted-Path Requests and Scanner IPs | Initial Access / Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-107](hunts/CD-107-exchange-owa-zero-day-xss-crafted-email-session-abuse-cve-2026-145693.md) | Exchange Server OWA Zero-Day XSS *(reused; KEV due Dec 10, still no patch)* | Initial Access / Collection (Email Server) | Sentinel + Defender + CrowdStrike |
+| [CD-106](hunts/CD-106-managed-vdi-cloud-pc-provider-compromise-pivot-to-production-lg-cns.md) | Managed VDI / Cloud PC Provider Pivot to Production *(reused: LG Energy Solution, 14 of 15 plants back, police investigation)* | Initial Access / Lateral Movement | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Transnet port terminals, Energo / Aurora claim)* | Impact | Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: Energo / Aurora claim, NRG / Direct Energy deadline Dec 15)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-081](hunts/CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+
 ### Tuesday, Dec 8, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -341,6 +355,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-09
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-142748 | .NET Framework / IIS classic ASP.NET runtime-compilation RCE "NemesIIS" (9.8); fixed Dec 8 (restart needed); exploitation attempts within hours (Previdian, GreyNoise, watchTowr); reaches Exchange (unauth) and SharePoint; not KEV | CD-113, CD-116 |
+| CVE-2026-132566 | Windows Kerberos unauthenticated RCE (9.8), all supported Windows Server, DCs first | CD-116 |
+| CVE-2026-118158, CVE-2026-132575 | Exchange SE RCE (9.8), KB5133455 | CD-116 |
+| CVE-2026-130196, CVE-2026-136562 | SharePoint Server SE RCE (9.8) | CD-116 |
+| CVE-2026-145693 | Exchange OWA XSS zero-day (9.3); **KEV due Dec 10**; still no patch after Patch Tuesday | CD-107, CD-116 |
+| CVE-2026-93887, CVE-2026-133164, CVE-2026-129183, CVE-2026-142511, CVE-2026-129093 | WatchGuard Fireware IKEv2 / iked / management RCE (9.3–9.5) and WSM unauthenticated access (9.9 / 9.3); Fireware 2026.5 / 12.12.5, WSM 2026.5 | CD-115, CD-116 |
+| CVE-2026-141275, CVE-2026-126124 | Ivanti vTM admin auth bypass (9.8, 22.9R7); Ivanti ITSM unauthenticated deserialization RCE (10.0) | CD-115, CD-116 |
+| CVE-2026-120172, CVE-2026-120161, CVE-2026-120164 | SAP HANA memory corruption (9.1), Web Dispatcher EPP (9.0), BTP Kyma API Gateway auth bypass (10.0) | CD-116 |
+| No CVE | HashiCorp CI bot-account compromise (HCSEC-2026-64): Terraform providers, Vault, Packer release credentials exposed; release freeze | CD-114 |
 
 ### 2026-12-08
 
