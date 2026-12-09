@@ -7,6 +7,20 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Wednesday, Dec 9, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-116](CD-116-cve-exposure-2026-12-09.md) | CVE Exposure Check: Dec 9 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-115](CD-115-watchguard-fireware-ikev2-preauth-rce-ivanti-vtm-auth-bypass-cve-2026-93887.md) | Remote-Site Edge Devices: WatchGuard Fireware IKEv2 Pre-Auth RCE (CVE-2026-93887), WatchGuard System Manager Unauthenticated Access and Ivanti vTM Admin Auth Bypass (CVE-2026-141275): iked Crashes, IKEv2 Floods, New Admin Sessions and Config Changes | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-114](CD-114-hashicorp-ci-bot-compromise-terraform-vault-packer-release-tampering.md) | HashiCorp CI Bot-Account Compromise (HCSEC-2026-64): Unexpected Terraform Provider, Vault and Packer Binaries, Unpinned Upgrades, Off-Site Downloads and Secrets Access From IaC Runners | Supply Chain (IaC and Secrets Management) | Sentinel + Defender + CrowdStrike |
+| [CD-113](CD-113-nemesiis-iis-aspnet-runtime-compilation-rce-cve-2026-142748.md) | NemesIIS: IIS / Classic ASP.NET Runtime-Compilation Unauthenticated RCE (CVE-2026-142748): w3wp Shells, Unexpected Compiles, New Web Files, Crafted-Path Requests and Scanner IPs | Initial Access / Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-107](CD-107-exchange-owa-zero-day-xss-crafted-email-session-abuse-cve-2026-145693.md) | Exchange Server OWA Zero-Day XSS *(reused; KEV due Dec 10, still no patch)* | Initial Access / Collection (Email Server) | Sentinel + Defender + CrowdStrike |
+| [CD-106](CD-106-managed-vdi-cloud-pc-provider-compromise-pivot-to-production-lg-cns.md) | Managed VDI / Cloud PC Provider Pivot to Production *(reused: LG Energy Solution, 14 of 15 plants back, police investigation)* | Initial Access / Lateral Movement | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Transnet port terminals, Energo / Aurora claim)* | Impact | Defender + CrowdStrike |
+| [CD-078](CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: Energo / Aurora claim, NRG / Direct Energy deadline Dec 15)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+
 ### Tuesday, Dec 8, 2026
 
 | ID | Hunt | Category | Platforms |
