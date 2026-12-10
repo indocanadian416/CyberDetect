@@ -7,6 +7,22 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Thursday, Dec 10, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-121](CD-121-cve-exposure-2026-12-10.md) | CVE Exposure Check: Dec 10 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-120](CD-120-cisco-secure-email-gateway-header-code-injection-f5-bigip-apm-vdi-rce-kev-cve-2026-131530.md) | Exploited Edge Appliances (KEV Dec 9): Cisco Secure Email Gateway Anti-Spam Header Code Injection to Root (CVE-2026-131530) and F5 BIG-IP APM VDI-Profile Unauthenticated RCE (CVE-2026-145717): Malformed Headers, Appliance Outbound Connections, Cluster SSH Key Reuse, TMM Crashes and New Admin Sessions | Initial Access / Network Infrastructure (Email Gateway and Remote Access) | Sentinel + Defender + CrowdStrike |
+| [CD-119](CD-119-caspian-raven-word-template-macro-persistence-plink-reverse-ssh-cloudflared-service-ews-mailbox-theft.md) | Caspian Raven Espionage: Word Startup-Template Macro Persistence, Plink Reverse SSH Tunnels, cloudflared Service Install, OWA / VPN Password Spraying and Bulk EWS Mailbox Downloads | Espionage / Collection (Email) | Sentinel + Defender + CrowdStrike |
+| [CD-118](CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Mass Exploitation, Post-Compromise Stage (CVE-2026-142748, now KEV): WinSxS Carrier Reads, Paired vbc.exe Compiles, o_*.txt Output Files, GodPotato, XMRig, Cloud-Credential Sweeps and Operator Infrastructure | Initial Access / Post-Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-117](CD-117-turntag-struvite-internet-exposed-rockwell-plc-cip-tag-writes-alarm-suppression.md) | TURNTAG / STRUVITE ICS Malware: Internet-Exposed Rockwell CompactLogix and MicroLogix PLCs, External EtherNet/IP (CIP) Sessions, Tag Writes, Mode Changes and Alarm Suppression | OT / ICS (PLC Manipulation) | Sentinel + Defender + CrowdStrike |
+| [CD-113](CD-113-nemesiis-iis-aspnet-runtime-compilation-rce-cve-2026-142748.md) | NemesIIS Initial Exploitation *(reused; pair with CD-118, now KEV)* | Initial Access / Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-107](CD-107-exchange-owa-zero-day-xss-crafted-email-session-abuse-cve-2026-145693.md) | Exchange Server OWA Zero-Day XSS *(reused; KEV due today, Dec 10, still no patch)* | Initial Access / Collection (Email Server) | Sentinel + Defender + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers / TGR-STA-1128 PLC Logic Tampering *(reused: pair with CD-117, TURNTAG)* | OT / ICS | Sentinel + Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: pair with CD-117)* | OT / ICS | Defender + CrowdStrike |
+| [CD-115](CD-115-watchguard-fireware-ikev2-preauth-rce-ivanti-vtm-auth-bypass-cve-2026-93887.md) | Remote-Site Edge Devices: WatchGuard and Ivanti vTM *(reused: pair with CD-120)* | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: NemesIIS EDR-rollback checks, ExxonMobil / WhiteArmor claim)* | Impact | Defender + CrowdStrike |
+
 ### Wednesday, Dec 9, 2026
 
 | ID | Hunt | Category | Platforms |
