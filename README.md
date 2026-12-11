@@ -6,6 +6,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Friday, Dec 11, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-125](hunts/CD-125-cve-exposure-2026-12-11.md) | CVE Exposure Check: Dec 11 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-124](hunts/CD-124-pan-os-saml-signature-verification-bypass-dos-ssrf-kev-cve-2026-0342.md) | PAN-OS SAML Response Signature-Verification Flaw (CVE-2026-0342, KEV Dec 10): Crafted SAML Responses to GlobalProtect / Management / Captive Portal, Maintenance-Mode Crashes, Firewall-Originated Requests to Internal Services | Initial Access / Network Infrastructure (Firewall and Remote Access) | Sentinel + Defender + CrowdStrike |
+| [CD-123](hunts/CD-123-iis-forms-auth-path-equivalence-access-bypass-rce-oob-kev-cve-2026-105519.md) | Second Exploited IIS Flaw: ASP.NET Forms-Authentication Path-Equivalence Bypass to RCE (CVE-2026-105519, Out-of-Band Dec 10, KEV): Anonymous 200s on Protected Paths, Path-Variant Requests, w3wp Children and Missing OOB KBs | Initial Access / Exploitation (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-122](hunts/CD-122-fortimanager-fortianalyzer-admin-auth-bypass-rce-kev-cve-2026-147577.md) | FortiManager / FortiAnalyzer Admin Auth Bypass to Unauthenticated Command Execution (CVE-2026-147577, KEV Dec 10): Fortinet IOC IPs, Admin-Port Access, /tmp/a_auth_keys.bak, New Admins / SSH Keys and Unexpected Pushes to Managed FortiGates | Initial Access / Network Infrastructure (Firewall Management) | Sentinel + Defender + CrowdStrike |
+| [CD-118](hunts/CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Post-Compromise *(reused: EPSS now 0.99, Huntress 3,247 servers; pair with CD-123)* | Initial Access / Post-Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-088](hunts/CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | TeamCity Build-Agent Impersonation *(reused: CVE-2026-136858 now KEV, due Dec 13)* | Supply Chain / Initial Access (CI/CD) | Sentinel + Defender + CrowdStrike |
+| [CD-117](hunts/CD-117-turntag-struvite-internet-exposed-rockwell-plc-cip-tag-writes-alarm-suppression.md) | TURNTAG / STRUVITE PLC Tag Writes *(reused: UK attributes July industrial-device attack to Iran)* | OT / ICS (PLC Manipulation) | Sentinel + Defender + CrowdStrike |
+| [CD-052](hunts/CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: pair with CD-122 / CD-124)* | OT / ICS | Defender + CrowdStrike |
+| [CD-120](hunts/CD-120-cisco-secure-email-gateway-header-code-injection-f5-bigip-apm-vdi-rce-kev-cve-2026-131530.md) | Cisco SEG and F5 BIG-IP APM *(reused: Cisco KEV due Dec 12)* | Initial Access / Network Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: Mexican Ministry of Energy / Hyflock claim)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+
 ### Thursday, Dec 10, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -371,6 +386,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-11
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-147577 | Fortinet FortiManager / FortiAnalyzer admin-interface auth bypass to command execution (9.6 Fortinet / 9.8 CNA); **KEV Dec 10, due Dec 13**; exploited against FortiManager; fixed 8.0.3 / 7.6.9 | CD-122, CD-125 |
+| CVE-2026-105519 | Microsoft IIS ASP.NET Forms-auth path-equivalence bypass to RCE (8.1); out-of-band Dec 10; **KEV Dec 10, due Dec 13** | CD-123, CD-125 |
+| CVE-2026-0342 | Palo Alto PAN-OS / Panorama SAML response signature verification (v4 8.3): DoS to maintenance mode and SSRF; **KEV Dec 10, due Dec 24** | CD-124, CD-125 |
+| CVE-2026-136858 | JetBrains TeamCity agent-registration auth bypass (9.1); **added to KEV Dec 10, due Dec 13** | CD-088, CD-125 |
+| CVE-2026-142748 | .NET Framework / IIS "NemesIIS" (9.8); KEV Dec 9; EPSS now 0.99; Huntress 3,247 impacted servers by Dec 10 | CD-118, CD-113, CD-125 |
+| CVE-2026-131530 | Cisco Secure Email Gateway anti-spam engine (KEV, due Dec 12) | CD-120, CD-125 |
 
 ### 2026-12-10
 
