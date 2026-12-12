@@ -6,6 +6,23 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Saturday, Dec 12, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-130](hunts/CD-130-cve-exposure-2026-12-12.md) | CVE Exposure Check: Dec 12 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-129](hunts/CD-129-vite-dev-server-network-exposed-module-id-injection-rce-kev-cve-2026-140097.md) | Vite Dev Server Module-Identifier Injection to File Read and RCE (CVE-2026-140097, KEV Dec 11, Due Dec 14): Dev Servers Bound to All Interfaces, Inbound Connections to 5173 / 4173, Crafted Virtual-Module Requests and node Spawning Shells | Initial Access / Developer Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-128](hunts/CD-128-emperador-ransomware-systemkiller-byovd-ksldriver-edr-kill-loop-recovery-disable.md) | Emperador Ransomware "SystemKiller" EDR Killer: Microsoft-Signed KSLDriver.sys Loads, New Kernel-Driver Services, Security-Agent Kill Loop, Task Manager / Registry Editor / Safe Mode Disabled and Mass Service Stops | Defense Evasion / Impact (Ransomware) | Sentinel + Defender + CrowdStrike |
+| [CD-127](hunts/CD-127-nemesiis-operator-infrastructure-acronis-sophos-iocs-edr-killer-cobalt-strike-miners-cve-2026-142748.md) | NemesIIS Operator Infrastructure and Payloads (Acronis TRU and Sophos): IOC IPs, Relay Domains, Payload Hashes, WINMM.dll Side-Load via zoom.exe, Scheduled Tasks, svc_iis Accounts and Marker Files | Post-Exploitation / Command and Control (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-126](hunts/CD-126-ignition-cirrus-link-mqtt-embedded-h2-database-empty-password-rce-cve-2026-129747.md) | Ignition SCADA Gateways: Cirrus Link MQTT Engine / Transmission / Injector Embedded H2 Database With Empty Admin Password (CVE-2026-129747) and Hard-Coded Shutdown Password (CVE-2026-134908): Remote Connections to TCP 9092–9098, Gateway Java Spawning Shells, Vulnerable Modules and Silent Alarm-Store Loss | OT / ICS (SCADA Gateway) | Sentinel + Defender + CrowdStrike |
+| [CD-122](hunts/CD-122-fortimanager-fortianalyzer-admin-auth-bypass-rce-kev-cve-2026-147577.md) | FortiManager / FortiAnalyzer Auth Bypass *(reused: KEV due Dec 13)* | Initial Access / Network Infrastructure (Firewall Management) | Sentinel + Defender + CrowdStrike |
+| [CD-123](hunts/CD-123-iis-forms-auth-path-equivalence-access-bypass-rce-oob-kev-cve-2026-105519.md) | IIS Forms-Auth Path-Equivalence Bypass *(reused: KEV due Dec 13; Cyber Centre AL26-031)* | Initial Access / Exploitation (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-118](hunts/CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Post-Compromise *(reused: pair with CD-127; Sophos saw Weaxor ransomware on 22 servers)* | Initial Access / Post-Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-117](hunts/CD-117-turntag-struvite-internet-exposed-rockwell-plc-cip-tag-writes-alarm-suppression.md) | TURNTAG / STRUVITE PLC Tag Writes *(reused: pair with CD-126 for SCADA alarm integrity)* | OT / ICS (PLC Manipulation) | Sentinel + Defender + CrowdStrike |
+| [CD-093](hunts/CD-093-codesys-online-services-rce-mbnet-static-mqtt-credentials-cve-2026-127148.md) | CODESYS Online-Services RCE (PLC2Shell) *(reused: Schneider adds Modicon M258 / LMC058 / LMC078 / M310, mitigations only)* | OT / ICS | Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Escambia River Electric Cooperative / Metaencryptor claim; pair with CD-128)* | Impact | Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: Escambia River Electric Cooperative claim)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+
 ### Friday, Dec 11, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -386,6 +403,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-12
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-129747 | Cirrus Link MQTT Engine / Transmission / cloud Injectors for Inductive Automation Ignition: embedded H2 database admin account with empty password, SQL and Java code execution in the Gateway (9.8); ICSA-26-344-01; fixed 4.0.37 / 5.0.5; not exploited | CD-126, CD-130 |
+| CVE-2026-134908 | Same modules: hard-coded H2 management password lets an attacker shut down alarm / history storage silently (7.5, v4 8.7) | CD-126, CD-130 |
+| CVE-2026-140097 | Vite dev server module-identifier injection to file read and RCE (v4 9.1); **KEV Dec 11, due Dec 14** | CD-129, CD-130 |
+| CVE-2026-142748 | .NET Framework / IIS "NemesIIS" (9.8); KEV Dec 9; EPSS 0.9999; Acronis / Sophos operator infrastructure, Weaxor ransomware on 22 servers | CD-127, CD-118, CD-130 |
+| CVE-2026-147577 | FortiManager / FortiAnalyzer auth bypass (9.8); **KEV due Dec 13** | CD-122, CD-130 |
+| CVE-2026-105519 | IIS ASP.NET Forms-auth path equivalence (8.1); **KEV due Dec 13**; Cyber Centre AL26-031 | CD-123, CD-130 |
+| CVE-2026-136858 | JetBrains TeamCity agent auth bypass (9.1); **KEV due Dec 13** | CD-088, CD-130 |
+| CVE-2026-126124 | Ivanti ITSM unauthenticated deserialization RCE (10.0); exploitation attempts (Previdian); not KEV | CD-130 |
+| CVE-2026-127148 | CODESYS Control runtime "PLC2Shell" pre-auth RCE (9.8); Schneider adds Modicon M258 / LMC058 / LMC078 / M310 (mitigations only); not exploited | CD-093, CD-130 |
+| No CVE | Emperador ransomware SystemKiller BYOVD EDR killer (Microsoft-signed KSLDriver.sys, Symantec) | CD-128 |
 
 ### 2026-12-11
 
