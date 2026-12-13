@@ -7,6 +7,23 @@ Full CVE index and run order: [main README](../README.md).
 ## Hunt index (newest first)
 
 
+### Sunday, Dec 13, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-134](CD-134-cve-exposure-2026-12-13.md) | CVE Exposure Check: Dec 13 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-133](CD-133-sungrow-logger1000a-solar-datalogger-hardcoded-credentials-cyberpower-ppbe-ups-rce-cve-2026-125936.md) | Solar and UPS Management Exposure: Sungrow Logger1000A Hard-Coded / Predictable Credentials and Unsigned Firmware (CVE-2026-125935 to -125938) and CyberPower PPBE File Upload / Path Traversal to Code Execution (CVE-2026-120992, CVE-2026-123004) | OT / ICS (Solar PV and Power Management) | Sentinel + Defender + CrowdStrike |
+| [CD-132](CD-132-windows-server-2012-r2-internet-facing-iis-aspnet-nemesiis-no-fix-exposure-cve-2026-142748.md) | Unpatchable NemesIIS Exposure: Internet-Facing Windows Server 2012 / 2012 R2 Running IIS, w3wp Reading the WinSxS Carrier, vbc.exe Compilation and Re-Exploitation After Isolation | Exposure / Initial Access (Legacy Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-131](CD-131-nemesiis-sorry-ransomware-exchange-iis-msbuild-devicehealth-task-cve-2026-142748.md) | NemesIIS to "Sorry" Ransomware on Exchange and IIS (CVE-2026-142748, KEV, Known Ransomware Use): X-ATOUXL Header, w3wp Spawning MSBuild, DeviceHealth Scheduled Task, Global\WinSingle Mutex, Database Service Stops and .sorry Files | Impact (Ransomware) / Initial Access (Web and Exchange Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-127](CD-127-nemesiis-operator-infrastructure-acronis-sophos-iocs-edr-killer-cobalt-strike-miners-cve-2026-142748.md) | NemesIIS Operator Infrastructure *(reused: pair with CD-131)* | Post-Exploitation / Command and Control (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-118](CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Post-Compromise *(reused: Huntress 3,395 servers; pair with CD-131 / CD-132)* | Initial Access / Post-Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-122](CD-122-fortimanager-fortianalyzer-admin-auth-bypass-rce-kev-cve-2026-147577.md) | FortiManager / FortiAnalyzer Auth Bypass *(reused: KEV due today)* | Initial Access / Network Infrastructure (Firewall Management) | Sentinel + Defender + CrowdStrike |
+| [CD-123](CD-123-iis-forms-auth-path-equivalence-access-bypass-rce-oob-kev-cve-2026-105519.md) | IIS Forms-Auth Path-Equivalence Bypass *(reused: KEV due today)* | Initial Access / Exploitation (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-088](CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | TeamCity Build-Agent Impersonation *(reused: KEV due today)* | Supply Chain / Initial Access (CI/CD) | Sentinel + Defender + CrowdStrike |
+| [CD-129](CD-129-vite-dev-server-network-exposed-module-id-injection-rce-kev-cve-2026-140097.md) | Vite Dev Server Exposure *(reused: KEV due Dec 14)* | Initial Access / Developer Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-126](CD-126-ignition-cirrus-link-mqtt-embedded-h2-database-empty-password-rce-cve-2026-129747.md) | Ignition / Cirrus Link MQTT H2 *(reused: pair with CD-133 for remote-site gateways)* | OT / ICS (SCADA Gateway) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Sorry ransomware; Valmet / Falcon claim)* | Impact | Defender + CrowdStrike |
+
 ### Saturday, Dec 12, 2026
 
 | ID | Hunt | Category | Platforms |
