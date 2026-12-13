@@ -6,6 +6,23 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Sunday, Dec 13, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-134](hunts/CD-134-cve-exposure-2026-12-13.md) | CVE Exposure Check: Dec 13 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-133](hunts/CD-133-sungrow-logger1000a-solar-datalogger-hardcoded-credentials-cyberpower-ppbe-ups-rce-cve-2026-125936.md) | Solar and UPS Management Exposure: Sungrow Logger1000A Hard-Coded / Predictable Credentials and Unsigned Firmware (CVE-2026-125935 to -125938) and CyberPower PPBE File Upload / Path Traversal to Code Execution (CVE-2026-120992, CVE-2026-123004) | OT / ICS (Solar PV and Power Management) | Sentinel + Defender + CrowdStrike |
+| [CD-132](hunts/CD-132-windows-server-2012-r2-internet-facing-iis-aspnet-nemesiis-no-fix-exposure-cve-2026-142748.md) | Unpatchable NemesIIS Exposure: Internet-Facing Windows Server 2012 / 2012 R2 Running IIS, w3wp Reading the WinSxS Carrier, vbc.exe Compilation and Re-Exploitation After Isolation | Exposure / Initial Access (Legacy Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-131](hunts/CD-131-nemesiis-sorry-ransomware-exchange-iis-msbuild-devicehealth-task-cve-2026-142748.md) | NemesIIS to "Sorry" Ransomware on Exchange and IIS (CVE-2026-142748, KEV, Known Ransomware Use): X-ATOUXL Header, w3wp Spawning MSBuild, DeviceHealth Scheduled Task, Global\WinSingle Mutex, Database Service Stops and .sorry Files | Impact (Ransomware) / Initial Access (Web and Exchange Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-127](hunts/CD-127-nemesiis-operator-infrastructure-acronis-sophos-iocs-edr-killer-cobalt-strike-miners-cve-2026-142748.md) | NemesIIS Operator Infrastructure *(reused: pair with CD-131)* | Post-Exploitation / Command and Control (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-118](hunts/CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Post-Compromise *(reused: Huntress 3,395 servers; pair with CD-131 / CD-132)* | Initial Access / Post-Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-122](hunts/CD-122-fortimanager-fortianalyzer-admin-auth-bypass-rce-kev-cve-2026-147577.md) | FortiManager / FortiAnalyzer Auth Bypass *(reused: KEV due today)* | Initial Access / Network Infrastructure (Firewall Management) | Sentinel + Defender + CrowdStrike |
+| [CD-123](hunts/CD-123-iis-forms-auth-path-equivalence-access-bypass-rce-oob-kev-cve-2026-105519.md) | IIS Forms-Auth Path-Equivalence Bypass *(reused: KEV due today)* | Initial Access / Exploitation (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-088](hunts/CD-088-teamcity-build-agent-impersonation-cve-2026-136858.md) | TeamCity Build-Agent Impersonation *(reused: KEV due today)* | Supply Chain / Initial Access (CI/CD) | Sentinel + Defender + CrowdStrike |
+| [CD-129](hunts/CD-129-vite-dev-server-network-exposed-module-id-injection-rce-kev-cve-2026-140097.md) | Vite Dev Server Exposure *(reused: KEV due Dec 14)* | Initial Access / Developer Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-126](hunts/CD-126-ignition-cirrus-link-mqtt-embedded-h2-database-empty-password-rce-cve-2026-129747.md) | Ignition / Cirrus Link MQTT H2 *(reused: pair with CD-133 for remote-site gateways)* | OT / ICS (SCADA Gateway) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Sorry ransomware; Valmet / Falcon claim)* | Impact | Defender + CrowdStrike |
+
 ### Saturday, Dec 12, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -404,6 +421,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-13
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-142748 | .NET Framework / IIS "NemesIIS" (9.8); KEV (due Dec 12, **known ransomware use**); EPSS 0.9999; Unit 42 / Huntress: Sorry ransomware on Exchange and Server 2012 R2 IIS (no fix for 2012 R2); 3,395 servers | CD-131, CD-132, CD-134 |
+| CVE-2026-125936 | Sungrow Logger1000A hidden privileged service account with predictable password (9.9); ICSA-26-344-04; fixed LOGGER-SV300.001.00.P065B002; not exploited | CD-133, CD-134 |
+| CVE-2026-125938 | Sungrow Logger1000A password recovery with hard-coded key (9.9) | CD-133, CD-134 |
+| CVE-2026-125937 | Sungrow Logger1000A unsigned firmware upload to code execution (8.2, v4 9.3) | CD-133, CD-134 |
+| CVE-2026-125935 | Sungrow Logger1000A publicly known hard-coded credentials (7.6, v4 8.4) | CD-133, CD-134 |
+| CVE-2026-123004 | CyberPower PowerPanel Business Edition profile-import path traversal to SYSTEM code execution (9.1, v4 9.4); ICSA-26-344-02; fixed 4.13 | CD-133, CD-134 |
+| CVE-2026-120992 | CyberPower PPBE unrestricted file upload (6.8, v4 8.2) | CD-133, CD-134 |
+| CVE-2026-105519 / CVE-2026-147577 / CVE-2026-136858 | IIS OOB, FortiManager / FortiAnalyzer, TeamCity: **KEV due Dec 13** | CD-123, CD-122, CD-088, CD-134 |
+| CVE-2026-140097 | Vite dev server RCE: **KEV due Dec 14** | CD-129, CD-134 |
+
 ### 2026-12-12
 
 | CVE | Product / issue | Hunts |
@@ -774,7 +805,7 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-100, CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+1. The newest **CVE exposure check** (CD-134, CD-130, CD-125, CD-100, CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
 2. Hunts for confirmed-exploited threats: CD-096 (Azure APIM secret theft, KEV due Dec 7), CD-097 (N-central 4EverAble2Shell, KEV), CD-091 (Veeam SPC, exploited per Cyber Centre), CD-092 (device-code phishing rogue devices), CD-094 (Acronis plugin, KEV), CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
 3. Critical but not yet exploited: CD-099 (Veeam B&R role abuse), CD-098 (Elinktek 4G dongle backdoor), CD-093 (CODESYS PLC2SHELL, mbNET/REX MQTT), CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
 4. Standing hunts: CD-082 (developer token theft and repo tampering), CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
