@@ -6,6 +6,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Monday, Dec 14, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-137](hunts/CD-137-cve-exposure-2026-12-14.md) | CVE Exposure Check: Dec 14 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-136](hunts/CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Extortion Data Theft Against Energy and Chemicals Firms (Sasol / ScarlettGroup, Direct Energy / LockBit, Valmet / Falcon Claims): Infostealer-Driven Sign-Ins, Bulk HR / Payroll / Medical-Aid Downloads, Mailbox Exports and File-Host Uploads | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-135](hunts/CD-135-fsb-centre16-static-tundra-router-smart-install-snmp-tftp-config-theft-energy-cve-2018-0171.md) | FSB Centre 16 / Static Tundra Against Energy Networks (UK Attribution, Dec 14): Internet Smart Install (TCP 4786), Default SNMP Communities, TFTP Config Pulls and Router Config Changes (CVE-2018-0171, KEV) | Initial Access / Collection (Network Infrastructure, Energy OT edge) | Sentinel + Defender + CrowdStrike |
+| [CD-131](hunts/CD-131-nemesiis-sorry-ransomware-exchange-iis-msbuild-devicehealth-task-cve-2026-142748.md) | NemesIIS Sorry Ransomware *(reused: no new reporting; keep running)* | Impact (Ransomware) / Initial Access (Web and Exchange Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-132](hunts/CD-132-windows-server-2012-r2-internet-facing-iis-aspnet-nemesiis-no-fix-exposure-cve-2026-142748.md) | Unpatchable NemesIIS Exposure *(reused: Server 2012 R2)* | Exposure / Initial Access (Legacy Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-129](hunts/CD-129-vite-dev-server-network-exposed-module-id-injection-rce-kev-cve-2026-140097.md) | Vite Dev Server Exposure *(reused: KEV due today)* | Initial Access / Developer Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-052](hunts/CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: pair with CD-135 for site routers)* | OT / ICS | Defender + CrowdStrike |
+| [CD-071](hunts/CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse *(reused: edge-device credential hygiene)* | Initial Access | Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: Direct Energy / LADWP; pair with CD-136)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Sasol, Valmet claims)* | Impact | Defender + CrowdStrike |
+
 ### Sunday, Dec 13, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -421,6 +436,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-14
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2018-0171 | Cisco IOS / IOS XE Smart Install RCE (9.8); KEV 2021; EPSS 0.970; public PoC; FSB Centre 16 / Static Tundra tradecraft after UK attribution of June energy-sector attack (Dec 14) | CD-135, CD-137 |
+| CVE-2008-4128 | Cisco IOS 12.4 HTTP admin CSRF (8.1); KEV Jul 2026; end-of-life devices; Centre 16 | CD-135, CD-137 |
+| CVE-2026-145705 | Windows HTTP.sys out-of-bounds read "IIS2Bleed" (7.5); EPSS 0.129 to 0.740 on Dec 13; not KEV | CD-137 |
+| CVE-2026-56105 / CVE-2026-35017 | Iocharger EV charger firmware before 20261027: OCPP DataTransfer and web UI command injection (v4 9.2 / 8.6); not exploited | CD-137 |
+| CVE-2026-149137 | FortiManager / FortiAnalyzer path traversal to RCE (9.8); not KEV | CD-137 |
+| CVE-2026-140097 | Vite dev server RCE: **KEV due Dec 14** | CD-129, CD-137 |
+
 ### 2026-12-13
 
 | CVE | Product / issue | Hunts |
@@ -805,7 +831,7 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-134, CD-130, CD-125, CD-100, CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+1. The newest **CVE exposure check** (CD-137, CD-134, CD-130, CD-125, CD-100, CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
 2. Hunts for confirmed-exploited threats: CD-096 (Azure APIM secret theft, KEV due Dec 7), CD-097 (N-central 4EverAble2Shell, KEV), CD-091 (Veeam SPC, exploited per Cyber Centre), CD-092 (device-code phishing rogue devices), CD-094 (Acronis plugin, KEV), CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
 3. Critical but not yet exploited: CD-099 (Veeam B&R role abuse), CD-098 (Elinktek 4G dongle backdoor), CD-093 (CODESYS PLC2SHELL, mbNET/REX MQTT), CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
 4. Standing hunts: CD-082 (developer token theft and repo tampering), CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
