@@ -6,6 +6,21 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Monday, Dec 14, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-137](CD-137-cve-exposure-2026-12-14.md) | CVE Exposure Check: Dec 14 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-136](CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Extortion Data Theft Against Energy and Chemicals Firms (Sasol / ScarlettGroup, Direct Energy / LockBit, Valmet / Falcon Claims): Infostealer-Driven Sign-Ins, Bulk HR / Payroll / Medical-Aid Downloads, Mailbox Exports and File-Host Uploads | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-135](CD-135-fsb-centre16-static-tundra-router-smart-install-snmp-tftp-config-theft-energy-cve-2018-0171.md) | FSB Centre 16 / Static Tundra Against Energy Networks (UK Attribution, Dec 14): Internet Smart Install (TCP 4786), Default SNMP Communities, TFTP Config Pulls and Router Config Changes (CVE-2018-0171, KEV) | Initial Access / Collection (Network Infrastructure, Energy OT edge) | Sentinel + Defender + CrowdStrike |
+| [CD-131](CD-131-nemesiis-sorry-ransomware-exchange-iis-msbuild-devicehealth-task-cve-2026-142748.md) | NemesIIS Sorry Ransomware *(reused: no new reporting; keep running)* | Impact (Ransomware) / Initial Access (Web and Exchange Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-132](CD-132-windows-server-2012-r2-internet-facing-iis-aspnet-nemesiis-no-fix-exposure-cve-2026-142748.md) | Unpatchable NemesIIS Exposure *(reused: Server 2012 R2)* | Exposure / Initial Access (Legacy Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-129](CD-129-vite-dev-server-network-exposed-module-id-injection-rce-kev-cve-2026-140097.md) | Vite Dev Server Exposure *(reused: KEV due today)* | Initial Access / Developer Infrastructure | Sentinel + Defender + CrowdStrike |
+| [CD-052](CD-052-mining-isr-plant-wellfield-ot-remote-access.md) | Plant and Wellfield Control Networks: Unexpected Remote Access *(reused: pair with CD-135 for site routers)* | OT / ICS | Defender + CrowdStrike |
+| [CD-071](CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse *(reused: edge-device credential hygiene)* | Initial Access | Defender + CrowdStrike |
+| [CD-078](CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: Direct Energy / LADWP; pair with CD-136)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Sasol, Valmet claims)* | Impact | Defender + CrowdStrike |
+
 
 ### Sunday, Dec 13, 2026
 
