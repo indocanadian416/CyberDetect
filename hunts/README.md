@@ -6,6 +6,24 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Tuesday, Dec 15, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-141](CD-141-cve-exposure-2026-12-15.md) | CVE Exposure Check: Dec 15 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-140](CD-140-irgc-shahid-kaveh-cyberav3ngers-refrigeration-cooling-controller-web-hmi-remote-commands-danfoss-copeland-dixell.md) | IRGC "Shahid Kaveh" / CyberAv3ngers Controller Sabotage (EU Sanctions, Dec 14): Internet-Reachable Refrigeration, Cooling and Building Controllers (Danfoss AK-SM / AK-SC, Copeland and Dixell XWEB), Web-HMI Logins From Outside and Remote Setpoint / Defrost Commands | OT / ICS (Building, Refrigeration and Cooling Controllers) | Sentinel + Defender + CrowdStrike |
+| [CD-139](CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS Follow-On Payloads (Cynet and Sophos): ARTEX-FLEET Markers and FleetAgent V8 RAT, Weaxor (.rox) Encryptor in System32, .sorry via MSBuild, svc_iis Backdoor Accounts and New Infrastructure (CVE-2026-142748) | Post-Exploitation / Impact (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-138](CD-138-atlas-copco-cyber-incident-supplier-trust-review-vendor-portal-remote-monitoring-phishing.md) | Atlas Copco Cyber Incident (Dec 14) as a Supplier Risk to Mines and Plants: Vendor Mail and Lures, Supplier Portal and Remote-Monitoring Traffic, Vendor Accounts and Service-Technician Remote Access | Supply Chain / Initial Access (Industrial Supplier) | Sentinel + Defender + CrowdStrike |
+| [CD-131](CD-131-nemesiis-sorry-ransomware-exchange-iis-msbuild-devicehealth-task-cve-2026-142748.md) | NemesIIS Sorry Ransomware *(reused: pair with CD-139)* | Impact (Ransomware) / Initial Access (Web and Exchange Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-118](CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Post-Compromise *(reused: ARTEX web shells on 81 US government servers)* | Initial Access / Post-Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-127](CD-127-nemesiis-operator-infrastructure-acronis-sophos-iocs-edr-killer-cobalt-strike-miners-cve-2026-142748.md) | NemesIIS Operator Infrastructure *(reused: pair with CD-139)* | Post-Exploitation / Command and Control (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-110](CD-110-teamviewer-unauth-rce-chain-vendor-remote-access-ot-cve-2026-125690.md) | TeamViewer / Vendor Remote Access on OT *(reused: pair with CD-138 for supplier technicians)* | Initial Access / Remote Access (OT) | Sentinel + Defender + CrowdStrike |
+| [CD-070](CD-070-rhysida-ransomware-mining-supplier-precursors-multotec.md) | Mining Supplier Ransomware Precursors *(reused: Atlas Copco incident)* | Impact | Defender + CrowdStrike |
+| [CD-055](CD-055-danfoss-ak-sm-800a-xml-cgi-abuse-kev-cve-2025-41450.md) | Danfoss AK-SM 800A XML CGI *(reused: pair with CD-140)* | OT / ICS | Defender + CrowdStrike |
+| [CD-081](CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers PLC Tampering *(reused: EU sanctions on Shahid Kaveh)* | OT / ICS | Defender + CrowdStrike |
+| [CD-135](CD-135-fsb-centre16-static-tundra-router-smart-install-snmp-tftp-config-theft-energy-cve-2018-0171.md) | FSB Centre 16 Router Targeting *(reused: keep running)* | Initial Access / Collection (Network Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-136](CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: LockBit Direct Energy leak date today)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+
 ### Monday, Dec 14, 2026
 
 | ID | Hunt | Category | Platforms |
