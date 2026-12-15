@@ -6,6 +6,24 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Tuesday, Dec 15, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-141](hunts/CD-141-cve-exposure-2026-12-15.md) | CVE Exposure Check: Dec 15 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-140](hunts/CD-140-irgc-shahid-kaveh-cyberav3ngers-refrigeration-cooling-controller-web-hmi-remote-commands-danfoss-copeland-dixell.md) | IRGC "Shahid Kaveh" / CyberAv3ngers Controller Sabotage (EU Sanctions, Dec 14): Internet-Reachable Refrigeration, Cooling and Building Controllers (Danfoss AK-SM / AK-SC, Copeland and Dixell XWEB), Web-HMI Logins From Outside and Remote Setpoint / Defrost Commands | OT / ICS (Building, Refrigeration and Cooling Controllers) | Sentinel + Defender + CrowdStrike |
+| [CD-139](hunts/CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS Follow-On Payloads (Cynet and Sophos): ARTEX-FLEET Markers and FleetAgent V8 RAT, Weaxor (.rox) Encryptor in System32, .sorry via MSBuild, svc_iis Backdoor Accounts and New Infrastructure (CVE-2026-142748) | Post-Exploitation / Impact (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-138](hunts/CD-138-atlas-copco-cyber-incident-supplier-trust-review-vendor-portal-remote-monitoring-phishing.md) | Atlas Copco Cyber Incident (Dec 14) as a Supplier Risk to Mines and Plants: Vendor Mail and Lures, Supplier Portal and Remote-Monitoring Traffic, Vendor Accounts and Service-Technician Remote Access | Supply Chain / Initial Access (Industrial Supplier) | Sentinel + Defender + CrowdStrike |
+| [CD-131](hunts/CD-131-nemesiis-sorry-ransomware-exchange-iis-msbuild-devicehealth-task-cve-2026-142748.md) | NemesIIS Sorry Ransomware *(reused: pair with CD-139)* | Impact (Ransomware) / Initial Access (Web and Exchange Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-118](hunts/CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Post-Compromise *(reused: ARTEX web shells on 81 US government servers)* | Initial Access / Post-Exploitation (Web Servers, Exchange, SharePoint) | Sentinel + Defender + CrowdStrike |
+| [CD-127](hunts/CD-127-nemesiis-operator-infrastructure-acronis-sophos-iocs-edr-killer-cobalt-strike-miners-cve-2026-142748.md) | NemesIIS Operator Infrastructure *(reused: pair with CD-139)* | Post-Exploitation / Command and Control (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-110](hunts/CD-110-teamviewer-unauth-rce-chain-vendor-remote-access-ot-cve-2026-125690.md) | TeamViewer / Vendor Remote Access on OT *(reused: pair with CD-138 for supplier technicians)* | Initial Access / Remote Access (OT) | Sentinel + Defender + CrowdStrike |
+| [CD-070](hunts/CD-070-rhysida-ransomware-mining-supplier-precursors-multotec.md) | Mining Supplier Ransomware Precursors *(reused: Atlas Copco incident)* | Impact | Defender + CrowdStrike |
+| [CD-055](hunts/CD-055-danfoss-ak-sm-800a-xml-cgi-abuse-kev-cve-2025-41450.md) | Danfoss AK-SM 800A XML CGI *(reused: pair with CD-140)* | OT / ICS | Defender + CrowdStrike |
+| [CD-081](hunts/CD-081-cyberav3ngers-tgr-sta-1128-plc-logic-tampering-cip-opcua-iocs.md) | CyberAv3ngers PLC Tampering *(reused: EU sanctions on Shahid Kaveh)* | OT / ICS | Defender + CrowdStrike |
+| [CD-135](hunts/CD-135-fsb-centre16-static-tundra-router-smart-install-snmp-tftp-config-theft-energy-cve-2018-0171.md) | FSB Centre 16 Router Targeting *(reused: keep running)* | Initial Access / Collection (Network Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-136](hunts/CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: LockBit Direct Energy leak date today)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+
 ### Monday, Dec 14, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -436,6 +454,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## CVE index (newest first)
 
+### 2026-12-15
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-142748 | NemesIIS (9.8, EPSS 0.9999, KEV, ransomware use): new ARTEX-FLEET / FleetAgent V8 RAT (Cynet), Weaxor .rox and .sorry chains (Sophos), ARTEX web shells on 81 US government servers (Infrawatch) | CD-139, CD-141 |
+| CVE-2026-105519 | IIS path-equivalence RCE (8.1, EPSS 0.555, KEV overdue) | CD-139, CD-141 |
+| CVE-2026-0342 | PAN-OS / Panorama SAML (7.5, v4 8.3): **KEV due Dec 24** | CD-141 |
+| CVE-2026-151073 | D-Link DIR-820LW mydlink api_page command injection (9.8, EPSS 0.10); end of life, no fix | CD-141 |
+| CVE-2026-151154 | FusionPBX ≤ 5.6.5 inbound-fax caller-ID command injection (9.8) | CD-141 |
+| CVE-2026-115487 | Google MCP Toolbox 0.26.0–1.14.0 missing authentication (v4 9.5) | CD-141 |
+
 ### 2026-12-14
 
 | CVE | Product / issue | Hunts |
@@ -831,7 +860,7 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Suggested run order
 
-1. The newest **CVE exposure check** (CD-137, CD-134, CD-130, CD-125, CD-100, CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
+1. The newest **CVE exposure check** (CD-141, CD-137, CD-134, CD-130, CD-125, CD-100, CD-095, CD-090, CD-085, CD-080, CD-076, CD-072, CD-068, CD-064, CD-059, CD-053, healthcare CD-054, then CD-044, CD-041, CD-038, CD-032, CD-028, CD-024, CD-023, CD-022), to see which hosts are affected at all.
 2. Hunts for confirmed-exploited threats: CD-096 (Azure APIM secret theft, KEV due Dec 7), CD-097 (N-central 4EverAble2Shell, KEV), CD-091 (Veeam SPC, exploited per Cyber Centre), CD-092 (device-code phishing rogue devices), CD-094 (Acronis plugin, KEV), CD-087 (AI-assisted peer web-shell expansion), CD-081 (CyberAv3ngers PLC tampering), CD-084 (WP Rocket), CD-083 (agentic spray-to-privilege), CD-077 (HFS, KEV due today), CD-050, CD-060, CD-061, CD-074 (Booba), CD-069 (LostTrust / Eclipse), CD-067, CD-070 (Rhysida), CD-065 (public PoC, probes seen), CD-063, CD-055, CD-056, CD-057, CD-046, CD-045, CD-047, CD-048, CD-049 (ARTEX, run as a set), CD-050, CD-051, CD-042, CD-043, CD-039, CD-040, CD-029, CD-034, CD-035, CD-036, CD-025, CD-030, CD-026, CD-027, CD-016, CD-017, CD-019, CD-021, CD-012, CD-013, CD-003, CD-001.
 3. Critical but not yet exploited: CD-099 (Veeam B&R role abuse), CD-098 (Elinktek 4G dongle backdoor), CD-093 (CODESYS PLC2SHELL, mbNET/REX MQTT), CD-086 (HPE COP hard-coded credentials), CD-088 (TeamCity agent takeover), CD-089 (WAGO WBM). Public PoC or research demo, no exploitation reported yet: CD-062 (NFS2ROOT), CD-033 (Upload2Shell), CD-037 (Tomcat cluster), CD-031 (Ruby2Shell, GitLab). Supply-chain checks: CD-018, CD-015, CD-009.
 4. Standing hunts: CD-082 (developer token theft and repo tampering), CD-078 (partner-data theft, infostealer sign-ins), CD-079 (automated portal exploitation), CD-073 (control-host OS integrity before restart), CD-075 (ABB relay engineering access), CD-071 (FortiGate credential reuse), CD-066 (utility GIS data theft), CD-058 (VPN to cloud exfil), CD-008 (ransomware precursors), CD-052 and CD-007 (OT remote access and exposure), CD-020 and CD-004 (identity).
