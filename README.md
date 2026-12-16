@@ -6,6 +6,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Wednesday, Dec 16, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-145](hunts/CD-145-cve-exposure-2026-12-16.md) | CVE Exposure Check: Dec 16 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-144](hunts/CD-144-energy-retailer-meter-data-portal-breaches-origin-1bill-yurika-third-party-portal-bulk-export.md) | Energy Retailer and Meter-Data Portal Breaches (Origin Customer Portal and 1Bill, Energy Queensland / Yurika InfoDynamics Portal): Third-Party-Hosted Portals, Anomalous Admin Sign-Ins, Bulk Exports and Breached-Brand Phishing | Collection / Exfiltration (Customer and Third-Party Portals) | Sentinel + Defender + CrowdStrike |
+| [CD-143](hunts/CD-143-onlyoffice-workspace-viewstate-rce-mono-service-shells-docker-sudo-cve-2026-142119.md) | ONLYOFFICE Workspace ViewState RCE (CVE-2026-142119, KEV Dec 15): Mono / ONLYOFFICE Service Shells and Downloaders, Docker sudo Abuse (CVE-2026-142121) and Oversized Login-Page ViewState POSTs | Initial Access (Collaboration / Web Servers, Linux) | Sentinel + Defender + CrowdStrike |
+| [CD-142](hunts/CD-142-vmware-vcenter-vmdir-auth-bypass-rogue-sso-admin-svcmon-sts-key-theft-golden-saml-cve-2026-123903.md) | VMware vCenter vmdir Authentication Bypass Exploited (CVE-2026-123903, KEV Dec 15): Internet-Reachable LDAP / vmdir Ports, Failed SRP Binds Followed by Directory Writes, Rogue SSO Admin "Service Monitor" (svcmon), STS Signing-Key Reads | Initial Access / Credential Access (Virtualisation and Identity) | Sentinel + Defender + CrowdStrike |
+| [CD-138](hunts/CD-138-atlas-copco-cyber-incident-supplier-trust-review-vendor-portal-remote-monitoring-phishing.md) | Atlas Copco Supplier Incident *(reused: applications still offline, no cause disclosed)* | Supply Chain / Initial Access (Industrial Supplier) | Sentinel + Defender + CrowdStrike |
+| [CD-139](hunts/CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS Follow-On Payloads *(reused: Trend Micro Japan partner-portal leak, IIS OOB EPSS 0.88)* | Post-Exploitation / Impact (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-078](hunts/CD-078-energy-retailer-utility-partner-data-theft-infostealer-logins-bulk-export.md) | Energy Retailer and Utility Partner-Data Theft *(reused: pair with CD-144)* | Collection / Exfiltration | Sentinel + Defender + CrowdStrike |
+| [CD-136](hunts/CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: Play claim on Western Water, deadline Dec 19)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-135](hunts/CD-135-fsb-centre16-static-tundra-router-smart-install-snmp-tftp-config-theft-energy-cve-2018-0171.md) | FSB Centre 16 Router Targeting *(reused: keep running)* | Initial Access / Collection (Network Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Akira disruption, affiliates still active)* | Impact | Defender + CrowdStrike |
+
 ### Tuesday, Dec 15, 2026
 
 | ID | Hunt | Category | Platforms |
