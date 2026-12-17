@@ -2,16 +2,18 @@
 | | |
 |---|---|
 | **Hunts for** | The intrusion chain that The Gentlemen ransomware-as-a-service affiliates use, after the group listed Brazilian miner Vale (vale.com, claims 671,938 files / 1.1 TB, estimated attack Dec 15) and Canadian zinc company Trevali Mining (claims 2.7 million files / 1.2 TB, estimated attack Dec 14) on its leak site on Dec 17, 2026. Both claims are unverified; neither company had commented when this was written and no intrusion vector has been published. Public research on the group (Group-IB, Check Point, Sophos, Securelist, Huntress) shows a consistent chain: VPN / firewall access (FortiGate CVE-2024-55591, Cisco ASA / AnyConnect, brute-forced or infostealer VPN credentials), AD reconnaissance, Defender tampering and BYOVD driver loads, payload staging in NETLOGON and domain-wide launch through Group Policy (deploy_gpo.ps1), a SOCKS proxy scheduled task, log clearing and shadow-copy deletion. |
-| **Threat / CVE** | The Gentlemen RaaS (Microsoft Storm-2697, Secureworks GOLD SHERWOOD). Initial-access CVEs referenced by the group: CVE-2024-55591 (FortiOS / FortiProxy auth bypass, 9.6, EPSS 0.959, KEV, known ransomware use), CVE-2025-32433 (Erlang/OTP SSH, Cisco, 10.0, KEV). Today's edge KEV that fits the same pattern: CVE-2026-131524 (Cisco ASA / FTD VPN web server RCE, 10.0, KEV Dec 16) — see CD-147. Vendor IOCs: C2 193.233.202.17:44729 and 77.110.122.137:37182 (Huntress, May 2026), 81.177.215.15:9443 Yamux backdoor sihost.exe (Securelist, June 2026); encryptor SHA-256 f918535f974591ef031bd0f30a8171e3da27a6754e6426a8ba095f83195661c8 (Huntress). Sources: ransomware.live (Vale and Trevali listings, Dec 17), Huntress (May 21, 2026), Securelist (Jun 29, 2026), Sophos CTU, Group-IB, Check Point Research. |
+| **Threat / CVE** | The Gentlemen RaaS (Microsoft Storm-2697, Secureworks GOLD SHERWOOD). Initial-access CVEs referenced by the group: CVE-2024-55591 (FortiOS / FortiProxy auth bypass, 9.6, EPSS 0.959, KEV, known ransomware use), CVE-2025-32433 (Erlang/OTP SSH, Cisco, 10.0, KEV). Today's edge KEV that fits the same pattern: CVE-2026-131524 (Cisco ASA / FTD VPN web server RCE, 10.0, KEV Dec 16) — see CD-147. Vendor IOCs: C2 193[.]233[.]202[.]17:44729 and 77[.]110[.]122[.]137:37182 (Huntress, May 2026), 81[.]177[.]215[.]15:9443 Yamux backdoor sihost.exe (Securelist, June 2026); encryptor SHA-256 f918535f974591ef031bd0f30a8171e3da27a6754e6426a8ba095f83195661c8 (Huntress). Sources: ransomware.live (Vale and Trevali listings, Dec 17), Huntress (May 21, 2026), Securelist (Jun 29, 2026), Sophos CTU, Group-IB, Check Point Research. |
 | **MITRE ATT&CK** | T1133 External Remote Services, T1190 Exploit Public-Facing Application, T1078 Valid Accounts, T1484.001 Group Policy Modification, T1021.002 SMB / Admin Shares, T1569.002 Service Execution (PsExec), T1562.001 Disable or Modify Tools, T1068 (BYOVD), T1053.005 Scheduled Task, T1090 Proxy, T1070.001 Clear Windows Event Logs, T1490 Inhibit System Recovery, T1486 Data Encrypted for Impact, T1567 Exfiltration Over Web Service |
 | **Category** | Impact (Ransomware) / Initial Access (Edge VPN) — Mining |
 | **First published** | 2026-12-17 |
+
+> **Defanged IOCs:** every IP address and domain in this file, including inside the KQL and CQL queries, is defanged (`[.]`). Replace `[.]` with `.` before running the searches. Hashes and file paths are not defanged.
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 
 ```kql
 // 1. Known The Gentlemen infrastructure and encryptor (Huntress, Securelist)
-let C2 = dynamic(["193.233.202.17", "77.110.122.137", "81.177.215.15"]);
+let C2 = dynamic(["193[.]233[.]202[.]17", "77[.]110[.]122[.]137", "81[.]177[.]215[.]15"]);
 let Hashes = dynamic(["f918535f974591ef031bd0f30a8171e3da27a6754e6426a8ba095f83195661c8"]);
 union
  (DeviceNetworkEvents | where Timestamp > ago(30d) | where RemoteIP in (C2) | project Timestamp, DeviceName, Evidence=strcat(RemoteIP, ":", RemotePort), InitiatingProcessFileName, InitiatingProcessCommandLine),
@@ -59,7 +61,7 @@ union
 
 ```
 // Known C2 / encryptor hash
-(#event_simpleName=NetworkConnectIP4 RemoteAddressIP4=/^(193\.233\.202\.17|77\.110\.122\.137|81\.177\.215\.15)$/)
+(#event_simpleName=NetworkConnectIP4 RemoteAddressIP4=/^(193\[.]233\[.]202\[.]17|77\[.]110\[.]122\[.]137|81\[.]177\[.]215\[.]15)$/)
 or (#event_simpleName=ProcessRollup2 SHA256HashData=f918535f974591ef031bd0f30a8171e3da27a6754e6426a8ba095f83195661c8)
 | table([@timestamp, ComputerName, #event_simpleName, RemoteAddressIP4, RemotePort, FileName, CommandLine])
 ```

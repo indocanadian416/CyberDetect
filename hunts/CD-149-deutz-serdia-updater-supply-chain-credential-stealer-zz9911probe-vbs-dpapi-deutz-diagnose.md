@@ -1,11 +1,13 @@
 # CD-149 · DEUTZ SerDia Engine-Diagnostic Updater Supply-Chain Attack (Microsoft Dec 14, Field Effect Dec 4): DeutzUpdateTool.exe Dropping zz9911 VBS Credential Stealers, Startup / GPO-Script Persistence, DPAPI and VPN / SSH Credential Theft, Uploads to deutz-diagnose.de
 | | |
 |---|---|
-| **Hunts for** | A software supply-chain attack on the update channel of DEUTZ SerDia, the diagnostic software service technicians use for DEUTZ diesel engines (common in mining haul, drill and support equipment, generators and pumps). Attackers, likely using an ARTEX-derived agentic framework, compromised the update-hosting domain deutz-diagnose.de and pushed VBScript credential stealers through `DeutzUpdateTool.exe` (Sontheim updater) from Dec 2, 2026; Microsoft counts over a thousand devices in hundreds of organisations. Payloads land in `C:\ProgramData\zz9911probe\`, persist via the all-users Startup folder and a GPO startup script, harvest browser, Credential Manager, DPAPI, VPN, PuTTY / WinSCP, SSH, AWS, git and Wi-Fi secrets, and upload them to `/zz9911b/c.php` on the same domain. Field service laptops that run SerDia often also hold site VPN, remote-access and OT credentials. |
-| **Threat / CVE** | No CVE. Domain deutz-diagnose.de (also serves the legitimate update service — block only the zz9911 paths if SerDia must keep working, or suspend the updater). Historical serving IP 85.209.49.57 (netcup, DE; hosting context, not a standalone indicator). URLs: https://deutz-diagnose.de/zz9911b/c.php, /zz9911b/b.php, /zz9911b/p.ps1, /zz9911b/g.php, /Update-Server/Deutz/scripts/GetContentListWildcard.php. SHA-256 below from Microsoft. Sources: Microsoft Threat Intelligence (Dec 14), Field Effect (Dec 4), SecurityWeek (Dec 15). |
+| **Hunts for** | A software supply-chain attack on the update channel of DEUTZ SerDia, the diagnostic software service technicians use for DEUTZ diesel engines (common in haul, drill and support equipment, generators and pumps). Attackers, likely using an ARTEX-derived agentic framework, compromised the update-hosting domain deutz-diagnose[.]de and pushed VBScript credential stealers through `DeutzUpdateTool.exe` (Sontheim updater) from Dec 2, 2026; Microsoft counts over a thousand devices in hundreds of organisations. Payloads land in `C:\ProgramData\zz9911probe\`, persist via the all-users Startup folder and a GPO startup script, harvest browser, Credential Manager, DPAPI, VPN, PuTTY / WinSCP, SSH, AWS, git and Wi-Fi secrets, and upload them to `/zz9911b/c.php` on the same domain. Field service laptops that run SerDia often also hold site VPN, remote-access and OT credentials. |
+| **Threat / CVE** | No CVE. Domain deutz-diagnose[.]de (also serves the legitimate update service — block only the zz9911 paths if SerDia must keep working, or suspend the updater). Historical serving IP 85[.]209[.]49[.]57 (netcup, DE; hosting context, not a standalone indicator). URLs: hxxps://deutz-diagnose[.]de/zz9911b/c.php, /zz9911b/b.php, /zz9911b/p.ps1, /zz9911b/g.php, /Update-Server/Deutz/scripts/GetContentListWildcard.php. SHA-256 below from Microsoft. Sources: Microsoft Threat Intelligence (Dec 14), Field Effect (Dec 4), SecurityWeek (Dec 15). |
 | **MITRE ATT&CK** | T1195.002 Compromise Software Supply Chain, T1059.005 Visual Basic, T1059.001 PowerShell, T1547.001 Startup Folder, T1037.001 / T1484.001 Logon Scripts / Group Policy, T1555.003 Credentials from Web Browsers, T1555.004 Windows Credential Manager, T1552.004 Private Keys, T1552.001 Credentials in Files, T1041 Exfiltration Over C2 Channel |
 | **Category** | Supply Chain / Credential Access (OEM Diagnostic Software) |
 | **First published** | 2026-12-17 |
+
+> **Defanged IOCs:** every IP address and domain in this file, including inside the KQL and CQL queries, is defanged (`[.]`). Replace `[.]` with `.` before running the searches. Hashes and file paths are not defanged.
 
 ## Microsoft Sentinel / Defender XDR (KQL)
 
@@ -58,7 +60,7 @@ DeviceProcessEvents
 // 4. Connections to the collector from script hosts, rundll32 or the updater (the domain also serves legitimate updates)
 union DeviceNetworkEvents, (DeviceEvents | where ActionType == "DnsQueryResponse")
 | where Timestamp > ago(30d)
-| where RemoteUrl has "deutz-diagnose.de" or RemoteIP == "85.209.49.57" or AdditionalFields has "deutz-diagnose.de"
+| where RemoteUrl has "deutz-diagnose[.]de" or RemoteIP == "85[.]209[.]49[.]57" or AdditionalFields has "deutz-diagnose[.]de"
 | summarize Conns=count(), Procs=make_set(InitiatingProcessFileName) by DeviceName
 | extend Suspicious = Procs has_any ("wscript.exe", "cscript.exe", "rundll32.exe", "powershell.exe")
 | order by Suspicious desc
@@ -82,7 +84,7 @@ union DeviceNetworkEvents, (DeviceEvents | where ActionType == "DnsQueryResponse
 
 ```
 // DNS / network to the collector
-(#event_simpleName=DnsRequest DomainName=/deutz-diagnose\.de$/i) or (#event_simpleName=NetworkConnectIP4 RemoteAddressIP4=85.209.49.57)
+(#event_simpleName=DnsRequest DomainName=/deutz-diagnose\[.]de$/i) or (#event_simpleName=NetworkConnectIP4 RemoteAddressIP4=85[.]209[.]49[.]57)
 | groupBy([ComputerName, ContextBaseFileName], function=count())
 ```
 
