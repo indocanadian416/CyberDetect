@@ -6,6 +6,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Thursday, Dec 17, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-150](hunts/CD-150-cve-exposure-2026-12-17.md) | CVE Exposure Check: Dec 17 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-149](hunts/CD-149-deutz-serdia-updater-supply-chain-credential-stealer-zz9911probe-vbs-dpapi-deutz-diagnose.md) | DEUTZ SerDia Engine-Diagnostic Updater Supply-Chain Attack: DeutzUpdateTool.exe Dropping zz9911 VBS Credential Stealers, Startup / GPO-Script Persistence, DPAPI, VPN and SSH Credential Theft, Uploads to the Update Domain | Supply Chain / Credential Access (OEM Diagnostic Software) | Sentinel + Defender + CrowdStrike |
+| [CD-148](hunts/CD-148-sap-netweaver-abap-saml2-forged-assertion-auth-bypass-sap-star-ddic-impersonation-cve-2026-120017.md) | SAP NetWeaver AS ABAP SAML2 Authentication Bypass Exploited (CVE-2026-120017, KEV Dec 16): Metadata Download Then Unsigned SAML POSTs, Forged Logons as SAP* / DDIC | Initial Access (ERP) | Sentinel + Defender + CrowdStrike |
+| [CD-147](hunts/CD-147-cisco-asa-ftd-vpn-web-server-rce-root-cve-2026-131524-ssl-vpn-auth-bypass-session-hijack.md) | Cisco Secure Firewall ASA / FTD VPN Web Server RCE as Root (CVE-2026-131524, KEV Dec 16, Exploited Since November) and SSL VPN Auth Bypass / Session Hijack (CVE-2026-131525 to -131529) | Initial Access (Edge Firewall / VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-146](hunts/CD-146-the-gentlemen-raas-mining-claims-vale-trevali-edge-vpn-access-netlogon-gpo-deploy-byovd-defender-tamper.md) | The Gentlemen RaaS Claims Miners Vale and Trevali (Dec 17): Edge-VPN Access, NETLOGON / GPO Mass Deployment, BYOVD and Defender Tampering, SOCKS Scheduled Tasks and Known C2 | Impact (Ransomware) / Initial Access (Edge VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-142](hunts/CD-142-vmware-vcenter-vmdir-auth-bypass-rogue-sso-admin-svcmon-sts-key-theft-golden-saml-cve-2026-123903.md) | VMware vCenter vmdir Auth Bypass *(reused: KEV due Dec 18, EPSS up to 0.85)* | Initial Access / Credential Access (Virtualisation and Identity) | Sentinel + Defender + CrowdStrike |
+| [CD-071](hunts/CD-071-fortigate-credential-reuse-admin-vpn-fortibleed-tankers.md) | FortiGate Credential Reuse *(reused: The Gentlemen FortiGate access; pair with CD-146)* | Initial Access | Defender + CrowdStrike |
+| [CD-136](hunts/CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: Vale / Trevali claims, Play / Western Water deadline Dec 19)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: The Gentlemen mining claims)* | Impact | Defender + CrowdStrike |
+| [CD-139](hunts/CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS Follow-On Payloads *(reused: IIS2Bleed CVE-2026-145705 now KEV, chains to ViewState RCE)* | Post-Exploitation / Impact (Web Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-138](hunts/CD-138-atlas-copco-cyber-incident-supplier-trust-review-vendor-portal-remote-monitoring-phishing.md) | Atlas Copco Supplier Incident *(reused: no cause disclosed; pair with CD-149 for OEM software)* | Supply Chain / Initial Access (Industrial Supplier) | Sentinel + Defender + CrowdStrike |
+
 ### Wednesday, Dec 16, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -468,6 +484,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-17
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-131524 | Cisco ASA / FTD VPN web server RCE as root (10.0, **KEV Dec 16**, exploited since November, no workaround) | CD-147, CD-150 |
+| CVE-2026-131525 / -131526 / -131527 / -131529 | Cisco ASA / FTD SSL VPN auth bypass and session hijack (7.4 / 6.8; not exploited) | CD-147, CD-150 |
+| CVE-2026-120017 | SAP NetWeaver AS ABAP SAML2 forged-assertion bypass (10.0, **KEV Dec 16**, Onapsis in-the-wild) | CD-148, CD-150 |
+| CVE-2026-142383 | FortiWeb path traversal admin bypass (9.8, EPSS 0.025, **KEV Dec 16**, planted admins per Lava) | CD-150 |
+| CVE-2026-145705 | Windows HTTP.sys "IIS2Bleed" OOB read (7.5, EPSS 0.769, **KEV Dec 16**) | CD-150, CD-139 |
+| CVE-2026-58072 / -58073 | Veeam Service Provider Console file write / agent impersonation (9.9 / 9.8, **KEV Dec 16**) | CD-150 |
+| CVE-2026-41225 | F5 BIG-IP iControl REST command execution (7.2, **KEV Dec 16**) | CD-150 |
+| CVE-2025-29927 | Next.js middleware authorization bypass (9.1, EPSS 0.992, **KEV Dec 16**) | CD-150 |
+| CVE-2026-123903 | VMware vCenter vmdir auth bypass (9.8, EPSS 0.852, **KEV due Dec 18**) | CD-142, CD-150 |
+| CVE-2024-55591 | FortiOS / FortiProxy auth bypass (9.6, KEV, The Gentlemen initial access) | CD-146, CD-150 |
 
 ### 2026-12-15
 
