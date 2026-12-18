@@ -6,6 +6,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Friday, Dec 18, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-154](hunts/CD-154-cve-exposure-2026-12-18.md) | CVE Exposure Check: Dec 18 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-153](hunts/CD-153-pingam-self-service-registration-reserved-identity-collision-privilege-escalation-cve-2026-133146.md) | Ping Identity PingAM Self-Service Registration Privilege Escalation Exploited (CVE-2026-133146, KEV Dec 17): Usernames Colliding With Reserved / Admin Identities, Admin Actions by New Accounts | Initial Access / Privilege Escalation (Identity Platform) | Sentinel + Defender + CrowdStrike |
+| [CD-152](hunts/CD-152-barracuda-esg-mail-log-command-injection-root-log-wipe-cve-2026-151754.md) | Barracuda Email Security Gateway Mail-Log Command Injection Exploited (CVE-2026-151754, KEV Dec 17): Crafted Mail Metadata Run as Root, Persistent Files, Wiped Appliance Logs | Initial Access (Email Gateway / Edge Appliance) | Sentinel + Defender + CrowdStrike |
+| [CD-151](hunts/CD-151-orlen-energy-ransomware-it-ot-spillover-mass-remote-exec-gpo-shadow-delete-esxi-pos-outage.md) | Orlen Ransomware Attack (Dec 17): Energy-Group Ransomware With IT-to-Operations Spillover — Mass Remote Execution, Shadow-Copy / Backup Deletion, ESXi Encryption, Service Stops, IT-to-OT Boundary Crossings | Impact (Ransomware) / Lateral Movement (Energy IT-OT) | Sentinel + Defender + CrowdStrike |
+| [CD-142](hunts/CD-142-vmware-vcenter-vmdir-auth-bypass-rogue-sso-admin-svcmon-sts-key-theft-golden-saml-cve-2026-123903.md) | VMware vCenter vmdir Auth Bypass *(reused: KEV due today Dec 18, EPSS 0.856)* | Initial Access / Credential Access (Virtualisation and Identity) | Sentinel + Defender + CrowdStrike |
+| [CD-147](hunts/CD-147-cisco-asa-ftd-vpn-web-server-rce-root-cve-2026-131524-ssl-vpn-auth-bypass-session-hijack.md) | Cisco ASA / FTD VPN Web Server RCE *(reused: KEV due Dec 19)* | Initial Access (Edge Firewall / VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-148](hunts/CD-148-sap-netweaver-abap-saml2-forged-assertion-auth-bypass-sap-star-ddic-impersonation-cve-2026-120017.md) | SAP NetWeaver SAML2 Bypass *(reused: KEV due Dec 19, EPSS doubled)* | Initial Access (ERP) | Sentinel + Defender + CrowdStrike |
+| [CD-146](hunts/CD-146-the-gentlemen-raas-mining-claims-vale-trevali-edge-vpn-access-netlogon-gpo-deploy-byovd-defender-tamper.md) | The Gentlemen RaaS Mining Claims *(reused: Vale / Trevali still unconfirmed)* | Impact (Ransomware) / Initial Access (Edge VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Orlen ransomware; pair with CD-151)* | Impact | Defender + CrowdStrike |
+| [CD-136](hunts/CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: Tauron customer-data incident, Play / Western Water deadline Dec 19)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-135](hunts/CD-135-fsb-centre16-static-tundra-router-smart-install-snmp-tftp-config-theft-energy-cve-2018-0171.md) | FSB Centre 16 Router Targeting *(reused: Orlen attack "likely from the East"; no attribution yet)* | Initial Access / Collection (Network Infrastructure) | Sentinel + Defender + CrowdStrike |
+
 ### Thursday, Dec 17, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -484,6 +500,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-18
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-151754 | Barracuda ESG mail-log command injection, root, log wiping (9.8, EPSS 0.011, **KEV Dec 17**) | CD-152, CD-154 |
+| CVE-2026-116606 / CVE-2026-111560 | Barracuda ESG auth bypass + timezone command injection chain (9.8 / 7.2, EPSS 0.771 / 0.665, KEV Nov 10) | CD-152, CD-154 |
+| CVE-2026-133146 | PingAM self-service registration reserved-identity collision (v4 9.5, **KEV Dec 17**) | CD-153, CD-154 |
+| CVE-2026-154269 | Drupal core missing authorization (5.3, **KEV Dec 17**) | CD-154 |
+| CVE-2026-131524 | Cisco ASA / FTD VPN web server RCE (10.0, EPSS 0.094, KEV Dec 16, due Dec 19) | CD-147, CD-154 |
+| CVE-2026-120017 | SAP NetWeaver SAML2 bypass (10.0, EPSS 0.010, KEV Dec 16, due Dec 19) | CD-148, CD-154 |
+| CVE-2026-142383 | FortiWeb path traversal admin bypass (9.8, EPSS 0.048, KEV Dec 16) | CD-150, CD-154 |
+| CVE-2026-145705 | Windows HTTP.sys "IIS2Bleed" (7.5, EPSS 0.746, KEV Dec 16) | CD-150, CD-154 |
+| CVE-2026-123903 | VMware vCenter vmdir auth bypass (9.8, EPSS 0.856, **KEV due Dec 18**) | CD-142, CD-154 |
+| CVE-2026-142748 | NemesIIS .NET / IIS RCE (9.8, EPSS 0.998, KEV, ransomware use) | CD-139, CD-154 |
+| CVE-2026-127148 | CODESYS Control runtime OOB write in Schneider Modicon / PacDrive / BESS controllers (9.8, EPSS 0.025, not KEV, unpatched in some products) | CD-154 |
 
 ### 2026-12-17
 
