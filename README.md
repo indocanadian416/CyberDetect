@@ -6,6 +6,24 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Saturday, Dec 19, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-158](hunts/CD-158-cve-exposure-2026-12-19.md) | CVE Exposure Check: Dec 19 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-157](hunts/CD-157-energy-extortion-claims-hilcorp-falcon-iwatani-exxonmobil-whitearmor-stealer-log-sso-sharefile-customer-portal-scraping.md) | Energy Extortion Claims (Falcon / Hilcorp Energy, Bavacai / Iwatani, Whitearmor / ExxonMobil) and Utility Customer-Portal Theft (Tauron, Origin): Stealer-Log Credential Reuse on SSO and File Sharing, Bulk Portal Exports | Initial Access / Collection (Extortion, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-156](hunts/CD-156-acronis-cpanel-plugin-lpe-kev-dec18-veeam-vbk-extraction-backup-repository-access-cve-2026-152079.md) | Backup Platforms Under Attack: Acronis Backup Plugin for cPanel / WHM LPE (CVE-2026-152070 / -152079, KEV Dec 18) and Veeam .vbk Extraction From Non-Backup Hosts | Privilege Escalation / Collection (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-155](hunts/CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited (CVE-2026-146888, -146868 and six more; KEV Dec 18, due Dec 21): AWV Web Shells, LDAP-Connector Abuse Against AD, AS-REP Roasting / Zerologon / Coercion, Chisel, Veeam Backup Reading | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-057](hunts/CD-057-juniper-ssc-salt-and-mitel-micollab-awv-appliance-rce.md) | Mitel MiCollab AWV Appliance RCE *(reused: November chain CVE-2026-133323 / -133303; pair with CD-155)* | Initial Access | Defender + CrowdStrike |
+| [CD-147](hunts/CD-147-cisco-asa-ftd-vpn-web-server-rce-root-cve-2026-131524-ssl-vpn-auth-bypass-session-hijack.md) | Cisco ASA / FTD VPN Web Server RCE *(reused: KEV due today Dec 19)* | Initial Access (Edge Firewall / VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-148](hunts/CD-148-sap-netweaver-abap-saml2-forged-assertion-auth-bypass-sap-star-ddic-impersonation-cve-2026-120017.md) | SAP NetWeaver SAML2 Bypass *(reused: KEV due today Dec 19)* | Initial Access (ERP) | Sentinel + Defender + CrowdStrike |
+| [CD-150](hunts/CD-150-cve-exposure-2026-12-17.md) | CVE Exposure Check: Dec 17 *(reused: FortiWeb EPSS now 0.581, HTTP.sys 0.790; both due today)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-151](hunts/CD-151-orlen-energy-ransomware-it-ot-spillover-mass-remote-exec-gpo-shadow-delete-esxi-pos-outage.md) | Orlen Energy Ransomware *(reused: recovery complete, no group or entry vector yet)* | Impact (Ransomware) / Lateral Movement (Energy IT-OT) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Hilcorp / Falcon claim; pair with CD-151)* | Impact | Defender + CrowdStrike |
+| [CD-136](hunts/CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: Tauron, Hilcorp, ExxonMobil; pair with CD-157)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-152](hunts/CD-152-barracuda-esg-mail-log-command-injection-root-log-wipe-cve-2026-151754.md) | Barracuda ESG Mail-Log Command Injection *(reused: EPSS doubled to 0.023)* | Initial Access (Email Gateway / Edge Appliance) | Sentinel + Defender + CrowdStrike |
+| [CD-146](hunts/CD-146-the-gentlemen-raas-mining-claims-trevali-edge-vpn-access-netlogon-gpo-deploy-byovd-defender-tamper.md) | The Gentlemen RaaS Mining Claims *(reused: Vale / Trevali claims still unconfirmed)* | Impact (Ransomware) / Initial Access (Edge VPN) | Sentinel + Defender + CrowdStrike |
+
 ### Friday, Dec 18, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -500,6 +518,25 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-19
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-146888 | Mitel MiCollab AWV unauthenticated command injection (9.0, **KEV Dec 18**, due Dec 21) | CD-155, CD-158 |
+| CVE-2026-146868 | Mitel MiCollab Client Service file upload, also MiVB SVI (9.9, **KEV Dec 18**) | CD-155, CD-158 |
+| CVE-2026-155112 / -155111 / -146857 / -146859 / -146879 | Mitel MiCollab AWV command injection, insecure web config, admin SQLi, admin command injection, hard-coded credentials (8.8 / 8.1 / 7.2 / 7.2 / 6.5, **KEV Dec 18**) | CD-155, CD-158 |
+| CVE-2026-155117 | Mitel MiCollab NuPoint UM local command execution (7.8, **KEV Dec 18**) | CD-155, CD-158 |
+| CVE-2026-155121 / -155120 / -155119 / -155114 | Mitel NuPoint / AWV critical flaws, not confirmed exploited (10.0 / 10.0 / 9.8 / 9.1) | CD-158 |
+| CVE-2026-133323 / -133303 | Mitel MiCollab AWV November chain (10.0 / 9.0, EPSS 0.124 / 0.016, KEV Nov 25) | CD-057, CD-155, CD-158 |
+| CVE-2026-152070 / -152079 | Acronis Backup plugin for cPanel & WHM local privilege escalation (8.8, EPSS 0.0014 / 0.0082, **KEV Dec 18**, due Jan 1) | CD-156, CD-158 |
+| CVE-2026-131524 | Cisco ASA / FTD VPN web server RCE (10.0, EPSS 0.098, **KEV due today**) | CD-147, CD-158 |
+| CVE-2026-120017 | SAP NetWeaver SAML2 bypass (10.0, EPSS 0.011, **KEV due today**) | CD-148, CD-158 |
+| CVE-2026-142383 | FortiWeb path traversal admin bypass (9.8, EPSS 0.581 up from 0.048, **KEV due today**) | CD-150, CD-158 |
+| CVE-2026-145705 | Windows HTTP.sys "IIS2Bleed" (7.5, EPSS 0.790, KEV due today) | CD-150, CD-158 |
+| CVE-2026-151754 | Barracuda ESG mail-log command injection (9.8, EPSS 0.023, KEV Dec 17) | CD-152, CD-158 |
+| CVE-2026-133146 | PingAM self-service registration privilege escalation (9.8 / v4 9.5, EPSS 0.0085, KEV Dec 17) | CD-153, CD-158 |
+| CVE-2026-142748 | NemesIIS .NET / IIS RCE (9.8, EPSS 0.998, KEV, ransomware use) | CD-139, CD-158 |
 
 ### 2026-12-18
 

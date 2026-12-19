@@ -6,6 +6,24 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Saturday, Dec 19, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-158](CD-158-cve-exposure-2026-12-19.md) | CVE Exposure Check: Dec 19 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-157](CD-157-energy-extortion-claims-hilcorp-falcon-iwatani-exxonmobil-whitearmor-stealer-log-sso-sharefile-customer-portal-scraping.md) | Energy Extortion Claims (Falcon / Hilcorp Energy, Bavacai / Iwatani, Whitearmor / ExxonMobil) and Utility Customer-Portal Theft (Tauron, Origin): Stealer-Log Credential Reuse on SSO and File Sharing, Bulk Portal Exports | Initial Access / Collection (Extortion, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-156](CD-156-acronis-cpanel-plugin-lpe-kev-dec18-veeam-vbk-extraction-backup-repository-access-cve-2026-152079.md) | Backup Platforms Under Attack: Acronis Backup Plugin for cPanel / WHM LPE (CVE-2026-152070 / -152079, KEV Dec 18) and Veeam .vbk Extraction From Non-Backup Hosts | Privilege Escalation / Collection (Backup Infrastructure) | Sentinel + Defender + CrowdStrike |
+| [CD-155](CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited (CVE-2026-146888, -146868 and six more; KEV Dec 18, due Dec 21): AWV Web Shells, LDAP-Connector Abuse Against AD, AS-REP Roasting / Zerologon / Coercion, Chisel, Veeam Backup Reading | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-057](CD-057-juniper-ssc-salt-and-mitel-micollab-awv-appliance-rce.md) | Mitel MiCollab AWV Appliance RCE *(reused: November chain CVE-2026-133323 / -133303; pair with CD-155)* | Initial Access | Defender + CrowdStrike |
+| [CD-147](CD-147-cisco-asa-ftd-vpn-web-server-rce-root-cve-2026-131524-ssl-vpn-auth-bypass-session-hijack.md) | Cisco ASA / FTD VPN Web Server RCE *(reused: KEV due today Dec 19)* | Initial Access (Edge Firewall / VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-148](CD-148-sap-netweaver-abap-saml2-forged-assertion-auth-bypass-sap-star-ddic-impersonation-cve-2026-120017.md) | SAP NetWeaver SAML2 Bypass *(reused: KEV due today Dec 19)* | Initial Access (ERP) | Sentinel + Defender + CrowdStrike |
+| [CD-150](CD-150-cve-exposure-2026-12-17.md) | CVE Exposure Check: Dec 17 *(reused: FortiWeb EPSS now 0.581, HTTP.sys 0.790; both due today)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-151](CD-151-orlen-energy-ransomware-it-ot-spillover-mass-remote-exec-gpo-shadow-delete-esxi-pos-outage.md) | Orlen Energy Ransomware *(reused: recovery complete, no group or entry vector yet)* | Impact (Ransomware) / Lateral Movement (Energy IT-OT) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Hilcorp / Falcon claim; pair with CD-151)* | Impact | Defender + CrowdStrike |
+| [CD-136](CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: Tauron, Hilcorp, ExxonMobil; pair with CD-157)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
+| [CD-152](CD-152-barracuda-esg-mail-log-command-injection-root-log-wipe-cve-2026-151754.md) | Barracuda ESG Mail-Log Command Injection *(reused: EPSS doubled to 0.023)* | Initial Access (Email Gateway / Edge Appliance) | Sentinel + Defender + CrowdStrike |
+| [CD-146](CD-146-the-gentlemen-raas-mining-claims-trevali-edge-vpn-access-netlogon-gpo-deploy-byovd-defender-tamper.md) | The Gentlemen RaaS Mining Claims *(reused: Vale / Trevali claims still unconfirmed)* | Impact (Ransomware) / Initial Access (Edge VPN) | Sentinel + Defender + CrowdStrike |
+
 ### Friday, Dec 18, 2026
 
 | ID | Hunt | Category | Platforms |
