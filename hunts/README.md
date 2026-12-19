@@ -22,7 +22,7 @@ Full CVE index and run order: [main README](../README.md).
 | [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Hilcorp / Falcon claim; pair with CD-151)* | Impact | Defender + CrowdStrike |
 | [CD-136](CD-136-energy-extortion-data-theft-infostealer-signins-bulk-hr-payroll-export-file-host-upload.md) | Energy Extortion Data Theft *(reused: Tauron, Hilcorp, ExxonMobil; pair with CD-157)* | Collection / Exfiltration (Extortion) | Sentinel + Defender + CrowdStrike |
 | [CD-152](CD-152-barracuda-esg-mail-log-command-injection-root-log-wipe-cve-2026-151754.md) | Barracuda ESG Mail-Log Command Injection *(reused: EPSS doubled to 0.023)* | Initial Access (Email Gateway / Edge Appliance) | Sentinel + Defender + CrowdStrike |
-| [CD-146](CD-146-the-gentlemen-raas-mining-claims-trevali-edge-vpn-access-netlogon-gpo-deploy-byovd-defender-tamper.md) | The Gentlemen RaaS Mining Claims *(reused: Vale / Trevali claims still unconfirmed)* | Impact (Ransomware) / Initial Access (Edge VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-146](CD-146-the-gentlemen-raas-mining-claims-trevali-edge-vpn-access-netlogon-gpo-deploy-byovd-defender-tamper.md) | The Gentlemen RaaS Mining Claims *(reused: Trevali claim still unconfirmed)* | Impact (Ransomware) / Initial Access (Edge VPN) | Sentinel + Defender + CrowdStrike |
 
 ### Friday, Dec 18, 2026
 
