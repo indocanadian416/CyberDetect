@@ -6,6 +6,21 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Sunday, Dec 20, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-162](CD-162-cve-exposure-2026-12-20.md) | CVE Exposure Check: Dec 20 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-161](CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation of Critical Infrastructure (Swiss NCSC: Artex, CyberStrikeAI, PentAGI) and Contractor Remote Access to Grid IT (NESO allegation): Edge Exploit Bursts, Fast Post-Exploit Admin Creation, Off-Profile Contractor Sessions | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-160](CD-160-falcon-transocean-hilcorp-offshore-drilling-oil-gas-claims-energy-supplier-extortion-vpn-stealer-logins-rclone-exfil.md) | Falcon Claims Transocean and Hilcorp (Dec 19) Plus Energy-Supplier Listings (Beetmann, Runergy, Banlaw): Stealer-Log VPN / SSO Logins, Remote-Access Tool Installs, Archive Staging and Rclone / Cloud Exfiltration | Initial Access / Exfiltration (Extortion, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-159](CD-159-orlen-destructive-op-masked-as-ransomware-tauron-encryption-ransom-wiper-gpo-deploy-mbr-vss-no-note.md) | Polish Energy Attacks Reassessed (Dec 19): Orlen as a Destructive Operation Masked as Ransomware, Tauron as Encryption-Plus-Ransom: Wiper-Style Destruction, GPO / Remote-Exec Mass Deployment, Disk and Boot Tampering, Encryption Without a Ransom Note | Impact (Destructive / Ransomware, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-155](CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited *(reused: KEV due tomorrow Dec 21)* | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-151](CD-151-orlen-energy-ransomware-it-ot-spillover-mass-remote-exec-gpo-shadow-delete-esxi-pos-outage.md) | Orlen Energy Ransomware *(reused: pair with CD-159)* | Impact (Ransomware) / Lateral Movement (Energy IT-OT) | Sentinel + Defender + CrowdStrike |
+| [CD-157](CD-157-energy-extortion-claims-hilcorp-falcon-iwatani-exxonmobil-whitearmor-stealer-log-sso-sharefile-customer-portal-scraping.md) | Energy Extortion Claims and Stealer-Log Sign-ins *(reused: Hilcorp deadline Dec 22; pair with CD-160)* | Initial Access / Collection (Extortion, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-150](CD-150-cve-exposure-2026-12-17.md) | CVE Exposure Check: Dec 17 *(reused: FortiWeb EPSS now 0.759)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-147](CD-147-cisco-asa-ftd-vpn-web-server-rce-root-cve-2026-131524-ssl-vpn-auth-bypass-session-hijack.md) | Cisco ASA / FTD VPN Web Server RCE *(reused: deadline passed Dec 19)* | Initial Access (Edge Firewall / VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Tauron, Falcon claims)* | Impact | Defender + CrowdStrike |
+
 ### Saturday, Dec 19, 2026
 
 | ID | Hunt | Category | Platforms |

@@ -6,6 +6,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Sunday, Dec 20, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-162](hunts/CD-162-cve-exposure-2026-12-20.md) | CVE Exposure Check: Dec 20 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-161](hunts/CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation of Critical Infrastructure (Swiss NCSC: Artex, CyberStrikeAI, PentAGI) and Contractor Remote Access to Grid IT (NESO allegation): Edge Exploit Bursts, Fast Post-Exploit Admin Creation, Off-Profile Contractor Sessions | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-160](hunts/CD-160-falcon-transocean-hilcorp-offshore-drilling-oil-gas-claims-energy-supplier-extortion-vpn-stealer-logins-rclone-exfil.md) | Falcon Claims Transocean and Hilcorp (Dec 19) Plus Energy-Supplier Listings (Beetmann, Runergy, Banlaw): Stealer-Log VPN / SSO Logins, Remote-Access Tool Installs, Archive Staging and Rclone / Cloud Exfiltration | Initial Access / Exfiltration (Extortion, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-159](hunts/CD-159-orlen-destructive-op-masked-as-ransomware-tauron-encryption-ransom-wiper-gpo-deploy-mbr-vss-no-note.md) | Polish Energy Attacks Reassessed (Dec 19): Orlen as a Destructive Operation Masked as Ransomware, Tauron as Encryption-Plus-Ransom: Wiper-Style Destruction, GPO / Remote-Exec Mass Deployment, Disk and Boot Tampering, Encryption Without a Ransom Note | Impact (Destructive / Ransomware, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-155](hunts/CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited *(reused: KEV due tomorrow Dec 21)* | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-151](hunts/CD-151-orlen-energy-ransomware-it-ot-spillover-mass-remote-exec-gpo-shadow-delete-esxi-pos-outage.md) | Orlen Energy Ransomware *(reused: pair with CD-159)* | Impact (Ransomware) / Lateral Movement (Energy IT-OT) | Sentinel + Defender + CrowdStrike |
+| [CD-157](hunts/CD-157-energy-extortion-claims-hilcorp-falcon-iwatani-exxonmobil-whitearmor-stealer-log-sso-sharefile-customer-portal-scraping.md) | Energy Extortion Claims and Stealer-Log Sign-ins *(reused: Hilcorp deadline Dec 22; pair with CD-160)* | Initial Access / Collection (Extortion, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-150](hunts/CD-150-cve-exposure-2026-12-17.md) | CVE Exposure Check: Dec 17 *(reused: FortiWeb EPSS now 0.759)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-147](hunts/CD-147-cisco-asa-ftd-vpn-web-server-rce-root-cve-2026-131524-ssl-vpn-auth-bypass-session-hijack.md) | Cisco ASA / FTD VPN Web Server RCE *(reused: deadline passed Dec 19)* | Initial Access (Edge Firewall / VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Tauron, Falcon claims)* | Impact | Defender + CrowdStrike |
+
 ### Saturday, Dec 19, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -518,6 +533,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-20
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-146888 / -146868 / -155112 / -155111 / -155117 / -146857 / -146859 / -146879 | Mitel MiCollab / MiVB SVI exploited flaws (9.0 to 6.5, EPSS 0.006–0.034, **KEV due Dec 21**) | CD-155, CD-162 |
+| CVE-2026-152070 / -152079 | Acronis Backup plugin for cPanel & WHM LPE (8.8, EPSS 0.008 / 0.035 up from 0.008, KEV Dec 18) | CD-156, CD-162 |
+| CVE-2026-142383 | FortiWeb path traversal admin bypass (9.8, EPSS 0.759 up from 0.581, KEV) | CD-150, CD-162 |
+| CVE-2026-131524 | Cisco ASA / FTD VPN web server RCE (10.0, EPSS 0.098, KEV, deadline passed) | CD-147, CD-161, CD-162 |
+| CVE-2026-151754 | Barracuda ESG mail-log command injection (9.8, EPSS 0.028, KEV Dec 17) | CD-152, CD-161, CD-162 |
+| CVE-2026-133146 | PingAM self-service registration privilege escalation (9.8, EPSS 0.024 up from 0.0085, KEV Dec 17) | CD-153, CD-162 |
+| CVE-2026-154269 | Drupal core missing authorization (5.3, EPSS 0.016, KEV Dec 17) | CD-162 |
+| CVE-2026-145693 / CVE-2026-139934 | Exchange OWA spoofing (9.3, EPSS 0.303) / Azure API Management EoP (9.8, EPSS 0.117), both KEV | CD-162 |
+| CVE-2026-142748 | NemesIIS .NET / IIS RCE (9.8, EPSS 0.998, KEV, ransomware use) | CD-139, CD-162 |
+| CVE-2026-91974 | Xen Orchestra xoa-updater unauthenticated root RCE (9.8, not KEV, new Dec 19) | CD-162 |
 
 ### 2026-12-19
 
