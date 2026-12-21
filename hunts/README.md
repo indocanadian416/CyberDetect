@@ -6,6 +6,19 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Monday, Dec 21, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-165](CD-165-cve-exposure-2026-12-21.md) | CVE Exposure Check: Dec 21 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-164](CD-164-utility-extortion-claims-qilin-greater-augusta-wallstreet-nan-jen-gas-sig-geneva-customer-data-vpn-no-mfa-psexec-veeam-esxi.md) | Utility Extortion Claims Dec 20 (Qilin / Greater Augusta Utility District, Wallstreet / Nan Jen Natural Gas) and SIG Geneva Customer Data Theft: Single-Factor VPN Logins, PsExec / Remote Service Execution, Veeam Credential Access, ESXi Encryption, Customer Web-Form Scraping | Initial Access / Impact (Ransomware, Utilities) | Sentinel + Defender + CrowdStrike |
+| [CD-163](CD-163-khnp-supplier-procurement-portal-identity-bypass-employee-data-enumeration-rogue-admin-accounts-catdv-cve-2026-156441.md) | KHNP Supplier / Procurement Portal Breach and Quantum CatDV Rogue-Admin Zero-Day: Identity-Check Bypass, Bulk Employee / Vendor Record Enumeration, Rogue Admin Accounts, Vishing Follow-Up | Initial Access / Collection (Third-Party Portals, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-155](CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited *(reused: KEV due today Dec 21)* | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-160](CD-160-falcon-transocean-hilcorp-offshore-drilling-oil-gas-claims-energy-supplier-extortion-vpn-stealer-logins-rclone-exfil.md) | Falcon Claims Transocean and Hilcorp *(reused: deadline Dec 22; pair with CD-164)* | Initial Access / Exfiltration (Extortion, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-159](CD-159-orlen-destructive-op-masked-as-ransomware-tauron-encryption-ransom-wiper-gpo-deploy-mbr-vss-no-note.md) | Orlen Destructive Operation / Tauron Encryption *(reused: no attribution yet)* | Impact (Destructive / Ransomware, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-139](CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS .NET / IIS RCE *(reused: Rockwell FactoryTalk affected)* | Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Qilin, Wallstreet claims)* | Impact | Defender + CrowdStrike |
+
 ### Sunday, Dec 20, 2026
 
 | ID | Hunt | Category | Platforms |

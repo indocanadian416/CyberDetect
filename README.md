@@ -6,6 +6,19 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Monday, Dec 21, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-165](hunts/CD-165-cve-exposure-2026-12-21.md) | CVE Exposure Check: Dec 21 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-164](hunts/CD-164-utility-extortion-claims-qilin-greater-augusta-wallstreet-nan-jen-gas-sig-geneva-customer-data-vpn-no-mfa-psexec-veeam-esxi.md) | Utility Extortion Claims Dec 20 (Qilin / Greater Augusta Utility District, Wallstreet / Nan Jen Natural Gas) and SIG Geneva Customer Data Theft: Single-Factor VPN Logins, PsExec / Remote Service Execution, Veeam Credential Access, ESXi Encryption, Customer Web-Form Scraping | Initial Access / Impact (Ransomware, Utilities) | Sentinel + Defender + CrowdStrike |
+| [CD-163](hunts/CD-163-khnp-supplier-procurement-portal-identity-bypass-employee-data-enumeration-rogue-admin-accounts-catdv-cve-2026-156441.md) | KHNP Supplier / Procurement Portal Breach and Quantum CatDV Rogue-Admin Zero-Day: Identity-Check Bypass, Bulk Employee / Vendor Record Enumeration, Rogue Admin Accounts, Vishing Follow-Up | Initial Access / Collection (Third-Party Portals, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-155](hunts/CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited *(reused: KEV due today Dec 21)* | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-160](hunts/CD-160-falcon-transocean-hilcorp-offshore-drilling-oil-gas-claims-energy-supplier-extortion-vpn-stealer-logins-rclone-exfil.md) | Falcon Claims Transocean and Hilcorp *(reused: deadline Dec 22; pair with CD-164)* | Initial Access / Exfiltration (Extortion, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-159](hunts/CD-159-orlen-destructive-op-masked-as-ransomware-tauron-encryption-ransom-wiper-gpo-deploy-mbr-vss-no-note.md) | Orlen Destructive Operation / Tauron Encryption *(reused: no attribution yet)* | Impact (Destructive / Ransomware, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-139](hunts/CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS .NET / IIS RCE *(reused: Rockwell FactoryTalk affected)* | Initial Access | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Qilin, Wallstreet claims)* | Impact | Defender + CrowdStrike |
+
 ### Sunday, Dec 20, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -533,6 +546,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-21
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-146888 / -146868 / -155112 / -155111 / -155117 / -146857 / -146859 / -146879 | Mitel MiCollab / MiVB SVI exploited flaws (9.0 to 6.5, EPSS 0.006–0.034, **KEV due today**) | CD-155, CD-165 |
+| CVE-2026-156441 / -156442 | Quantum CatDV Server unauthenticated admin account creation / authenticated SQLi (9.1 / 7.7, exploited in the wild, not KEV, new Dec 21) | CD-163, CD-165 |
+| CVE-2026-152070 / -152079 | Acronis Backup plugin for cPanel & WHM LPE (8.8, EPSS 0.008 / 0.035, KEV Dec 18) | CD-156, CD-165 |
+| CVE-2026-142383 | FortiWeb path traversal admin bypass (9.8, EPSS 0.759, KEV) | CD-150, CD-165 |
+| CVE-2026-131524 | Cisco ASA / FTD VPN web server RCE (10.0, EPSS 0.098, KEV) | CD-147, CD-165 |
+| CVE-2026-151754 | Barracuda ESG mail-log command injection (9.8, EPSS 0.028, KEV) | CD-152, CD-165 |
+| CVE-2026-133146 | PingAM self-registration privilege escalation (9.8, EPSS 0.027 up from 0.024, KEV) | CD-153, CD-165 |
+| CVE-2026-145693 | Exchange OWA spoofing (9.3, EPSS 0.303, KEV) | CD-165 |
+| CVE-2026-142748 | NemesIIS .NET / IIS RCE (9.8, EPSS 0.998, KEV, ransomware use; Rockwell FactoryTalk affected) | CD-139, CD-165 |
+| CVE-2026-91974 | Xen Orchestra xoa-updater unauthenticated root RCE (9.8, first EPSS 0.008, not KEV) | CD-162, CD-165 |
 
 ### 2026-12-20
 
