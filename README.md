@@ -4,6 +4,8 @@ Threat hunting queries for **Microsoft Defender XDR / Sentinel (KQL)** and **Cro
 
 Each hunt is one Markdown file with the query name, what it hunts for, the threat or CVE behind it, the MITRE ATT&CK mapping, and copy-ready queries for each platform. **Newest briefing first.**
 
+**Browse and search every hunt:** [indocanadian416.github.io/CyberDetect](https://indocanadian416.github.io/CyberDetect/)
+
 ## Hunt index (newest first)
 
 ### Monday, Dec 21, 2026
@@ -1043,7 +1045,9 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 ```
 CyberDetect/
 ├── README.md
-├── hunts/      one file per hunt (CD-001 … CD-100), with its own newest-first README index
+├── hunts/      one file per hunt, with its own newest-first README index
+├── site/       GitHub Pages site (index built from hunts/ on every push)
+├── scripts/    build_site_index.py, generates site/hunts.json
 └── sigma/      vendor-agnostic Sigma rules
 ```
 
