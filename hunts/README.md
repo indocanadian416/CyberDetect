@@ -6,6 +6,20 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Tuesday, Dec 22, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-168](CD-168-cve-exposure-2026-12-22.md) | CVE Exposure Check: Dec 22 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-167](CD-167-sector16-oil-gas-scada-hmi-remote-access-orlen-tauron-split-engineering-tool-updater-abuse-serdia-ot-jump-hosts.md) | Oil and Gas SCADA / HMI Remote Access (Sector16 Sentencing) and Orlen / Tauron Split Assessment: Internet-Reachable HMI and Engineering Sessions, Remote-Access Tools on OT Jump Hosts, Engineering-Tool Updater Abuse (DEUTZ SerDia Pattern), Off-Hours OT Logons | Initial Access / Lateral Movement (OT / ICS, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-166](CD-166-ivanti-cloud-itsm-breach-storm-3429-entra-service-principal-secret-abuse-graph-mailbox-search-tencent-ips.md) | Ivanti Cloud ITSM Breach and Microsoft Storm-3429: Stolen ITSM Integration Secrets Used Against Entra ID Tenants: Service Principal Sign-ins from Tencent Cloud IPs, Invalid-Secret Failures Then Success, Graph Reconnaissance, Mailbox Searches, New App Credentials | Initial Access / Collection (SaaS Supply Chain, Identity) | Sentinel + Defender + CrowdStrike |
+| [CD-155](CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited *(reused: KEV deadline passed Dec 21; unpatched = assume compromised)* | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-161](CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation *(reused: ARTEX named in Ivanti breach; pair with CD-166)* | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-160](CD-160-falcon-transocean-hilcorp-offshore-drilling-oil-gas-claims-energy-supplier-extortion-vpn-stealer-logins-rclone-exfil.md) | Falcon Claims Transocean and Hilcorp *(reused: deadline today Dec 22)* | Initial Access / Exfiltration (Extortion, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-164](CD-164-utility-extortion-claims-qilin-greater-augusta-wallstreet-nan-jen-gas-sig-geneva-customer-data-vpn-no-mfa-psexec-veeam-esxi.md) | Utility Extortion Claims *(reused: Wallstreet / Nan Jen deadline Dec 23)* | Initial Access / Impact (Ransomware, Utilities) | Sentinel + Defender + CrowdStrike |
+| [CD-159](CD-159-orlen-destructive-op-masked-as-ransomware-tauron-encryption-ransom-wiper-gpo-deploy-mbr-vss-no-note.md) | Orlen Destructive Operation / Tauron Encryption *(reused: officials say the two are not linked; pair with CD-167)* | Impact (Destructive / Ransomware, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-139](CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS .NET / IIS RCE *(reused: EPSS 0.998)* | Initial Access | Sentinel + Defender + CrowdStrike |
+
 ### Monday, Dec 21, 2026
 
 | ID | Hunt | Category | Platforms |

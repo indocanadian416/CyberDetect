@@ -8,6 +8,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Tuesday, Dec 22, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-168](hunts/CD-168-cve-exposure-2026-12-22.md) | CVE Exposure Check: Dec 22 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-167](hunts/CD-167-sector16-oil-gas-scada-hmi-remote-access-orlen-tauron-split-engineering-tool-updater-abuse-serdia-ot-jump-hosts.md) | Oil and Gas SCADA / HMI Remote Access (Sector16 Sentencing) and Orlen / Tauron Split Assessment: Internet-Reachable HMI and Engineering Sessions, Remote-Access Tools on OT Jump Hosts, Engineering-Tool Updater Abuse (DEUTZ SerDia Pattern), Off-Hours OT Logons | Initial Access / Lateral Movement (OT / ICS, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-166](hunts/CD-166-ivanti-cloud-itsm-breach-storm-3429-entra-service-principal-secret-abuse-graph-mailbox-search-tencent-ips.md) | Ivanti Cloud ITSM Breach and Microsoft Storm-3429: Stolen ITSM Integration Secrets Used Against Entra ID Tenants: Service Principal Sign-ins from Tencent Cloud IPs, Invalid-Secret Failures Then Success, Graph Reconnaissance, Mailbox Searches, New App Credentials | Initial Access / Collection (SaaS Supply Chain, Identity) | Sentinel + Defender + CrowdStrike |
+| [CD-155](hunts/CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited *(reused: KEV deadline passed Dec 21; unpatched = assume compromised)* | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-161](hunts/CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation *(reused: ARTEX named in Ivanti breach; pair with CD-166)* | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-160](hunts/CD-160-falcon-transocean-hilcorp-offshore-drilling-oil-gas-claims-energy-supplier-extortion-vpn-stealer-logins-rclone-exfil.md) | Falcon Claims Transocean and Hilcorp *(reused: deadline today Dec 22)* | Initial Access / Exfiltration (Extortion, Oil and Gas) | Sentinel + Defender + CrowdStrike |
+| [CD-164](hunts/CD-164-utility-extortion-claims-qilin-greater-augusta-wallstreet-nan-jen-gas-sig-geneva-customer-data-vpn-no-mfa-psexec-veeam-esxi.md) | Utility Extortion Claims *(reused: Wallstreet / Nan Jen deadline Dec 23)* | Initial Access / Impact (Ransomware, Utilities) | Sentinel + Defender + CrowdStrike |
+| [CD-159](hunts/CD-159-orlen-destructive-op-masked-as-ransomware-tauron-encryption-ransom-wiper-gpo-deploy-mbr-vss-no-note.md) | Orlen Destructive Operation / Tauron Encryption *(reused: officials say the two are not linked; pair with CD-167)* | Impact (Destructive / Ransomware, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-139](hunts/CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS .NET / IIS RCE *(reused: EPSS 0.998)* | Initial Access | Sentinel + Defender + CrowdStrike |
+
 ### Monday, Dec 21, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -548,6 +562,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-22
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-126124 | Ivanti IT Service Management deserialization RCE (10.0, EPSS 0.039, not KEV; not linked to the cloud ITSM breach per Ivanti) | CD-166, CD-168 |
+| CVE-2026-127507 | Oracle Database XML DB unauthenticated RCE over HTTPS (9.8, EPSS 0.073, not KEV, Dec 15 CPU) | CD-168 |
+| CVE-2026-145459 | Apple iOS / iPadOS MobileBackup code execution (7.0, possibly exploited in targeted attacks, new Dec 21) | CD-168 |
+| CVE-2026-146888 / -146868 / -155112 / -155111 / -155117 / -146857 / -146859 / -146879 | Mitel MiCollab / MiVB SVI exploited flaws (KEV, **deadline passed Dec 21**; -146888 EPSS 0.041) | CD-155, CD-168 |
+| CVE-2026-156441 / -156442 | Quantum CatDV Server rogue admin / SQLi (9.1 / 7.7, exploited, first EPSS 0.006, not KEV) | CD-163, CD-168 |
+| CVE-2026-142383 | FortiWeb path traversal admin bypass (9.8, EPSS 0.759, KEV) | CD-150, CD-168 |
+| CVE-2026-131524 | Cisco ASA / FTD VPN web server RCE (10.0, EPSS 0.098, KEV) | CD-147, CD-168 |
+| CVE-2026-151754 | Barracuda ESG mail-log command injection (9.8, EPSS 0.028, KEV) | CD-152, CD-168 |
+| CVE-2026-133146 | PingAM self-registration privilege escalation (9.8, EPSS 0.027, KEV) | CD-153, CD-168 |
+| CVE-2026-142748 | NemesIIS .NET / IIS RCE (9.8, EPSS 0.998, KEV, ransomware use, Metasploit) | CD-139, CD-168 |
+| CVE-2026-152070 / -152079 | Acronis Backup plugin for cPanel & WHM LPE (8.8, KEV, due Jan 1) | CD-156, CD-168 |
 
 ### 2026-12-21
 
