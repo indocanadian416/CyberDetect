@@ -6,6 +6,21 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Wednesday, Dec 23, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-171](CD-171-cve-exposure-2026-12-23.md) | CVE Exposure Check: Dec 23 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-170](CD-170-oracle24shell-oracle-database-xml-db-pre-auth-rce-listener-presentation-http-ora-07445-qmh-error-shell-under-ora-process-cve-2026-127507.md) | Oracle24Shell: Oracle Database XML DB Pre-Auth RCE (CVE-2026-127507, EPSS 0.51, 12 public PoCs): Listener Connections With PRESENTATION=HTTP / *XDB Services From Untrusted Sources, ORA-07445 qmh_error Crash Bursts, Shells Spawned by Oracle Server Processes | Initial Access (Database / ERP Backend) | Sentinel + Defender + CrowdStrike |
+| [CD-169](CD-169-storm-3429-attacker-added-app-secrets-survive-rotation-key-vault-storage-keys-aks-admin-mailbox-search-message-body-ivanti-itsm.md) | Storm-3429 Persistence After the Ivanti Cloud ITSM Breach: Attacker-Added App Secrets and Certificates That Survive Ivanti Credential Rotation, Sign-ins With New Key IDs, Key Vault / Storage Keys / AKS Admin Credential Pulls, Mailbox $search for Passwords and VPN, Message Body Reads | Persistence / Credential Access (SaaS Supply Chain, Identity, Azure) | Sentinel + Defender + CrowdStrike |
+| [CD-166](CD-166-ivanti-cloud-itsm-breach-storm-3429-entra-service-principal-secret-abuse-graph-mailbox-search-tencent-ips.md) | Ivanti Cloud ITSM Breach and Microsoft Storm-3429 *(reused: Microsoft adds 129.226.120[.]225; pair with CD-169)* | Initial Access / Collection (SaaS Supply Chain, Identity) | Sentinel + Defender + CrowdStrike |
+| [CD-161](CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation *(reused: Microsoft says Storm-3429 used an agentic offensive framework)* | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-164](CD-164-utility-extortion-claims-qilin-greater-augusta-wallstreet-nan-jen-gas-sig-geneva-customer-data-vpn-no-mfa-psexec-veeam-esxi.md) | Utility Extortion Claims *(reused: Nan Jen deadline today Dec 23; Eclipse claims Kangra Coal Dec 22)* | Initial Access / Impact (Ransomware, Utilities) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Eclipse / Kangra Coal, deadline Dec 28)* | Impact | Defender + CrowdStrike |
+| [CD-167](CD-167-sector16-oil-gas-scada-hmi-remote-access-orlen-tauron-split-engineering-tool-updater-abuse-serdia-ot-jump-hosts.md) | Oil and Gas SCADA / HMI Remote Access *(reused: Glens Falls wastewater transformer failure blamed on cyber incident; holiday off-hours OT logons)* | Initial Access / Lateral Movement (OT / ICS) | Sentinel + Defender + CrowdStrike |
+| [CD-155](CD-155-mitel-micollab-awv-npm-kev-dec18-webshell-ldap-connector-asrep-zerologon-chisel-veeam-cve-2026-146888.md) | Mitel MiCollab / MiVB SVI Eight Flaws Exploited *(reused: deadline passed; unpatched = assume compromised)* | Initial Access (Unified Communications) / Credential Access (Active Directory) | Sentinel + Defender + CrowdStrike |
+| [CD-139](CD-139-nemesiis-artex-fleet-v8agent-rat-weaxor-rox-sorry-new-iocs-cynet-sophos-cve-2026-142748.md) | NemesIIS .NET / IIS RCE *(reused: Ofgem FiT / SEG apps offline for .NET patching; NemesIIS infrastructure probing Oracle24Shell)* | Initial Access | Sentinel + Defender + CrowdStrike |
+
 ### Tuesday, Dec 22, 2026
 
 | ID | Hunt | Category | Platforms |
