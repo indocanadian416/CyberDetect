@@ -6,6 +6,22 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Thursday, Dec 24, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-174](CD-174-cve-exposure-2026-12-24.md) | CVE Exposure Check: Dec 24 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-173](CD-173-movable-type-mt-wizard-cgi-command-injection-data-api-disclosure-kev-dec23-nu-html-checker-schematron-rce-w3c-cve-2026-125615.md) | Movable Type mt-wizard.cgi Unauthenticated Command Injection (CVE-2026-125615, EPSS 0.26) and Data API Disclosure (CVE-2026-144980), KEV Dec 23, Due Dec 26, Plus Self-Hosted Nu HTML Checker Schematron RCE (W3C Breach): Installer / Data API Requests, Shells Under Perl CGI or the Validator's Java Process, SSH Key Use From Web Hosts | Initial Access (Web Applications) | Sentinel + Defender + CrowdStrike |
+| [CD-172](CD-172-trellix-hx-console-zero-day-femex-pdf-ssrf-rce-content-update-upload-xagt-child-process-agent-push-cve-2026-13403.md) | Trellix HX Console Zero-Days (CVE-2026-13403 v4 10.0, CVE-2026-107105, CVE-2026-107101): Unauthenticated /femex/ PDF-Endpoint SSRF to Command Execution and Upload to the Security-Content Update Directory: Non-Agent Requests to HX / HX-DMZ, Unexpected xagt Child Processes and File Drops Across Many Endpoints, Silent Agents | Initial Access / Execution (Security Tooling, Endpoint Management) | Sentinel + Defender + CrowdStrike |
+| [CD-169](CD-169-storm-3429-attacker-added-app-secrets-survive-rotation-key-vault-storage-keys-aks-admin-mailbox-search-message-body-ivanti-itsm.md) | Storm-3429 Persistence After the Ivanti Cloud ITSM Breach *(reused: Ivanti ITSM cloud still suspended, no restoration date; CSA says hunt Hong Kong, China and Singapore logins beyond Microsoft's IPs)* | Persistence / Credential Access (SaaS Supply Chain, Identity, Azure) | Sentinel + Defender + CrowdStrike |
+| [CD-171](CD-171-cve-exposure-2026-12-23.md) | CVE Exposure Check: Dec 23 Briefing *(reused: ServiceNow and Apple KEVs due tomorrow Dec 25)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-163](CD-163-khnp-supplier-procurement-portal-identity-bypass-employee-data-enumeration-rogue-admin-accounts-catdv-cve-2026-156441.md) | KHNP Supplier Portal / Quantum CatDV Rogue-Admin *(reused: CatDV CVE-2026-156441 / -156442 added to KEV Dec 23, due Dec 26)* | Initial Access / Collection (Third-Party Portals, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-161](CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation *(reused: Hunt.io found Hermes and ARTEX agent frameworks running a campaign against 130+ defense and aerospace firms)* | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-170](CD-170-oracle24shell-oracle-database-xml-db-pre-auth-rce-listener-presentation-http-ora-07445-qmh-error-shell-under-ora-process-cve-2026-127507.md) | Oracle24Shell Oracle Database XML DB Pre-Auth RCE *(reused: EPSS holds at 0.506)* | Initial Access (Database / ERP Backend) | Sentinel + Defender + CrowdStrike |
+| [CD-151](CD-151-orlen-energy-ransomware-it-ot-spillover-mass-remote-exec-gpo-shadow-delete-esxi-pos-outage.md) | Orlen Energy Ransomware *(reused: Orlen CEO says full recovery could take weeks; Poland reports ~900 incidents a day and warns of holiday disruption)* | Impact (Ransomware) / Lateral Movement (Energy IT-OT) | Sentinel + Defender + CrowdStrike |
+| [CD-167](CD-167-sector16-oil-gas-scada-hmi-remote-access-orlen-tauron-split-engineering-tool-updater-abuse-serdia-ot-jump-hosts.md) | Oil and Gas SCADA / HMI Remote Access *(reused: holiday off-hours OT logons)* | Initial Access / Lateral Movement (OT / ICS) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Eclipse / Kangra Coal deadline Dec 28; Redwire leak timer today)* | Impact | Defender + CrowdStrike |
+
 ### Wednesday, Dec 23, 2026
 
 | ID | Hunt | Category | Platforms |
