@@ -362,9 +362,5 @@
     document.body.appendChild(t); setTimeout(() => t.remove(), 2200);
   }
 
-  addEventListener("claude:export", (e) => e.detail?.setRows?.("#results", state.view.map((h) => ({
-    ID: h.id, Date: h.date, Hunt: h.title, Category: h.category, Platforms: h.platforms.join(", "),
-    CVEs: h.cves.join(", "), Techniques: h.techniques.map((t) => t.id).join(", "), Link: ghUrl(h) }))));
-
   load();
 })();
