@@ -8,6 +8,22 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Friday, Dec 25, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-177](hunts/CD-177-cve-exposure-2026-12-25.md) | CVE Exposure Check: Dec 25 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-176](hunts/CD-176-windows-smb-3-1-1-aes-gmac-signing-bypass-nonce-reuse-multichannel-unpatched-adv260003-mitigation-check-cve-2026-126983.md) | Windows SMB 3.1.1 AES-GMAC Signing Bypass (CVE-2026-126983, ADV260003, No Patch): Mitigation Deployment Check (Signing Algorithm Order, SMB Encryption, Multichannel), Inbound SMB From Unexpected Sources, Remote File Changes From New Source Addresses | Credential Access / Collection (Windows File Sharing, IT-OT File Transfer) | Sentinel + Defender + CrowdStrike |
+| [CD-175](hunts/CD-175-energy-utility-customer-portal-intrusion-kelag-240k-records-pse-website-web-shell-bulk-customer-db-export-utility-phishing.md) | Energy Utility Customer Portal Intrusion (Kelag Website / Customer Database Breach, Up to 240,000 Records; PSE Website Attack): Shells Under Portal Web Servers, Web-Root Script Drops, Bulk Customer-Database Exports, Account-Endpoint Scraping, Brand-Impersonation Phishing | Initial Access / Collection (Energy Customer Portals, Web Applications) | Sentinel + Defender + CrowdStrike |
+| [CD-173](hunts/CD-173-movable-type-mt-wizard-cgi-command-injection-data-api-disclosure-kev-dec23-nu-html-checker-schematron-rce-w3c-cve-2026-125615.md) | Movable Type mt-wizard.cgi Command Injection *(reused: EPSS jumps to 0.746 with a public Nuclei template; KEV due Dec 26)* | Initial Access (Web Applications) | Sentinel + Defender + CrowdStrike |
+| [CD-163](hunts/CD-163-khnp-supplier-procurement-portal-identity-bypass-employee-data-enumeration-rogue-admin-accounts-catdv-cve-2026-156441.md) | KHNP Supplier Portal / Quantum CatDV Rogue-Admin *(reused: CatDV KEV due Dec 26)* | Initial Access / Collection (Third-Party Portals, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-171](hunts/CD-171-cve-exposure-2026-12-23.md) | CVE Exposure Check: Dec 23 Briefing *(reused: ServiceNow and Apple KEVs due today Dec 25)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-172](hunts/CD-172-trellix-hx-console-zero-day-femex-pdf-ssrf-rce-content-update-upload-xagt-child-process-agent-push-cve-2026-13403.md) | Trellix HX Console Zero-Days *(reused: still not in CISA KEV; IOCs customer-only)* | Initial Access / Execution (Security Tooling, Endpoint Management) | Sentinel + Defender + CrowdStrike |
+| [CD-151](hunts/CD-151-orlen-energy-ransomware-it-ot-spillover-mass-remote-exec-gpo-shadow-delete-esxi-pos-outage.md) | Orlen Energy Ransomware *(reused: PSE website attack and Kelag breach extend the European energy wave)* | Impact (Ransomware) / Lateral Movement (Energy IT-OT) | Sentinel + Defender + CrowdStrike |
+| [CD-167](hunts/CD-167-sector16-oil-gas-scada-hmi-remote-access-orlen-tauron-split-engineering-tool-updater-abuse-serdia-ot-jump-hosts.md) | Oil and Gas SCADA / HMI Remote Access *(reused: holiday off-hours OT logons; ASD asks CI operators to disconnect non-essential internet-facing systems)* | Initial Access / Lateral Movement (OT / ICS) | Sentinel + Defender + CrowdStrike |
+| [CD-169](hunts/CD-169-storm-3429-attacker-added-app-secrets-survive-rotation-key-vault-storage-keys-aks-admin-mailbox-search-message-body-ivanti-itsm.md) | Storm-3429 Persistence After the Ivanti Cloud ITSM Breach *(reused: Ivanti ITSM cloud still suspended)* | Persistence / Credential Access (SaaS Supply Chain, Identity, Azure) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Eclipse lists ALANOD aluminium and Adient; Kangra Coal deadline Dec 28; Redwire timers Dec 26)* | Impact | Defender + CrowdStrike |
+
 ### Thursday, Dec 24, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -593,6 +609,19 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-25
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-125615 | Six Apart Movable Type / PowerCMS mt-wizard.cgi unauthenticated OS command injection (9.8 / v4 9.3, **EPSS 0.746, up from 0.264**, public Nuclei template, **KEV Dec 23, due Dec 26**) | CD-173, CD-177 |
+| CVE-2026-156441 / -156442 | Quantum CatDV Server rogue admin creation / SQL injection (9.1 / 7.7, EPSS 0.014, **KEV Dec 23, due Dec 26**) | CD-163, CD-177 |
+| CVE-2026-126983 | Windows SMB 3.1.1 AES-GMAC signing bypass via nonce reuse (7.4, EPSS 0.011, not exploited, **no Windows patch**, ADV260003; Samba fixed) | CD-176, CD-177 |
+| CVE-2026-145693 | Exchange Server SE OWA cross-site scripting (9.3, EPSS 0.303, KEV Dec 7, permanent fix not yet available, mitigation required) | CD-177 |
+| CVE-2026-138442 / CVE-2026-145459 | ServiceNow AI Platform sandbox escape RCE (10.0) / Apple MobileBackup (7.0), **KEV due Dec 25** | CD-171, CD-177 |
+| CVE-2026-146431 | Dropbear SSH < 2026.95 ECDSA timing private-key extraction (8.7, EPSS 0.015; Comrex codec intrusions) | CD-177 |
+| CVE-2026-11721 | BIND / DNSSEC resolvers cross-zone cache poisoning (7.5, EPSS 0.004) | CD-177 |
+| CVE-2026-13403 / -107105 | Trellix HX Console (v4 10.0 / 9.2, exploited, not KEV) | CD-172, CD-177 |
 
 ### 2026-12-24
 
