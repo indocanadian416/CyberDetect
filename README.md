@@ -8,6 +8,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Saturday, Dec 26, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-181](hunts/CD-181-cve-exposure-2026-12-26.md) | CVE Exposure Check: Dec 26 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-180](hunts/CD-180-turntag-struvite-ics-malware-internet-exposed-rockwell-compactlogix-micrologix-process-value-overwrite-carel-boss-cve-2026-149358.md) | TURNTAG / STRUVITE ICS Malware Against Internet-Exposed Rockwell MicroLogix / CompactLogix Controllers (Oil and Gas, Water, Manufacturing) and CAREL boss Predictable-Credential Exploitation (CVE-2026-149358): CIP Traffic Across the Internet Boundary, Controller Access From Non-Engineering Hosts, Inbound Access to OT Management Interfaces | Impact / Initial Access (OT / ICS, PLCs, Building and Refrigeration Supervisors) | Sentinel + Defender + CrowdStrike |
+| [CD-179](hunts/CD-179-anacron-supply-chain-backdoor-debian-ubuntu-26-10-kali-tmp-anacron-4096-byte-trigger-root-child-process-cve-2026-159651.md) | Anacron Supply-Chain Backdoor (CVE-2026-159651; Ubuntu 26.10, Kali Rolling, Debian Testing): Vulnerable Package Inventory, 4,096-Byte /tmp/anacron-* Trigger Files From Non-Root Users, Unexpected Root Children of anacron | Supply Chain / Privilege Escalation (Linux Workstations, Engineering and Assessment Hosts) | Sentinel + Defender + CrowdStrike |
+| [CD-178](hunts/CD-178-papercut-ng-mf-ai-assisted-zero-day-exploit-chain-unknown-admins-lib-ext-plugins-server-log-tampering-outbound-app-server.md) | PaperCut NG/MF AI-Assisted Zero-Day Exploit Chains (Targeted Exploitation, Fix 26.0.8 / 25.0.15 Due Dec 28): Shells Under the PaperCut Java Process, Unexpected lib-ext Plugins, server.log Tampering, Outbound Connections From the Application Server, Internet Access to 9191/9192 | Initial Access / Persistence (Print Management, Internet-Facing Application Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-173](hunts/CD-173-movable-type-mt-wizard-cgi-command-injection-data-api-disclosure-kev-dec23-nu-html-checker-schematron-rce-w3c-cve-2026-125615.md) | Movable Type mt-wizard.cgi Command Injection *(reused: EPSS now 0.825; KEV due today Dec 26)* | Initial Access (Web Applications) | Sentinel + Defender + CrowdStrike |
+| [CD-163](hunts/CD-163-khnp-supplier-procurement-portal-identity-bypass-employee-data-enumeration-rogue-admin-accounts-catdv-cve-2026-156441.md) | KHNP Supplier Portal / Quantum CatDV Rogue-Admin *(reused: CatDV KEV due today Dec 26)* | Initial Access / Collection (Third-Party Portals, Energy) | Sentinel + Defender + CrowdStrike |
+| [CD-161](hunts/CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation *(reused: PaperCut says AI-generated multi-step chains hit internet-facing NG/MF servers; bots weaponise fixes within 24-48 hours)* | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-167](hunts/CD-167-sector16-oil-gas-scada-hmi-remote-access-orlen-tauron-split-engineering-tool-updater-abuse-serdia-ot-jump-hosts.md) | Oil and Gas SCADA / HMI Remote Access *(reused: holiday off-hours OT logons; TURNTAG targets remote sites behind cellular gateways)* | Initial Access / Lateral Movement (OT / ICS) | Sentinel + Defender + CrowdStrike |
+| [CD-176](hunts/CD-176-windows-smb-3-1-1-aes-gmac-signing-bypass-nonce-reuse-multichannel-unpatched-adv260003-mitigation-check-cve-2026-126983.md) | Windows SMB 3.1.1 AES-GMAC Signing Bypass *(reused: still no Windows patch)* | Credential Access / Collection (Windows File Sharing, IT-OT File Transfer) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: LockBit lists Mozambique energy firm CTRG; Qilin lists Aluminum Blanking Company; Kangra Coal deadline Dec 28)* | Impact | Defender + CrowdStrike |
+
 ### Friday, Dec 25, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -609,6 +624,20 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-26
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| (no CVE yet) | PaperCut NG/MF AI-assisted zero-day exploit chain, **targeted exploitation of internet-facing servers**, fix 26.0.8 / 25.0.15 due Dec 28 23:00 UTC | CD-178, CD-181 |
+| CVE-2026-81578 / -82078 | PaperCut NG/MF prior chain: unauthenticated config access / unsafe class loading (9.8 / 9.1, EPSS 0.853 / 0.630, KEV Aug 31, Metasploit) | CD-178, CD-181 |
+| CVE-2026-159651 | Debian anacron 2.3-46..2.3-53 embedded root backdoor (7.0, EPSS 0.002; Ubuntu 26.10, Kali rolling) | CD-179, CD-181 |
+| CVE-2026-149358 | CAREL boss supervisor predictable service-account credentials (v4 9.3, **exploited** per CAREL / CSIRT Italia) | CD-180, CD-181 |
+| CVE-2026-125615 / -144980 | Movable Type / PowerCMS mt-wizard.cgi command injection / Data API disclosure (9.8, **EPSS 0.825**, **KEV due today Dec 26**) | CD-173, CD-181 |
+| CVE-2026-156441 / -156442 | Quantum CatDV rogue admin / SQL injection (9.1 / 7.7, EPSS 0.016, **KEV due today Dec 26**) | CD-163, CD-181 |
+| CVE-2026-152070 / -152079 | Acronis Backup plugin for cPanel & WHM local privilege escalation (8.8, KEV Dec 18, due Jan 1) | CD-181 |
+| CVE-2026-126983 | Windows SMB 3.1.1 AES-GMAC signing bypass (7.4, EPSS 0.012, no Windows patch) | CD-176, CD-181 |
+| CVE-2026-145693 | Exchange Server SE OWA XSS (9.3, EPSS 0.303, KEV, mitigation only) | CD-181 |
 
 ### 2026-12-25
 
