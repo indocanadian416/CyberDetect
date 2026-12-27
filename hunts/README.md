@@ -6,6 +6,21 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Sunday, Dec 27, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-186](CD-186-cve-exposure-2026-12-27.md) | CVE Exposure Check: Dec 27 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-185](CD-185-partyline-webrtc-card-skimmer-utility-bill-tax-payment-portals-chatsdk-fake-library-jsdelivr-udp-40000-45179.md) | PartyLine WebRTC Card Skimmer on 300+ Payment Pages Including Utility-Bill Portals (ChatSDK Fake-Library Loader, UDP 40000 / 45179): Browser WebRTC to the Skimmer Fleet, Web-Root Script Changes on Payment Pages | Collection / Supply Chain (Customer Payment Pages, Utility Billing Portals) | Sentinel + Defender + CrowdStrike |
+| [CD-184](CD-184-siemens-sicam-fsi-manager-hardcoded-credential-rce-tycon-tpdin-sc48-20-remote-power-relay-control-telnet-snmp-cve-2026-121878-cve-2026-149932.md) | Grid-Monitoring and Remote-Site Power Controllers Exposed (Siemens SICAM FSI Manager CVE-2026-121878; Tycon TPDIN-SC48-20 CVE-2026-149932 / -149933 / -149934): OT Management Access From Non-Engineering Hosts, Telnet / SNMP to Remote Power Controllers, SICAM FSI Manager Shells | Initial Access / Impact (OT / ICS, Grid Monitoring, Remote-Site Power Control) | Sentinel + Defender + CrowdStrike |
+| [CD-183](CD-183-keycloak-identity-broker-login-account-takeover-realm-admin-without-password-mfa-cve-2026-127227.md) | Keycloak Identity-Broker Login Account Takeover (CVE-2026-127227, Reportedly Exploited): Broker Logins Where the Session User Changes, Realm-Admin Logins via External IdPs, Admin Events After Brokered Logins | Initial Access / Privilege Escalation (Identity Provider / SSO) | Sentinel + Defender + CrowdStrike |
+| [CD-182](CD-182-energy-utility-ransomware-lockbit-3-cloud-hosted-app-server-mysql-encryption-bescom-a2a-holiday-portal-outage.md) | Energy Utility Ransomware on Cloud-Hosted Application Servers (BESCOM LockBit 3.0 on Azure-Hosted SRTPV Server; A2A Digital Services Down After Attempted Attack): Mass .lockbit Renames, Database Files Encrypted, Service Stops and Shadow Deletion, Azure Run Command / NSG Changes | Impact (Ransomware) / Initial Access (Energy Utility Cloud-Hosted Application Servers) | Sentinel + Defender + CrowdStrike |
+| [CD-178](CD-178-papercut-ng-mf-ai-assisted-zero-day-exploit-chain-unknown-admins-lib-ext-plugins-server-log-tampering-outbound-app-server.md) | PaperCut NG/MF AI-Assisted Zero-Day Exploit Chains *(reused: still unpatched; fix 26.0.8 / 25.0.15 ships Dec 28 18:00 EST)* | Initial Access / Persistence (Print Management) | Sentinel + Defender + CrowdStrike |
+| [CD-175](CD-175-energy-utility-customer-portal-intrusion-kelag-240k-records-pse-website-web-shell-bulk-customer-db-export-utility-phishing.md) | Energy Utility Customer Portal Intrusion *(reused: A2A customer area and app down; outage-themed phishing)* | Initial Access / Collection (Energy Customer Portals) | Sentinel + Defender + CrowdStrike |
+| [CD-161](CD-161-ai-agent-machine-speed-exploitation-swiss-ncsc-artex-cyberstrikeai-pentagi-edge-scan-bursts-post-exploit-admin-creation-contractor-remote-access.md) | AI-Agent Machine-Speed Exploitation *(reused: Orlando Health confirms ARTEX AI-driven attack)* | Initial Access (Edge / Third-Party Access) | Sentinel + Defender + CrowdStrike |
+| [CD-180](CD-180-turntag-struvite-ics-malware-internet-exposed-rockwell-compactlogix-micrologix-process-value-overwrite-carel-boss-cve-2026-149358.md) | TURNTAG / STRUVITE and CAREL boss *(reused: remote-site OT exposure alongside SICAM / Tycon)* | Impact / Initial Access (OT / ICS) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: VantaCore lists Severneftegazprom, Exodus lists MIA AGS; Whitearmor ExxonMobil and Kangra Coal deadlines Dec 28)* | Impact | Defender + CrowdStrike |
+
 ### Saturday, Dec 26, 2026
 
 | ID | Hunt | Category | Platforms |
