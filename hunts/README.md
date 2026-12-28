@@ -6,6 +6,21 @@ Full CVE index and run order: [main README](../README.md).
 
 ## Hunt index (newest first)
 
+### Monday, Dec 28, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-191](CD-191-cve-exposure-2026-12-28.md) | CVE Exposure Check: Dec 28 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-190](CD-190-linux-kernel-ktls-dirty-wrap-local-privilege-escalation-exploited-cert-polska-industrial-gateways-cve-2026-145930.md) | Linux Kernel kTLS "Dirty Wrap" Local Privilege Escalation Exploited (CVE-2026-145930, CERT Polska): tls Module Loads, Root Shells From Non-Root Parents, SUID / passwd Writes on Servers and Industrial Gateways | Privilege Escalation (Linux Servers, OT / Industrial Gateways) | Sentinel + Defender + CrowdStrike |
+| [CD-189](CD-189-halopsa-halo2shell-unauthenticated-rce-public-exploit-iis-w3wp-wkhtmltoimage-shell-rogue-api-application-hosted-platform-offline.md) | HaloPSA "Halo2Shell" Unauthenticated RCE Chain Published (No CVE; Hosted Platform Offline Dec 27): w3wp → wkhtmltoimage → Shell, Anonymous /api/tickets Then Template Preview, Rogue HALOPSA-OP API Apps | Initial Access / Persistence (IT Service Management / PSA) | Sentinel + Defender + CrowdStrike |
+| [CD-188](CD-188-mspbots-oauth-app-breach-msp-partner-access-abuse-entra-service-principal-plan-reads-kaseya-huntress-revocation.md) | MSPbots Breach: Abuse of MSP Partner-Granted Entra OAuth App and Integration Secrets (Kaseya / Huntress Revoke Access): Service-Principal Sign-Ins, Graph Reads, New App Credentials / Consent Grants / Mail Rules Since Dec 23 | Initial Access / Persistence (MSP Supply Chain, Microsoft 365 / Entra ID) | Sentinel + Defender + CrowdStrike |
+| [CD-187](CD-187-smb-3-1-1-aes-gmac-signing-bypass-now-actively-exploited-acn-csirt-italia-aitm-file-tampering-cve-2026-126983.md) | SMB 3.1.1 AES-GMAC Signing Bypass Now Actively Exploited (CVE-2026-126983, ACN / CSIRT Italia, No Windows Patch): Mitigation Drift, AiTM / ARP / Relay Tooling, SMB File-Write Bursts Without Signing Errors | Credential Access / Collection / Impact (File Servers, SMB) | Sentinel + Defender + CrowdStrike |
+| [CD-178](CD-178-papercut-ng-mf-ai-assisted-zero-day-exploit-chain-unknown-admins-lib-ext-plugins-server-log-tampering-outbound-app-server.md) | PaperCut NG/MF AI-Assisted Zero-Day Exploit Chains *(reused: fix 26.0.8 / 25.0.15 ships tonight, Dec 28 18:00 EST; check for compromise before and after patching)* | Initial Access / Persistence (Print Management) | Sentinel + Defender + CrowdStrike |
+| [CD-175](CD-175-energy-utility-customer-portal-intrusion-kelag-240k-records-pse-website-web-shell-bulk-customer-db-export-utility-phishing.md) | Energy Utility Customer Portal Intrusion *(reused: SUEZ customer portals, TotalEnergies Power & Gas Belgium customer area, Endesa e-signature supplier)* | Initial Access / Collection (Energy Customer Portals) | Sentinel + Defender + CrowdStrike |
+| [CD-176](CD-176-windows-smb-3-1-1-aes-gmac-signing-bypass-nonce-reuse-multichannel-unpatched-adv260003-mitigation-check-cve-2026-126983.md) | Windows SMB AES-GMAC Mitigation Check *(reused with CD-187: now actively exploited)* | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-118](CD-118-nemesiis-mass-exploitation-post-compromise-webshells-godpotato-xmrig-cloud-credential-sweep-cve-2026-142748.md) | NemesIIS Mass Exploitation Post-Compromise *(reused: EPSS 0.998, self-propagating)* | Initial Access / Persistence (IIS / ASP.NET) | Sentinel + Defender + CrowdStrike |
+| [CD-008](CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: holiday leak-site surge; Whitearmor ExxonMobil and Kangra Coal deadlines Dec 28)* | Impact | Defender + CrowdStrike |
+
 ### Sunday, Dec 27, 2026
 
 | ID | Hunt | Category | Platforms |
