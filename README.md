@@ -8,6 +8,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Tuesday, Dec 29, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-196](hunts/CD-196-cve-exposure-2026-12-29.md) | CVE Exposure Check: Dec 29 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-195](hunts/CD-195-cisa-kev-dec-28-movable-type-perl-code-injection-rocket-terminal-emulator-web-websocket-tcp-pivot-cve-2026-139968-cve-2026-155261.md) | CISA KEV Dec 28 Web-Tier Flaws (Due Dec 31): Movable Type Unauthenticated Perl Code Injection (CVE-2026-139968) and Rocket Terminal Emulator Web WebSocket TCP Pivot (CVE-2026-155261): Shells Under the Web Server, RTE Web Fan-Out to Internal Services | Initial Access / Lateral Movement (Web Applications, Mainframe Access Gateways) | Sentinel + Defender + CrowdStrike |
+| [CD-194](hunts/CD-194-hyflock-ransomware-mexico-energy-sener-cnh-exposed-toolkit-chisel-tunnel-mssql-xp-cmdshell-sysvol-cpassword-godpotato-impacket.md) | HYFLOCK Ransomware Toolkit Aimed at Mexico's Energy Sector (SENER Claim, CNH Domain Reached, Exposed Operator Server): Chisel Tunnels, MSSQL xp_cmdshell, SYSVOL cpassword Probing, GodPotato, Impacket, Backup Destruction | Impact (Ransomware) / Credential Access (Energy Ministry, Hydrocarbons Regulator) | Sentinel + Defender + CrowdStrike |
+| [CD-193](hunts/CD-193-halopsa-halo2shell-now-exploited-in-the-wild-self-hosted-rogue-windows-accounts-api-keys-sqlservr-xp-cmdshell-fixed-2-250-115.md) | HaloPSA "Halo2Shell" Now Exploited in the Wild on Self-Hosted Instances (Fixed 2.250.115 / 2.264.9): New Windows Accounts, sqlservr / w3wp Child Shells, xp_cmdshell, Rogue API Keys That Survive Patching | Initial Access / Persistence (IT Service Management / PSA) | Sentinel + Defender + CrowdStrike |
+| [CD-192](hunts/CD-192-sonicwall-sma1000-management-api-authentication-bypass-kev-dec-28-due-dec-31-config-export-ssh-key-changes-cve-2026-152654.md) | SonicWall SMA1000 Management-API Authentication Bypass Added to KEV Dec 28, Due Dec 31 (CVE-2026-152654, 9.8): Management / SSH Access From Outside Admin Networks, Config Exports, New SSH Keys and Accounts, Pivots From the Appliance | Initial Access / Persistence (Remote Access / VPN Edge) | Sentinel + Defender + CrowdStrike |
+| [CD-178](hunts/CD-178-papercut-ng-mf-ai-assisted-zero-day-exploit-chain-unknown-admins-lib-ext-plugins-server-log-tampering-outbound-app-server.md) | PaperCut NG/MF AI-Assisted Zero-Day Exploit Chains *(reused: 26.0.8 / 25.0.15 now released, CVE-2026-160619 / -160620; check for compromise before and after patching)* | Initial Access / Persistence (Print Management) | Sentinel + Defender + CrowdStrike |
+| [CD-189](hunts/CD-189-halopsa-halo2shell-unauthenticated-rce-public-exploit-iis-w3wp-wkhtmltoimage-shell-rogue-api-application-hosted-platform-offline.md) | HaloPSA "Halo2Shell" Exploit Chain *(reused with CD-193: now exploited in the wild)* | Initial Access / Persistence (IT Service Management / PSA) | Sentinel + Defender + CrowdStrike |
+| [CD-187](hunts/CD-187-smb-3-1-1-aes-gmac-signing-bypass-now-actively-exploited-acn-csirt-italia-aitm-file-tampering-cve-2026-126983.md) | SMB 3.1.1 AES-GMAC Signing Bypass *(reused: still exploited, still no Windows patch)* | Credential Access / Collection / Impact (File Servers, SMB) | Sentinel + Defender + CrowdStrike |
+| [CD-175](hunts/CD-175-energy-utility-customer-portal-intrusion-kelag-240k-records-pse-website-web-shell-bulk-customer-db-export-utility-phishing.md) | Energy Utility Customer Portal Intrusion *(reused: holiday wave on SUEZ, TotalEnergies Belgium, Endesa, Kelag customer systems)* | Initial Access / Collection (Energy Customer Portals) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: HYFLOCK SENER deadline Dec 30)* | Impact | Defender + CrowdStrike |
+
 ### Monday, Dec 28, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -654,6 +669,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-29
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-152654 | SonicWall SMA1000 management-API authentication bypass (9.8, EPSS 0.020, **KEV Dec 28, due Dec 31**) | CD-192, CD-196 |
+| CVE-2026-139968 | Six Apart Movable Type unauthenticated Perl code injection (9.8 / v4 9.3, EPSS 0.022, **KEV Dec 28, due Dec 31**) | CD-195, CD-196 |
+| CVE-2026-155261 | Rocket Terminal Emulator Web Edition unauthenticated WebSocket TCP connections (7.2, EPSS 0.006, **KEV Dec 28, due Dec 31**) | CD-195, CD-196 |
+| CVE-2026-160619 / -160620 | PaperCut NG/MF device-integration deserialization RCE / username-normalization admin impersonation (v4 9.2 each), fixed 26.0.8 / 25.0.15 | CD-178, CD-196 |
+| (no CVE) | HaloPSA "Halo2Shell", **now exploited in the wild** on self-hosted instances, fixed 2.250.115 / 2.264.9 | CD-193, CD-189 |
+| CVE-2026-126983 / -145930 / -142748 / -109618 / -138442 | SMB AES-GMAC (exploited, no Windows patch) / Dirty Wrap (exploited) / NemesIIS (EPSS 0.998) / PHP2Shell (0.99999) / ServiceNow — carried over | CD-196 |
 
 ### 2026-12-28
 
