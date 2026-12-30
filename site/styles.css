@@ -207,7 +207,7 @@ button.bar-row:focus-visible { outline: 2px solid var(--ring); }
 /* Projects */
 .projects { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--sp-4); }
 .proj { grid-column: span 2; }
-.proj:nth-child(n+4) { grid-column: span 3; }
+.proj:nth-child(n+7) { grid-column: span 3; }
 .proj { display: flex; flex-direction: column; gap: 10px; padding: var(--sp-5); background: var(--surface); border: 1px solid var(--border); border-radius: var(--r-lg); transition: border-color .2s var(--ease), transform .2s var(--ease); }
 .proj:hover { border-color: rgba(52,211,153,.45); transform: translateY(-3px); }
 .proj-ic { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--surface-2); color: var(--primary); border: 1px solid var(--border); }
@@ -264,8 +264,8 @@ button.bar-row:focus-visible { outline: 2px solid var(--ring); }
 @media (max-width: 1000px) {
   .stats { grid-template-columns: repeat(3, 1fr); }
   .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .proj, .proj:nth-child(n+4) { grid-column: auto; }
-  .proj:last-child { grid-column: 1 / -1; }
+  .proj, .proj:nth-child(n+7) { grid-column: auto; }
+  .proj:last-child:where(:nth-child(odd)) { grid-column: 1 / -1; }
   .about { grid-template-columns: 1fr; gap: var(--sp-6); }
   .profile { position: static; flex-direction: row; align-items: center; }
   .flow { grid-template-columns: repeat(2, 1fr); }
