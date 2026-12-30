@@ -8,6 +8,21 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Wednesday, Dec 30, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-202](hunts/CD-202-cve-exposure-2026-12-30.md) | CVE Exposure Check: Dec 30 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-201](hunts/CD-201-ansible-galaxy-registry-breach-dec-7-26-import-worker-credential-theft-exfilprobe-pwnfrag-collections-installed-during-window.md) | Ansible Galaxy Registry Breach (Dec 7-26, Confirmed Dec 28): Collections Pulled During the Window, Attacker Uploads (exfilpoc / exfilprobe, pwnfrag), Galaxy Tokens and GitHub OAuth to Rotate | Supply Chain (Automation / Configuration Management) | Sentinel + Defender + CrowdStrike |
+| [CD-200](hunts/CD-200-carel-boss-hvac-refrigeration-supervisor-predictable-privileged-credentials-kev-dec-29-due-jan-1-tcp-8443-logins-setpoint-changes-cve-2026-149358.md) | CAREL boss HVAC / Refrigeration Supervisors: Predictable Privileged Credentials Exploited as Zero-Day, KEV Dec 29, Due Jan 1 (CVE-2026-149358): TCP 8443 Logins From Outside Admin Networks, Set-Point and Alarm Changes | Initial Access / Impact (OT / Cooling Supervisors) | Sentinel + Defender + CrowdStrike |
+| [CD-199](hunts/CD-199-cisa-kev-dec-29-nu-html-checker-schema-rce-w3c-breach-glpi-genericobject-php-injection-pluginimage-htaccess-cve-2026-161211-cve-2026-52728-cve-2020-15175.md) | CISA KEV Dec 29 (Due Jan 1): Nu HTML Checker Schema RCE Behind the W3C Breach (CVE-2026-161211) and GLPI genericobject PHP Injection / pluginimage.send.php (CVE-2026-52728, CVE-2020-15175): Shells Under Java and PHP, SSH-Key Lateral Movement | Initial Access / Lateral Movement (Web Applications, ITSM) | Sentinel + Defender + CrowdStrike |
+| [CD-198](hunts/CD-198-citrix-endpoint-management-cloud-breach-apache-axis-cve-2026-90436-stolen-ldap-bind-vpn-wifi-credentials-apns-xenmobile-server.md) | Citrix Endpoint Management Cloud Breach via Apache Axis CVE-2026-90436 (Data Stolen Dec 24): Reuse of Stolen LDAP Bind, Entra, VPN and Wi-Fi Credentials; On-Prem XenMobile Server Exploitation | Credential Access / Initial Access (MDM, Directory, VPN) | Sentinel + Defender + CrowdStrike |
+| [CD-197](hunts/CD-197-phoenix-contact-supplier-cyberattack-data-theft-ransomware-prep-supplier-remote-access-unscheduled-ot-software-installs-supplier-phishing.md) | Phoenix Contact Cyberattack (Dec 26; Data Stolen, Ransomware Preparation, IT Offline): Supplier Remote-Support Sessions, Unscheduled Phoenix Contact Software / Firmware Installs, Supplier-Themed Phishing | Initial Access / Supply Chain (OT and Industrial Automation Supplier) | Sentinel + Defender + CrowdStrike |
+| [CD-192](hunts/CD-192-sonicwall-sma1000-management-api-authentication-bypass-kev-dec-28-due-dec-31-config-export-ssh-key-changes-cve-2026-152654.md) | SonicWall SMA1000 Management-API Authentication Bypass *(reused: KEV federal due date Dec 31)* | Initial Access / Persistence (Remote Access / VPN Edge) | Sentinel + Defender + CrowdStrike |
+| [CD-194](hunts/CD-194-hyflock-ransomware-mexico-energy-sener-cnh-exposed-toolkit-chisel-tunnel-mssql-xp-cmdshell-sysvol-cpassword-godpotato-impacket.md) | HYFLOCK Ransomware Toolkit Aimed at Mexico's Energy Sector *(reused: SENER leak deadline Dec 30)* | Impact (Ransomware) / Credential Access (Energy Ministry, Hydrocarbons Regulator) | Sentinel + Defender + CrowdStrike |
+| [CD-175](hunts/CD-175-energy-utility-customer-portal-intrusion-kelag-240k-records-pse-website-web-shell-bulk-customer-db-export-utility-phishing.md) | Energy Utility Customer Portal Intrusion *(reused: SUEZ customer portals still down Dec 29)* | Initial Access / Collection (Energy Customer Portals) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Phoenix Contact ransomware preparation; VantaCore claim on Severneftegazprom)* | Impact | Defender + CrowdStrike |
+
 ### Tuesday, Dec 29, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -669,6 +684,18 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-30
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-149358 | CAREL boss supervisors predictable privileged credentials (vendor 9.3, exploited as zero-day Nov 2026, **KEV Dec 29, due Jan 1**) | CD-200, CD-202 |
+| CVE-2026-161211 | Nu HTML Checker (vnu) malicious-schema RCE, used in the W3C breach (9.8, EPSS 0.030, **KEV Dec 29, due Jan 1**), fixed 26.12.22 | CD-199, CD-202 |
+| CVE-2026-52728 / CVE-2020-15175 | GLPI genericobject PHP injection (v4 8.9) / GLPI pluginimage.send.php file exposure (7.4, EPSS 0.699) (**KEV Dec 29, due Jan 1**) | CD-199, CD-202 |
+| CVE-2026-90436 | Apache Axis 1.x unsafe reflection (9.8, **EPSS 0.995**, KEV Nov 18, Metasploit), exploited in the Citrix Endpoint Management cloud breach; XenMobile Server hotfixes | CD-198, CD-202 |
+| CVE-2026-81735 | ByteDance UI-TARS MCP servers unauthenticated command execution (10.0, EPSS 0.005), exploited per VulnCheck, not CISA KEV | CD-202 |
+| CVE-2026-162047 | mbusd Modbus TCP-to-RTU gateway out-of-bounds read (7.5 / v4 7.7, public exploit), fixed 0.5.4 | CD-202 |
+| CVE-2026-152654 / -126983 / -145930 | SonicWall SMA1000 (KEV, due Dec 31) / SMB AES-GMAC (exploited, no Windows patch) / Dirty Wrap (exploited) — carried over | CD-192, CD-202 |
 
 ### 2026-12-29
 
