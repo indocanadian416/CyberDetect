@@ -8,6 +8,24 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Thursday, Dec 31, 2026
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-208](hunts/CD-208-cve-exposure-2026-12-31.md) | CVE Exposure Check: Dec 31 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-207](hunts/CD-207-citrix-netscaler-saml-authentication-bypass-mass-exploitation-dec-24-cgi-samlauth-relaystate-anonymous-clientless-vpn-sessions-webshells-cve-2026-19490.md) | Citrix NetScaler SAML Authentication Bypass Mass-Exploited Dec 24 (CVE-2026-19490, KEV, EPSS 0.74): /cgi/samlauth POSTs With "Y3R4P" RelayState, Anonymous Clientless VPN Sessions, nsppe Restarts, Leftover Web Shells | Initial Access (Remote Access / VPN Edge) | Sentinel + Defender + CrowdStrike |
+| [CD-206](hunts/CD-206-remote-site-connectivity-zerotier-hosted-controller-key-exposure-rogue-members-teltonika-rutos-api-bulk-command-injection-cve-2026-82104.md) | Remote-Site Connectivity: ZeroTier Central Breach (Dec 18-22, Hosted Controller Keys Possibly Exposed) and Teltonika RutOS /api/bulk Pre-Auth Command Injection (CVE-2026-82104, Public PoC): ZeroTier Clients and Joins on OT / Field Hosts, RUT WebUI Access From Unexpected Sources | Initial Access / Lateral Movement (Remote-Site and OT Connectivity) | Sentinel + Defender + CrowdStrike |
+| [CD-205](hunts/CD-205-cisa-kev-dec-30-papercut-ng-mf-release-station-xml-rpc-token-deserialization-rce-settings-tamper-scan-destination-write-cve-2026-94182-cve-2026-160619.md) | CISA KEV Dec 30 PaperCut NG/MF Chain (CVE-2026-94182 Release Station XML-RPC Token, CVE-2026-160619 Deserialization RCE, CVE-2026-160616, CVE-2026-160618): Children of pc-app, New JARs, XML-RPC Hits From the Internet, Rogue Accounts | Initial Access / Persistence (Print Management) | Sentinel + Defender + CrowdStrike |
+| [CD-204](hunts/CD-204-vmware-vcenter-sendmail-workflow-command-injection-kev-dec-30-due-jan-2-new-admins-smtp-setting-changes-shells-from-vcenter-services-cve-2026-149566.md) | VMware vCenter Sendmail-Workflow Command Injection, KEV Dec 30, Due Jan 2 (CVE-2026-149566; 8.0 U3m Still Vulnerable): New vCenter Admins, SMTP Setting Changes, Shells From vCenter Services, Admin Logins From New Sources | Execution / Privilege Abuse (Virtualisation Management) | Sentinel + Defender + CrowdStrike |
+| [CD-203](hunts/CD-203-trellix-hx-console-zero-day-chain-ssrf-pdf-endpoint-auth-bypass-content-upload-kev-dec-30-cve-2026-13403-cve-2026-107101-cve-2026-107105.md) | Trellix HX Console Zero-Day Chain, KEV Dec 30, Due Jan 2 (CVE-2026-13403 SSRF-to-Command Execution, CVE-2026-107101 Auth Bypass, CVE-2026-107105 Content Upload): Unexpected Sources Reaching the Controller, Outbound From the Appliance, Shells Under xagt | Initial Access / Execution (EDR Management Console) | Sentinel + Defender + CrowdStrike |
+| [CD-192](hunts/CD-192-sonicwall-sma1000-management-api-authentication-bypass-kev-dec-28-due-dec-31-config-export-ssh-key-changes-cve-2026-152654.md) | SonicWall SMA1000 Management-API Authentication Bypass *(reused: KEV federal due date today, Dec 31)* | Initial Access / Persistence (Remote Access / VPN Edge) | Sentinel + Defender + CrowdStrike |
+| [CD-200](hunts/CD-200-carel-boss-hvac-refrigeration-supervisor-predictable-privileged-credentials-kev-dec-29-due-jan-1-tcp-8443-logins-setpoint-changes-cve-2026-149358.md) | CAREL boss HVAC / Refrigeration Supervisors *(reused: KEV due Jan 1)* | Initial Access / Impact (OT / Cooling Supervisors) | Sentinel + Defender + CrowdStrike |
+| [CD-199](hunts/CD-199-cisa-kev-dec-29-nu-html-checker-schema-rce-w3c-breach-glpi-genericobject-php-injection-pluginimage-htaccess-cve-2026-161211-cve-2026-52728-cve-2020-15175.md) | Nu HTML Checker / GLPI KEV Flaws *(reused: KEV due Jan 1)* | Initial Access / Lateral Movement (Web Applications, ITSM) | Sentinel + Defender + CrowdStrike |
+| [CD-178](hunts/CD-178-papercut-ng-mf-ai-assisted-zero-day-exploit-chain-unknown-admins-lib-ext-plugins-server-log-tampering-outbound-app-server.md) | PaperCut NG/MF AI-Assisted Zero-Day Exploit Chains *(reused with CD-205: chain now in CISA KEV)* | Initial Access / Persistence (Print Management) | Sentinel + Defender + CrowdStrike |
+| [CD-197](hunts/CD-197-phoenix-contact-supplier-cyberattack-data-theft-ransomware-prep-supplier-remote-access-unscheduled-ot-software-installs-supplier-phishing.md) | Phoenix Contact Supplier Cyberattack *(reused: IT restrictions continue this week)* | Initial Access / Supply Chain (OT and Industrial Automation Supplier) | Sentinel + Defender + CrowdStrike |
+| [CD-175](hunts/CD-175-energy-utility-customer-portal-intrusion-kelag-240k-records-pse-website-web-shell-bulk-customer-db-export-utility-phishing.md) | Energy Utility Customer Portal Intrusion *(reused: Chile grid coordinator project-platform database accessed Dec 24)* | Initial Access / Collection (Energy Customer Portals) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Booba claim on Southwest Water Authority; Phoenix Contact ransomware preparation)* | Impact | Defender + CrowdStrike |
+
 ### Wednesday, Dec 30, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -684,6 +702,17 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2026-12-31
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-13403 / -107101 / -107105 | Trellix HX Console SSRF-to-command execution / host-header auth bypass / content-directory upload (9.8 / 10.0 / 9.1), zero-day exploited, **KEV Dec 30, due Jan 2** | CD-203, CD-208 |
+| CVE-2026-149566 | VMware vCenter sendmail-workflow command injection (7.2, EPSS 0.013, **KEV Dec 30, due Jan 2**), fixed 8.0 U3n / 9.0.2.0400 / 9.1.2.0100 | CD-204, CD-208 |
+| CVE-2026-94182 / -160619 / -160616 / -160618 | PaperCut NG/MF Release Station XML-RPC token (9.8) / device-integration deserialization RCE (9.8) / settings tamper (6.5) / scan-destination write (4.9) (**KEV Dec 30**, due Jan 2 / Jan 13), fixed 26.0.8 / 25.0.15 | CD-205, CD-178, CD-208 |
+| CVE-2026-19490 | Citrix NetScaler ADC / Gateway SAML authentication bypass (9.8, **EPSS 0.742**, KEV Sep 9), mass-exploited Dec 24 | CD-207, CD-208 |
+| CVE-2026-82104 | Teltonika RutOS / TswOS /api/bulk pre-auth command injection (v4 9.4, public PoC, not KEV), fixed RutOS 7.24.3 / TswOS 1.10.1 | CD-206, CD-208 |
+| CVE-2026-149358 / -161211 / -52728 / CVE-2020-15175 / CVE-2026-152654 | CAREL boss, Nu HTML Checker, GLPI (KEV, due Jan 1) / SonicWall SMA1000 (KEV, due Dec 31) — carried over | CD-199, CD-200, CD-192, CD-208 |
 
 ### 2026-12-30
 
