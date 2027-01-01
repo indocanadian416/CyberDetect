@@ -8,6 +8,24 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 
 ## Hunt index (newest first)
 
+### Friday, Jan 1, 2027
+
+| ID | Hunt | Category | Platforms |
+|---|---|---|---|
+| [CD-213](hunts/CD-213-cve-exposure-2027-01-01.md) | CVE Exposure Check: Jan 1 Briefing | Exposure / Vulnerability | Defender + CrowdStrike |
+| [CD-212](hunts/CD-212-hacktivist-and-iran-linked-plc-targeting-water-power-flashpoint-year-end-internet-facing-controllers-modbus-s7-enip-writes-project-file-changes-engineering-software.md) | Hacktivist and Iran-Linked Targeting of Internet-Facing PLCs in Water and Power (Flashpoint Year-End Review): Industrial Protocols Crossing the Internet Edge, Write / Program-Download Commands, Off-Hours Engineering Software, Controller Project File Changes | Impact / Initial Access (OT: Water, Power, Cold Storage) | Sentinel + Defender + CrowdStrike |
+| [CD-211](hunts/CD-211-utility-billing-and-energy-supplier-incidents-caselle-uss-csg-portal-outages-fronius-solar-inverter-ransomware-rs-group-vendor-themed-phishing-payment-redirection.md) | Utility Billing and Energy-Supplier Incidents (Caselle, USS and CSG Billing Outages at 18+ Utilities; Fronius Ransomware and Extortion; RS Group): Vendor-Themed Phishing, Look-Alike Senders, Payment Redirection, Supplier Remote-Support Tools | Initial Access / Supply Chain (Utility Billing, Energy Equipment Suppliers) | Sentinel + Defender + CrowdStrike |
+| [CD-210](hunts/CD-210-ot-edge-and-scada-criticals-dec-30-31-copa-data-zenon-straton-tcp-1200-traversal-default-zenonsrv-sql-icp-das-ua-5200-ua-2200-robustel-m1200-weblogin-root-injection.md) | OT Edge and SCADA Criticals Dec 30-31: COPA-DATA zenon STRATONRT TCP 1200 Traversal and Default zenOnSrv SQL Login (CVE-2026-162484, CVE-2026-162487), ICP DAS UA-5200 / UA-2200 Root Injection With PoCs (CVE-2026-162740, CVE-2026-162739), Robustel M1200 /weblogin (CVE-2026-71999) | Initial Access (OT / SCADA and Industrial Edge) | Sentinel + Defender + CrowdStrike |
+| [CD-209](hunts/CD-209-halopsa-halo2shell-unauthenticated-api-tickets-slack-import-auth-bypass-kev-dec-31-due-jan-3-emailtemplate-preview-sentitems-w3wp-wkhtmltoimage-cve-2026-160777.md) | HaloPSA "Halo2Shell" Auth Bypass to SYSTEM, KEV Dec 31, Due Jan 3 (CVE-2026-160777, Public PoC): Anonymous /api/Tickets Bursts, EmailStore and EmailTemplate/preview, SentItems Payloads, w3wp -> wkhtmltoimage Shells, HALOPSA-OP- API Applications | Initial Access / Privilege Escalation (PSA / ITSM, MSP Tooling) | Sentinel + Defender + CrowdStrike |
+| [CD-200](hunts/CD-200-carel-boss-hvac-refrigeration-supervisor-predictable-privileged-credentials-kev-dec-29-due-jan-1-tcp-8443-logins-setpoint-changes-cve-2026-149358.md) | CAREL boss HVAC / Refrigeration Supervisors *(reused: KEV due today, Jan 1)* | Initial Access / Impact (OT / Cooling Supervisors) | Sentinel + Defender + CrowdStrike |
+| [CD-199](hunts/CD-199-cisa-kev-dec-29-nu-html-checker-schema-rce-w3c-breach-glpi-genericobject-php-injection-pluginimage-htaccess-cve-2026-161211-cve-2026-52728-cve-2020-15175.md) | Nu HTML Checker / GLPI KEV Flaws *(reused: KEV due today, Jan 1)* | Initial Access / Lateral Movement (Web Applications, ITSM) | Sentinel + Defender + CrowdStrike |
+| [CD-203](hunts/CD-203-trellix-hx-console-zero-day-chain-ssrf-pdf-endpoint-auth-bypass-content-upload-kev-dec-30-cve-2026-13403-cve-2026-107101-cve-2026-107105.md) | Trellix HX Console Zero-Day Chain *(reused: KEV due Jan 2)* | Initial Access / Execution (EDR Management Console) | Sentinel + Defender + CrowdStrike |
+| [CD-204](hunts/CD-204-vmware-vcenter-sendmail-workflow-command-injection-kev-dec-30-due-jan-2-new-admins-smtp-setting-changes-shells-from-vcenter-services-cve-2026-149566.md) | VMware vCenter Sendmail-Workflow Command Injection *(reused: KEV due Jan 2)* | Execution / Privilege Abuse (Virtualisation Management) | Sentinel + Defender + CrowdStrike |
+| [CD-205](hunts/CD-205-cisa-kev-dec-30-papercut-ng-mf-release-station-xml-rpc-token-deserialization-rce-settings-tamper-scan-destination-write-cve-2026-94182-cve-2026-160619.md) | CISA KEV Dec 30 PaperCut NG/MF Chain *(reused: two CVEs due Jan 2)* | Initial Access / Persistence (Print Management) | Sentinel + Defender + CrowdStrike |
+| [CD-188](hunts/CD-188-mspbots-oauth-app-breach-msp-partner-access-abuse-entra-service-principal-plan-reads-kaseya-huntress-revocation.md) | MSPbots OAuth App Breach / MSP Partner Access Abuse *(reused: HaloPSA stores RMM and Microsoft 365 tokens for MSP clients)* | Initial Access / Trusted Relationship (MSP) | Sentinel + Defender + CrowdStrike |
+| [CD-197](hunts/CD-197-phoenix-contact-supplier-cyberattack-data-theft-ransomware-prep-supplier-remote-access-unscheduled-ot-software-installs-supplier-phishing.md) | Phoenix Contact Supplier Cyberattack *(reused with CD-211: energy-supplier incidents)* | Initial Access / Supply Chain (OT and Industrial Automation Supplier) | Sentinel + Defender + CrowdStrike |
+| [CD-008](hunts/CD-008-ransomware-precursors.md) | Ransomware Precursors *(reused: Fronius ransomware; holiday staffing)* | Impact | Defender + CrowdStrike |
+
 ### Thursday, Dec 31, 2026
 
 | ID | Hunt | Category | Platforms |
@@ -702,6 +720,18 @@ Each hunt is one Markdown file with the query name, what it hunts for, the threa
 | [CD-001](hunts/CD-001-outlook-external-smb-ntlm-leak.md) | Outlook Connecting to External SMB (NTLM Hash Leak) | Credential Access | Defender + CrowdStrike |
 
 ## CVE index (newest first)
+
+### 2027-01-01
+
+| CVE | Product / issue | Hunts |
+|---|---|---|
+| CVE-2026-160777 / -160778 | HaloPSA "Halo2Shell" /api/Tickets Slack-import auth bypass (9.8, public PoC, **KEV Dec 31, due Jan 3**) / /api/kbarticle/vote missing authorization (8.1, not KEV), fixed 2.250.115 / 2.264.9 | CD-209, CD-213 |
+| CVE-2026-162484 / -162487 | COPA-DATA zenon 16 STRATONRT TCP 1200 path traversal / default zenOnSrv SQL credentials (9.8 each, not KEV), fixed build 714421 | CD-210, CD-213 |
+| CVE-2026-162740 / -162739 | ICP DAS UA-5200 / UA-2200 unauthenticated root command injection (10.0, public PoCs, no fix listed) | CD-210, CD-213 |
+| CVE-2026-71999 | Robustel M1200 /weblogin unauthenticated root command injection (9.8), fixed 5.3.7 | CD-210, CD-213 |
+| CVE-2026-162399 | Red Hat resource-agents redis agent root command execution on Pacemaker nodes (9.8) | CD-213 |
+| CVE-2026-13403 / -107101 / -107105 / -149566 / -94182 / -160619 | Trellix HX, vCenter, PaperCut (KEV, **due Jan 2**) — carried over | CD-203, CD-204, CD-205, CD-213 |
+| CVE-2026-149358 / -161211 / -52728 / CVE-2020-15175 | CAREL boss, Nu HTML Checker, GLPI (KEV, **due today**) — carried over | CD-199, CD-200, CD-213 |
 
 ### 2026-12-31
 
